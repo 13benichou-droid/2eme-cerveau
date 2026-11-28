@@ -509,7 +509,7 @@ details.mxb[open]>summary{margin-bottom:8px}
 .jb.sel{box-shadow:0 0 0 2px var(--c);z-index:3}
 .jb.drag{z-index:5;opacity:.92;box-shadow:0 8px 22px rgb(0 0 0 / .22);cursor:grabbing}
 .jb.jnew{box-shadow:0 0 0 2px var(--up)}
-.jh{position:absolute;left:0;right:0;height:12px;cursor:ns-resize;z-index:2}
+.jh{position:absolute;left:0;right:0;height:12px;cursor:ns-resize;z-index:3;touch-action:none}
 .jh.t{top:-2px}
 .jh.bt{bottom:-2px}
 .jh::after{content:"";position:absolute;left:50%;width:22px;height:3px;margin-left:-11px;border-radius:2px;background:color-mix(in srgb,var(--b) 55%,transparent);opacity:0;transition:opacity .15s}
@@ -591,6 +591,10 @@ body.jdragging{-webkit-user-select:none;user-select:none;cursor:grabbing}
 @media (prefers-reduced-motion:reduce){.micbtn.on{animation:none!important}}
 /* petits blocs (pauses, temps libre) : on les attrape par le milieu ; une fois touchés, les poignées dépassent en haut et en bas */
 .jb.tiny.sel{overflow:visible}
+/* 2.48.1 : poignée du bas toujours là, même sur les petits blocs (plus besoin de toucher le bloc avant) */
+.jb.tiny:not(.sel) .jh.bt{bottom:0;height:9px}
+.jb.tiny:not(.sel) .jh.bt::after{top:auto;bottom:1px}
+.jb:not(.sel) .jh.t{top:0}
 .jb.tiny .jh{height:14px}
 .jb.tiny .jh.t{top:-15px}
 .jb.tiny .jh.bt{bottom:-15px}
@@ -4604,9 +4608,9 @@ function jTimeline(d,pl,isT){
   const st=Math.max(0,Math.min(22*60,Math.floor(lo0/60)*60)),en=24*60;items=items.filter(s=>s.b>st);const lanes=jLanes(items);
   V.jRange={st,en,dk};const pal=jPalette(d,pl);V.jPalItems=null;
   const hrs=[];for(let h=st;h<en;h+=60)hrs.push(`<span class="jhl" style="top:${(h-st)*JPX}px">${h/60} h</span>`);hrs.push(`<span class="jhl jend" style="top:${(en-st)*JPX}px">23 h 59</span>`);
-  const blocks=items.map(s=>{const ln=lanes.get(s),key=jKeyOf(s),mv=jMovable(s),sel=V.jsel===key&&V.jselDk===dk,h=(Math.min(s.b,en)-Math.max(s.a,st))*JPX,hd=mv&&!s.done&&(h>=34||sel);
+  const blocks=items.map(s=>{const ln=lanes.get(s),key=jKeyOf(s),mv=jMovable(s),sel=V.jsel===key&&V.jselDk===dk,h=(Math.min(s.b,en)-Math.max(s.a,st))*JPX,hd=mv&&!s.done&&(h>=34||sel),hdB=mv&&!s.done;
     return`<div class="jb mv ${jWork(s)?"":"fx"} ${s.done?"done":""} ${s.pin?"pin":""} ${s.run?"run":""} ${s.over?"over":""} ${sel?"sel":""} ${h<34?"tiny":""} ${V.jHi&&V.jHi.includes(key)?"jnew":""}" ${mv?`data-jb="${esc(key)}" data-a="${s.a}" data-b="${s.b}" tabindex="0" role="button" aria-label="${esc(s.l)}, ${fmin(s.a)} à ${jEnd(s.b)}${s.done?", fini":""}"`:""} style="--b:${s.done?"var(--up)":jCol(s)};top:${(Math.max(s.a,st)-st)*JPX}px;height:${Math.max(16,h-2)}px;left:calc(${ln.c/ln.n*100}% + 2px);width:calc(${100/ln.n}% - 4px)">
-      ${hd?`<i class="jh t" data-jh="a"></i>`:""}<b>${s.done?"✓ ":""}${s.done?"":jIcon(s.k,s.ref,s.l)+" "}${esc(s.l)}</b><small>${fmin(s.a)}–${jEnd(s.b)}${s.done?" · fini":s.pin?(s.w?" · 📌 chaque semaine":""):""}</small>${s.done||h<46?"":jHwLine(d,s)}${hd?`<i class="jh bt" data-jh="b"></i>`:""}</div>`}).join("");
+      ${hd?`<i class="jh t" data-jh="a"></i>`:""}<b>${s.done?"✓ ":""}${s.done?"":jIcon(s.k,s.ref,s.l)+" "}${esc(s.l)}</b><small>${fmin(s.a)}–${jEnd(s.b)}${s.done?" · fini":s.pin?(s.w?" · 📌 chaque semaine":""):""}</small>${s.done||h<46?"":jHwLine(d,s)}${hdB?`<i class="jh bt" data-jh="b"></i>`:""}</div>`}).join("");
   return`<div class="jcal"><div class="jhrs" style="height:${(en-st)*JPX}px">${hrs.join("")}</div>
     <div class="jgrid" id="jgrid" style="height:${(en-st)*JPX}px;--hh:${60*JPX}px">${blocks}${isT&&nowM>=st&&nowM<=en?`<div class="jnowl" style="top:${(nowM-st)*JPX}px"><span>${fmin(nowM)}</span></div>`:""}</div>
     <aside class="jpal" id="jpal" aria-label="Blocs à placer et blocs finis">${pal}</aside></div>`}
@@ -4694,7 +4698,9 @@ document.addEventListener("pointerdown",e=>{if(V.page!=="jour"||e.button>0||JD)r
   const touch=e.pointerType!=="mouse",m=jMinAt(e.clientY);
   if(pi){const it=jPaletteItem(+pi.dataset.jpal);if(!it)return;JD={kind:"new",el:pi,it,min:it.min||30,x0:e.clientX,y0:e.clientY,pid:e.pointerId,touch}}
   else{const hd=e.target.closest("[data-jh]");if(bl.classList.contains("done")&&hd)return;JD={kind:hd?hd.dataset.jh:"move",el:bl,key:bl.dataset.jb,a0:+bl.dataset.a,b0:+bl.dataset.b,m0:m,x0:e.clientX,y0:e.clientY,pid:e.pointerId,touch}}
-  if(touch)JD.timer=setTimeout(()=>{if(JD&&!JD.moved&&!JD.active)jdStart()},280)});
+  /* 2.48.1 : une poignée se tire tout de suite au doigt, sans appui long */
+  if(touch&&JD.kind!=="move"&&JD.kind!=="new"){e.preventDefault();jdStart()}
+  else if(touch)JD.timer=setTimeout(()=>{if(JD&&!JD.moved&&!JD.active)jdStart()},280)});
 document.addEventListener("pointermove",e=>{const d=JD;if(!d||e.pointerId!==d.pid)return;
   if(!d.active){if(Math.hypot(e.clientX-d.x0,e.clientY-d.y0)>7){if(d.touch){d.moved=true;clearTimeout(d.timer);JD=null;return}jdStart()}else return}
   e.preventDefault();jdMove(e)},{passive:false});
@@ -9579,7 +9585,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.48.1";
+const APP_VERSION = "2.48.2";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
