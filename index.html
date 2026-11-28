@@ -595,6 +595,8 @@ body.jdragging{-webkit-user-select:none;user-select:none;cursor:grabbing}
 .jb.tiny:not(.sel) .jh.bt{bottom:0;height:9px}
 .jb.tiny:not(.sel) .jh.bt::after{top:auto;bottom:1px}
 .jb:not(.sel) .jh.t{top:0}
+.jb.tiny:not(.sel) .jh.t{top:0;height:9px}
+.jb.tiny:not(.sel) .jh.t::after{bottom:auto;top:1px}
 .jb.tiny .jh{height:14px}
 .jb.tiny .jh.t{top:-15px}
 .jb.tiny .jh.bt{bottom:-15px}
@@ -4608,7 +4610,7 @@ function jTimeline(d,pl,isT){
   const st=Math.max(0,Math.min(22*60,Math.floor(lo0/60)*60)),en=24*60;items=items.filter(s=>s.b>st);const lanes=jLanes(items);
   V.jRange={st,en,dk};const pal=jPalette(d,pl);V.jPalItems=null;
   const hrs=[];for(let h=st;h<en;h+=60)hrs.push(`<span class="jhl" style="top:${(h-st)*JPX}px">${h/60} h</span>`);hrs.push(`<span class="jhl jend" style="top:${(en-st)*JPX}px">23 h 59</span>`);
-  const blocks=items.map(s=>{const ln=lanes.get(s),key=jKeyOf(s),mv=jMovable(s),sel=V.jsel===key&&V.jselDk===dk,h=(Math.min(s.b,en)-Math.max(s.a,st))*JPX,hd=mv&&!s.done&&(h>=34||sel),hdB=mv&&!s.done;
+  const blocks=items.map(s=>{const ln=lanes.get(s),key=jKeyOf(s),mv=jMovable(s),sel=V.jsel===key&&V.jselDk===dk,h=(Math.min(s.b,en)-Math.max(s.a,st))*JPX,hd=mv&&!s.done,hdB=mv&&!s.done;
     return`<div class="jb mv ${jWork(s)?"":"fx"} ${s.done?"done":""} ${s.pin?"pin":""} ${s.run?"run":""} ${s.over?"over":""} ${sel?"sel":""} ${h<34?"tiny":""} ${V.jHi&&V.jHi.includes(key)?"jnew":""}" ${mv?`data-jb="${esc(key)}" data-a="${s.a}" data-b="${s.b}" tabindex="0" role="button" aria-label="${esc(s.l)}, ${fmin(s.a)} à ${jEnd(s.b)}${s.done?", fini":""}"`:""} style="--b:${s.done?"var(--up)":jCol(s)};top:${(Math.max(s.a,st)-st)*JPX}px;height:${Math.max(16,h-2)}px;left:calc(${ln.c/ln.n*100}% + 2px);width:calc(${100/ln.n}% - 4px)">
       ${hd?`<i class="jh t" data-jh="a"></i>`:""}<b>${s.done?"✓ ":""}${s.done?"":jIcon(s.k,s.ref,s.l)+" "}${esc(s.l)}</b><small>${fmin(s.a)}–${jEnd(s.b)}${s.done?" · fini":s.pin?(s.w?" · 📌 chaque semaine":""):""}</small>${s.done||h<46?"":jHwLine(d,s)}${hdB?`<i class="jh bt" data-jh="b"></i>`:""}</div>`}).join("");
   return`<div class="jcal"><div class="jhrs" style="height:${(en-st)*JPX}px">${hrs.join("")}</div>
@@ -9585,7 +9587,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.48.2";
+const APP_VERSION = "2.48.3";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
