@@ -3354,7 +3354,9 @@ function jTasks(d){
     if(((S.jours[ok]||{}).pin||{})[k])return true;
     return d.getDay()===0&&planOf(o).includes(h)};
   const satLeft=d.getDay()===0&&+add(d,-1)<+today()?planOf(add(d,-1)).filter(h=>!planOf(d).includes(h)):[];
-  [...planOf(d),...satLeft].filter(h=>!done[h]&&!rp["hab|"+h]&&!weSkip(h)).forEach(h=>out.push(h==="sport"?{k:"hab",ref:h,l:"Sport (trajets compris)",min:jDur("sport",P.sportTrajet+P.sportDur),p:0.5,tag:`${P.sportDur} min + ${P.sportTrajet} min de trajets`}
+  /* 2.48.1 : matières facultatives : jamais placées automatiquement, seulement si tu les glisses dans ta journée */
+  const pinD=(S.jours[dk]||{}).pin||{};
+  [...planOf(d),...satLeft].filter(h=>!done[h]&&!rp["hab|"+h]&&!weSkip(h)&&(!OPT_HAB.has(h)||pinD["hab|"+h])).forEach(h=>out.push(h==="sport"?{k:"hab",ref:h,l:"Sport (trajets compris)",min:jDur("sport",P.sportTrajet+P.sportDur),p:0.5,tag:`${P.sportDur} min + ${P.sportTrajet} min de trajets`}
     :{k:"hab",ref:h,l:habL(h),min:od[h]||jDur(h,jBase(h)),p:1+(JORD[h]||5)/10,tag:od[h]?"juste aujourd'hui":(jLearn()[h]||[]).length>=2?"ton temps réel":""}));
   /* devoirs des 2 jours suivants : à avancer s'il reste du temps */
   for(let i=1;i<=2;i++)pnTasks(add(d,i)).filter(x=>!jHwDone(x)&&!rpA["pn|"+x.id]&&!hc.has(pnCat(x.m))).forEach(x=>out.push({k:"pn",ref:x.id,dk:dkey(add(d,i)),l:`Avancer ${x.m||"un devoir"} : ${String(x.txt||"").split("\n")[0].slice(0,60)}`,min:jDur("devoir",P.devoir),p:3+i,tag:"À avancer"}));
@@ -4576,7 +4578,7 @@ function jLanes(items){const out=new Map(),s=[...items].sort((x,y)=>x.a-y.a||y.b
 const jEnd=m=>m>=24*60?"23:59":fmin(m);
 function jPalList(d,pl){const dk=dkey(d),inPlan=new Set(planOf(d)),dn=doneOf(d)||{},j=S.jours[dk]||{},P=jParams(dk),items=[];
   pl.reste.forEach(x=>items.push({t:"task",key:jKey(x),min:x.min,l:x.l,k:x.k,ref:x.ref,g:"todo"}));
-  Object.keys(HABITS).filter(h=>h!=="maths"&&!inPlan.has(h)&&!dn[h]).forEach(h=>items.push({t:"hab",id:h,key:"hab|"+h,l:habL(h),k:"hab",ref:h,min:h==="sport"?P.sportDur+P.sportTrajet:jDur(h,jBase(h)),g:"add"}));
+  Object.keys(HABITS).filter(h=>h!=="maths"&&!dn[h]&&(!inPlan.has(h)||(OPT_HAB.has(h)&&!(j.pin||{})["hab|"+h]))).forEach(h=>items.push({t:"hab",id:h,key:"hab|"+h,l:habL(h),k:"hab",ref:h,min:h==="sport"?P.sportDur+P.sportTrajet:jDur(h,jBase(h)),g:"add"}));
   /* 2.42.2 : maths et sciences « en plus » : toujours proposées, même déjà prévues ou faites */
   /* 2.42.5 : plus de « en plus » dans la colonne (le bouton Dupliquer suffit) */
   items.push({t:"pause",l:"Pause",k:"bloc",ref:"",min:15,g:"add"});
@@ -9577,7 +9579,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.48.0";
+const APP_VERSION = "2.48.1";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
