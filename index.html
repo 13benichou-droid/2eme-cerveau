@@ -2644,6 +2644,9 @@ function mlVids(ids,lim){ids=(ids||[]).filter(Boolean);if(!ids.length)return"";
 const mlList=a=>(a&&a.length)?`<ul class="mlul">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
 const mlPer=w=>{const d=today();if(w==="mensuel")return"M"+d.getFullYear()+"-"+d.getMonth();if(w==="trimestriel")return"T"+d.getFullYear()+"-"+Math.floor(d.getMonth()/3);if(w==="annuel")return"A"+d.getFullYear();return"once"};
 const ML_REC=["mensuel","trimestriel","annuel"];
+/* 2.51.0 : quêtes de la vraie vie adaptées à un lycéen, une seule à la fois, peu d'énergie */
+const IRL_Q=[{"id": "q1", "t": "Fais le point sur ton argent", "min": "10 min", "d": "Additionne ce que tu as : liquide, compte, livret. Un seul chiffre suffit, note-le dans tes notes.", "v": [], "when": "etape"}, {"id": "q2", "t": "Demande à tes parents si tu as un livret", "min": "5 min", "d": "Livret A ou Livret jeune à ton nom ? Si oui, demande combien il y a dessus. C'est ta première épargne.", "v": ["cSpVcm_FHzk"], "when": "etape"}, {"id": "q3", "t": "Note tes dépenses pendant une semaine", "min": "2 min par jour", "d": "Chaque soir, note ce que tu as dépensé (sorties, snacks, abonnements). Le but : savoir où part ton argent, pas te priver.", "v": ["I9NIXErlhcA"], "when": "etape"}, {"id": "q4", "t": "Regarde une vidéo Finary sur le PEA", "min": "20 min", "d": "Juste comprendre ce que c'est et pourquoi l'ouvrir tôt. Pas besoin de prendre de notes.", "v": ["d7YuKVAr514"], "when": "etape"}, {"id": "q5", "t": "Choisis ton futur ETF monde", "min": "15 min", "d": "Un ETF monde capitalisant éligible au PEA. Tu le choisis seulement, tu n'achètes rien.", "v": ["RZ48wbPFycQ"], "when": "etape"}, {"id": "q6", "t": "Lis 10 pages de « La psychologie de l'argent »", "min": "20 min", "d": "De Morgan Housel. Des chapitres courts, faciles à lire, sur le comportement face à l'argent.", "v": ["0iWUV-Oeie4"], "when": "etape"}, {"id": "q7", "t": "Prépare l'ouverture de ton PEA Jeunes", "min": "10 min", "d": "Choisis un courtier en ligne peu cher et note ce qu'il faudra (pièce d'identité, RIB). Tu l'ouvriras à 18 ans.", "v": ["bY2P4DLT9Yg"], "when": "etape"}, {"id": "q8", "t": "À tes 18 ans : ouvre ton PEA Jeunes avec 10 €", "min": "30 min", "d": "Le pas-à-pas est dans « Enveloppes & PEA ». Même 10 € suffisent pour « prendre date » : l'avantage fiscal compte à partir de l'ouverture.", "v": ["bY2P4DLT9Yg"], "when": "etape"}];
+if(MACRO.habits)MACRO.habits.checklist=IRL_Q;
 function mlCkDone(p,it){const v=p.ck[it.id];if(!v)return false;return ML_REC.includes(it.when)?v===mlPer(it.when):true}
 function mlAllLessons(){return(MACRO.cours||[]).flatMap(m=>(m.lecons||[]).map(l=>({...l,mod:m})))}
 function mlStats(){const p=mlP(),L=mlAllLessons(),done=L.filter(l=>p.les[l.id]&&p.les[l.id].done).length;
@@ -2678,11 +2681,15 @@ function macroUI(){
 }
 function mlHab(){const H=MACRO.habits||{},p=mlP();
   const groups=[["semaine","Cette semaine"],["mois","Ce mois-ci"],["annee","Cette année"],["mensuel","Chaque mois"],["trimestriel","Chaque trimestre"],["annuel","Chaque année"]];
-  const ck=groups.map(([w,t])=>{const it=(H.checklist||[]).filter(i=>i.when===w);if(!it.length)return"";
+  const L=H.checklist||[],nd=L.filter(i=>mlCkDone(p,i)),cur=L.find(i=>!mlCkDone(p,i));
+  const ck=`<div class="card stack" style="gap:8px"><p class="label" style="margin:0">🌱 Ta quête de la vraie vie · étape ${Math.min(nd.length+1,L.length)} sur ${L.length}</p>
+    ${cur?`<b style="font-size:1.1rem">${esc(cur.t)}</b><span class="small muted">⏱️ ${esc(cur.min||"")}</span><p class="small" style="margin:0">${esc(cur.d)}</p>${mlVids(cur.v,1)}
+    <button class="btn" data-mlck="${cur.id}">✓ C'est fait</button><p class="small muted" style="margin:0">La quête suivante apparaît quand celle-ci est faite. Pas de pression : prends ton temps.</p>`:`<b>Toutes tes quêtes sont faites, bravo !</b>`}
+    ${nd.length?`<details><summary class="small muted">Déjà fait (${nd.length})</summary><ul class="list">${nd.map(i=>`<li><button class="mlck on" data-mlck="${i.id}" aria-pressed="true"><span class="mlbox">✓</span><span><b>${esc(i.t)}</b></span></button></li>`).join("")}</ul></details>`:""}</div>`;
+  const ckOld=groups.map(([w,t])=>{const it=[].filter(i=>i.when===w);if(!it.length)return"";
     return`<div class="card"><p class="label">${t}${ML_REC.includes(w)?" · se décoche à chaque nouvelle période":""}</p><ul class="list">${it.map(i=>{const ok=mlCkDone(p,i);return`<li><button class="mlck ${ok?"on":""}" data-mlck="${i.id}" aria-pressed="${ok}"><span class="mlbox">${ok?"✓":""}</span><span style="min-width:0"><b>${esc(i.t)}</b>${i.d?`<small class="muted">${esc(i.d)}</small>`:""}</span></button>${mlVids(i.v,2)}</li>`}).join("")}</ul></div>`}).join("");
-  return mlBack("🌱 Habitudes dès 18 ans")+
-  (H.rules?`<details class="card aide" open><summary>Les règles d'or</summary><ol class="mlol">${H.rules.map(r=>`<li><b>${esc(r.t)}</b><p class="small">${esc(r.d)}</p>${mlVids(r.v,2)}</li>`).join("")}</ol></details>`:"")+
-  ck+
+  return mlBack("🌱 Habitudes dès 18 ans")+ck+
+  (H.rules?`<details class="card aide"><summary>Les règles d'or</summary><ol class="mlol">${H.rules.map(r=>`<li><b>${esc(r.t)}</b><p class="small">${esc(r.d)}</p>${mlVids(r.v,2)}</li>`).join("")}</ol></details>`:"")+
   (H.moments?`<details class="card aide"><summary>Les grands moments de vie</summary>${H.moments.map(r=>`<div class="mlitem"><b>${esc(r.t)}</b><p class="small">${esc(r.d)}</p>${mlVids(r.v,2)}</div>`).join("")}</details>`:"")+
   (H.mindset?`<details class="card aide"><summary>L'état d'esprit</summary>${H.mindset.map(r=>`<div class="mlitem"><b>${esc(r.t)}</b><p class="small">${esc(r.d)}</p>${mlVids(r.v,2)}</div>`).join("")}</details>`:"");}
 function mlTable(tb){if(!tb||!tb.rows)return"";const C=tb.cols||[];
@@ -9590,7 +9597,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.50.1";
+const APP_VERSION = "2.51.0";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
