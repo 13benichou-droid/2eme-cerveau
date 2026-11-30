@@ -1,61 +1,196 @@
 {
- "updated": "2026-11-27T15:32:32.665Z",
+ "updated": "2026-11-30T17:24:12.727Z",
  "snap": {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 155",
-    "c": "+0,57 %"
+    "v": "8 150",
+    "c": "−0,07 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 244",
-    "c": "+0,85 %"
+    "v": "7 345",
+    "c": "+0,65 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 855",
-    "c": "+1,14 %"
+    "v": "24 443",
+    "c": "+1,30 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "26,69",
-    "c": "−0,41 %"
+    "v": "22,56",
+    "c": "−5,25 %"
    },
    {
     "n": "Brent",
-    "v": "90,9 $",
-    "c": "−3,87 %"
+    "v": "89,0 $",
+    "c": "−6,77 %"
    },
    {
     "n": "Pétrole WTI",
     "v": "83,7 $",
-    "c": "+0,02 %"
+    "c": "+0,70 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 651 $",
-    "c": "+3,26 %"
+    "v": "3 660 $",
+    "c": "+0,57 %"
    },
    {
     "n": "Bitcoin",
-    "v": "59 763 $",
-    "c": "−1,21 %"
+    "v": "58 966 $",
+    "c": "−1,66 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,85 %",
-    "c": "−0,06 pt"
+    "v": "4,97 %",
+    "c": "+0,03 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,095",
-    "c": "−0,22 %"
+    "v": "1,087",
+    "c": "−0,89 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-11-30-semi-conducteurs-nvidia-renforce-la-surv",
+   "src": "Le Figaro",
+   "date": "2026-11-30",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/nvidia-annonce-renforcer-le-controle-de-l-utilisation-de-ses-puces-a-l-etranger-20261130",
+   "t": {
+    "fr": "Semi-conducteurs : Nvidia renforce la surveillance de ses puces à l'international",
+    "en": "Semiconductors: Nvidia tightens oversight on foreign chip distribution"
+   },
+   "s": {
+    "fr": "Le concepteur américain de processeurs Nvidia durcit ses protocoles pour empêcher la redirection illicite de ses composants vers la Chine. Cette initiative intervient à la veille d'une audition de son dirigeant, Jensen Huang, devant le Congrès des États-Unis.",
+    "en": "American processor maker Nvidia is tightening its controls to prevent unauthorized diversion of its components toward Chinese players. The move comes right before its leader, Jensen Huang, testifies before the United States Congress."
+   },
+   "d": {
+    "fr": "Les tensions géopolitiques constituent un risque réglementaire direct capable de limiter les ventes des géants technologiques sur des marchés cruciaux. Pour un trader, surveiller ces contraintes d'exportation est indispensable pour évaluer le potentiel de croissance future de l'action.",
+    "en": "Geopolitical tensions represent a direct regulatory risk capable of restricting tech leaders from selling into crucial foreign markets. For a trader, tracking export curbs is essential to assess a growth stock's future earnings trajectory."
+   },
+   "v": [
+    [
+     "semi-conducteurs",
+     "semiconductors"
+    ],
+    [
+     "risque réglementaire",
+     "regulatory risk"
+    ],
+    [
+     "valeur de croissance",
+     "growth stock"
+    ],
+    [
+     "chaîne d'approvisionnement",
+     "supply chain"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi les restrictions d'exportation de matériel technologique influencent-elles le cours de bourse d'un fabricant ?",
+    "en": "Why do tech export restrictions affect a manufacturer's share price?"
+   },
+   "r": {
+    "fr": "Elles risquent de fermer brutalement l'accès à de vastes marchés acheteurs, ce qui diminue les volumes de ventes et les bénéfices attendus.",
+    "en": "They can suddenly cut off access to huge consumer markets, reducing expected sales volumes and future corporate profits."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-11-30-energie-nette-baisse-du-cout-des-carbura",
+   "src": "Le Figaro",
+   "date": "2026-11-30",
+   "url": "https://www.lefigaro.fr/conso/carburants-les-prix-du-gazole-et-de-l-essence-poursuivent-leur-chute-au-plus-bas-depuis-juillet-20261130",
+   "t": {
+    "fr": "Énergie : nette baisse du coût des carburants à la pompe en France",
+    "en": "Energy: noticeable drop in French fuel pump prices"
+   },
+   "s": {
+    "fr": "Les prix du gazole et de l'essence ont enregistré un net repli sur le territoire français, tombant à leurs plus bas niveaux depuis juillet. Le tarif moyen du diesel a notamment perdu presque huit centimes en l'espace d'une semaine d'après les relevés ministériels.",
+    "en": "Gasoline and diesel prices have declined markedly across France, reaching their lowest marks since July. The average diesel pump price notably dropped by nearly eight cents within a single week according to ministry data."
+   },
+   "d": {
+    "fr": "Le tarif des carburants reflète avec un léger décalage les fluctuations du pétrole brut échangé sur les marchés financiers. Quand l'énergie devient moins chère, cela détend les pressions inflationnistes et redonne du pouvoir d'achat aux consommateurs.",
+    "en": "Fuel pump prices reflect, with a slight lag, the price swings of crude oil traded on financial commodity exchanges. When energy costs fall, inflationary pressures ease and support overall consumer purchasing power."
+   },
+   "v": [
+    [
+     "matières premières",
+     "commodities"
+    ],
+    [
+     "pétrole brut",
+     "crude oil"
+    ],
+    [
+     "marché à terme",
+     "futures market"
+    ],
+    [
+     "pouvoir d'achat",
+     "purchasing power"
+    ]
+   ],
+   "q": {
+    "fr": "De quelle manière un investisseur peut-il anticiper une variation des tarifs du carburant à la pompe ?",
+    "en": "How can an investor anticipate movements in retail fuel prices?"
+   },
+   "r": {
+    "fr": "En analysant l'évolution des contrats à terme de barils de pétrole sur les places de marché avant que les stations n'ajustent leurs prix.",
+    "en": "By following crude oil futures contracts on commodity exchanges before gas stations adjust their local retail prices."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-11-30-luxe-le-groupe-puig-s-empare-de-la-major",
+   "src": "Le Monde",
+   "date": "2026-11-30",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html",
+   "t": {
+    "fr": "Luxe : le groupe Puig s'empare de la majorité de Parfums de Marly",
+    "en": "Luxury: Puig group acquires majority control of Parfums de Marly"
+   },
+   "s": {
+    "fr": "L'entreprise espagnole Puig prend possession de 75 % de la société Artessence, qui chapeaute la marque Parfums de Marly. Cette transaction souligne l'attrait grandissant pour les parfums exclusifs, qui représentent déjà un cinquième des ventes totales de la parfumerie aux États-Unis.",
+    "en": "Spanish beauty company Puig is acquiring 75% of Artessence, the parent firm behind Parfums de Marly. The acquisition highlights strong interest in niche fragrances, which already capture a fifth of total perfume sales in the United States."
+   },
+   "d": {
+    "fr": "Une opération de fusion-acquisition permet à un acquéreur coté de capter rapidement de nouvelles parts de marché et des marges plus solides. Les traders surveillent ce type de rachat pour repérer les segments les plus dynamiques et rentables d'une industrie.",
+    "en": "A merger and acquisition deal lets a listed company swiftly secure market share and capture stronger profit margins. Traders track these takeovers to identify the most lucrative and rapidly expanding niches within an industry."
+   },
+   "v": [
+    [
+     "fusion-acquisition",
+     "mergers and acquisitions"
+    ],
+    [
+     "prise de participation majoritaire",
+     "majority stake"
+    ],
+    [
+     "part de marché",
+     "market share"
+    ],
+    [
+     "marge bénéficiaire",
+     "profit margin"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi un géant industriel privilégie-t-il souvent le rachat d'une marque de niche plutôt que de créer un nouveau label en interne ?",
+    "en": "Why does an industry giant often prefer acquiring an existing niche label over building one from scratch?"
+   },
+   "r": {
+    "fr": "Racheter une marque déjà établie évite des années de développement commercial et garantit immédiatement une clientèle fidèle prête à payer des prix élevés.",
+    "en": "Buying an established brand skips years of brand development and instantly delivers loyal buyers willing to pay premium prices."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-11-27-la-france-entre-en-recession-au-troisiem",
    "src": "Le Figaro",
@@ -1270,155 +1405,20 @@
     "en": "It is a situation where asset values rise excessively before plunging sharply when it bursts."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-16-lancement-d-une-augmentation-de-capital-",
-   "src": "Le Monde",
-   "date": "2026-11-16",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/16/eramet-l-etat-sacrifie-les-petits-et-grands-actionnaires-minoritaires-sur-l-autel-de-la-souverainete-nationale_6811684_3234.html",
-   "t": {
-    "fr": "Lancement d'une augmentation de capital chez Eramet",
-    "en": "Eramet Launches Capital Increase"
-   },
-   "s": {
-    "fr": "Le groupe minier Eramet cherche à lever 500 millions d'euros pour assainir sa situation financière. Cette opération renforce la participation publique à 47 % au détriment des actionnaires minoritaires et de la famille Duval.",
-    "en": "Mining group Eramet is raising 500 million euros to strengthen its financial standing. This operation increases the state's stake to 47% while diluting minority shareholders and the Duval family."
-   },
-   "d": {
-    "fr": "Lorsqu'une entreprise crée de nouvelles actions, cela réduit la proportion du capital détenue par les investisseurs existants qui n'achètent pas de nouveaux titres. Pour un trader, la perspective d'une telle dilution entraîne généralement des tensions à la baisse sur le cours de bourse.",
-    "en": "When a company issues new shares, it reduces the ownership percentage of existing investors who do not purchase the new stock. For a trader, news of stock dilution typically exerts downward pressure on the share price."
-   },
-   "v": [
-    [
-     "augmentation de capital",
-     "capital increase"
-    ],
-    [
-     "actionnaire minoritaire",
-     "minority shareholder"
-    ],
-    [
-     "levée de fonds",
-     "fundraising"
-    ],
-    [
-     "dilution",
-     "dilution"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi une augmentation de capital peut-elle déplaire aux actionnaires minoritaires ?",
-    "en": "Why might minority shareholders dislike a capital increase?"
-   },
-   "r": {
-    "fr": "Elle réduit leur pourcentage de détention dans l'entreprise s'ils ne réinvestissent pas pour maintenir leur part.",
-    "en": "It lowers their ownership percentage in the company unless they invest more money to maintain their share."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-16-baisse-de-remuneration-pour-les-obligati",
-   "src": "Le Monde",
-   "date": "2026-11-16",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/16/miser-sur-les-risques-de-catastrophes-naturelles-rapporte-moins_6811732_3234.html",
-   "t": {
-    "fr": "Baisse de rémunération pour les obligations catastrophes",
-    "en": "Yields Decline for Catastrophe Bonds"
-   },
-   "s": {
-    "fr": "Après avoir offert des gains élevés proches de 10 % en 2023, les obligations catastrophes attirent un grand nombre d'investisseurs. Cet engouement provoque toutefois une diminution de leur rendement, alors même que les événements climatiques s'intensifient.",
-    "en": "Following strong returns close to 10% in 2023, catastrophe bonds continue to attract investor interest. However, this popularity is driving yields down even as climate-related risks become more severe."
-   },
-   "d": {
-    "fr": "En finance, une forte demande pour un actif tend à réduire sa rentabilité future pour les nouveaux acheteurs. Les traders doivent donc mesurer si la rémunération proposée couvre encore suffisamment le risque environnemental sous-jacent.",
-    "en": "In finance, high demand for an asset tends to reduce its future return for buyers. Traders must continuously assess whether the offered yield adequately compensates for the underlying environmental risk."
-   },
-   "v": [
-    [
-     "obligation catastrophe",
-     "catastrophe bond"
-    ],
-    [
-     "rendement",
-     "yield"
-    ],
-    [
-     "marché obligataire",
-     "bond market"
-    ],
-    [
-     "prime de risque",
-     "risk premium"
-    ]
-   ],
-   "q": {
-    "fr": "Que se passe-t-il pour un investisseur en obligation catastrophe lorsqu'un sinistre majeur survient ?",
-    "en": "What happens to a catastrophe bond investor when a major disaster occurs?"
-   },
-   "r": {
-    "fr": "L'investisseur peut perdre une partie ou la totalité de son capital pour financer les indemnisions prévues.",
-    "en": "The investor risks losing part or all of their capital to help cover the contractual damages."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-16-la-banque-revolut-sous-tutelle-judiciair",
-   "src": "Le Figaro",
-   "date": "2026-11-16",
-   "url": "https://www.lefigaro.fr/societes/en-italie-la-banque-revolut-placee-sous-administration-judiciaire-pour-des-controles-antiblanchiment-insuffisants-20261116",
-   "t": {
-    "fr": "La banque Revolut sous tutelle judiciaire en Italie",
-    "en": "Revolut Placed Under Judicial Administration in Italy"
-   },
-   "s": {
-    "fr": "Le tribunal de Milan a placé les activités de Revolut sous administration judiciaire en raison de contrôles insuffisants sur l'origine des fonds. Les autorités reprochent à la banque en ligne d'avoir facilité les opérations de personnes ciblées par des enquêtes pour blanchiment ou fraude.",
-    "en": "A Milan court placed Revolut under judicial administration due to inadequate anti-money laundering controls. Authorities stated that the online bank's failures facilitated transactions for individuals facing criminal investigations."
-   },
-   "d": {
-    "fr": "La conformité réglementaire est cruciale pour le secteur bancaire car des faiblesses internes entraînent des sanctions et un risque de réputation. Pour les investisseurs, ces ennuis juridiques pénalisent souvent la valeur globale de l'entreprise.",
-    "en": "Regulatory compliance is critical for banking as internal control weaknesses lead to legal sanctions and reputational risk. For investors, such legal troubles often negatively impact the company's valuation."
-   },
-   "v": [
-    [
-     "banque en ligne",
-     "online bank"
-    ],
-    [
-     "blanchiment d'argent",
-     "money laundering"
-    ],
-    [
-     "administration judiciaire",
-     "judicial administration"
-    ],
-    [
-     "contrôle interne",
-     "internal control"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi les failles de contrôle anti-blanchiment représentent-elles un danger majeur pour une néobanque ?",
-    "en": "Why do anti-money laundering control failures represent a major threat to a neobank?"
-   },
-   "r": {
-    "fr": "Elles exposent l'établissement à des poursuites judiciaires et dégradent la confiance des clients comme des marchés.",
-    "en": "They expose the institution to legal action and undermine trust from customers and financial markets."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
-  "date": "2026-11-25",
-  "q": "De combien le groupe Rémy Cointreau envisage-t-il de réduire ses effectifs mondiaux ?",
+  "date": "2026-11-30",
+  "q": "Quel pourcentage du capital de la holding Artessence a été cédé à l'entreprise espagnole Puig ?",
   "choices": [
-   "Entre 5% et 8%",
-   "Entre 8% et 10%",
-   "Entre 12% et 15%",
-   "Entre 18% et 20%"
+   "25 %",
+   "50 %",
+   "75 %",
+   "100 %"
   ],
   "a": 2,
-  "expl": "Les documents présentés par le spécialiste des spiritueux prévoient une diminution d'effectifs comprise entre 12% et 15% au niveau mondial. En France, la baisse maximale envisagée est de 14%, contre 16% à l'international.",
-  "src": "Le Figaro",
-  "url": "https://www.lefigaro.fr/societes/le-geant-des-spiritueux-remy-cointreau-souhaite-reduire-de-12-a-15-ses-effectifs-20261125"
+  "expl": "[object Object]",
+  "src": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html"
  }
 }
