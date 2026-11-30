@@ -6053,7 +6053,7 @@ const srsSib=cid=>cid.slice(0,-1)+(cid.endsWith(">0")?"1":"0");
 function srsLog(dk){const r=(srsDoc().rev||{})[todayK()]||{};return r[dk]||{n:0,r:0,a:0,ok:0}}
 function srsScan(deck){const DKS=srsDecks(),D=DKS[deck],learn=[],rev=[],fresh=[];let tot=0,known=0;
   if(!D)return{learn,rev,fresh,tot,known,revLeft:0};
-  const C=srsCards(),t=todayK(),lg=srsLog(deck),newLeft=(srsDoc().pauseNew||{})[deck]===t?0:Math.max(0,(D.nd??10)-lg.n);
+  const C=srsCards(),t=todayK(),lg=srsLog(deck),PN=srsDoc().pauseNew||{},newLeft=((PN[deck]||"")>=t||(/^ses/.test(deck)&&(PN.ses||"")>=t))?0:Math.max(0,(D.nd??10)-lg.n);
   for(const n of srsNotes(deck))for(const cid of srsCids(n,(n.d&&n.d!==deck&&DKS[n.d])||D)){const c=C[cid];tot++;if(c&&c.sus)continue;
     const sc=C[srsSib(cid)],bur=!!(sc&&sc.last===t&&!(c&&(c.s===1||c.s===3)));
     if(srsIsNew(c)){if(!bur&&fresh.length<newLeft&&srsNewOk(cid,C))fresh.push(cid);continue}
@@ -9587,7 +9587,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.48.3";
+const APP_VERSION = "2.48.4";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
