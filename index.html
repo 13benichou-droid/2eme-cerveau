@@ -7427,6 +7427,7 @@ function pageProg(){
     ${wgOff("py")?"":progTile("py","🐍",py[0],"leçons de Python",null)}
     ${progTile("fin","💹",String(p.xp),`XP Trading Lab · ${L.name}`,L.to?(p.xp-L.from)/(L.to-L.from):1)}
     ${progTile("cg","🌍",String(cgN),"quiz de culture G",null)}
+    ${(()=>{const N=wgSafe(()=>objScore().N);const m=N&&N.maths;return progTile("pron","📐",m!=null?pnNum(Math.round(m*100)/100):"—",m!=null?`moyenne de maths${N.stale?" · trimestre précédent":""} · visé 17`:"moyenne de maths : pas encore de note",m!=null?Math.max(0,Math.min(1,(m-10)/(OBJ_CIBLE-10))):0)})()}
   </div>
 `}
 
@@ -9588,7 +9589,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.49.0";
+const APP_VERSION = "2.49.1";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
