@@ -4496,7 +4496,7 @@ function planDay(d){
     if(fb&&t>=fb.a){fb.used=1;plan.push(fb.pin?{...fb}:{...fb,a:Math.max(fb.a,t)});t=Math.max(t,fb.b);since=0;continue}
     if(t>=stop)break;
     const lim=Math.min(fb?fb.a:stop,stop);
-    if(!jd.nap&&since>=50&&lim-t>=25){plan.push({a:t,b:t+10,k:"pause",auto:1,l:"Pause : bouge, bois de l'eau"});t+=10;since=0;continue}
+    /* 2.51.1 : plus de pauses ajoutées automatiquement (le bloc « Pause » reste dans Ajouter) */if(false&&since>=50&&lim-t>=25){plan.push({a:t,b:t+10,k:"pause",auto:1,l:"Pause : bouge, bois de l'eau"});t+=10;since=0;continue}
     const i=q.findIndex(x=>x.min<=lim-t);
     if(i<0){if(fb&&fb.a<stop&&fb.a>t){if(fb.a-t>=5&&!jd.nofree)plan.push({a:t,b:fb.a,k:"libre",auto:1,l:"Temps libre"});t=fb.a;continue}break}
     const x=q.splice(i,1)[0];plan.push({...x,a:t,b:t+x.min});t+=x.min;since=x.ref==="sport"?0:since+x.min;
@@ -9597,7 +9597,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.51.0";
+const APP_VERSION = "2.51.1";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
