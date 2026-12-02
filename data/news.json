@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:24:12.727Z",
+ "updated": "2026-12-02T00:17:25.790Z",
  "snap": {
   "date": "2026-11-30",
   "items": [
@@ -10,52 +10,187 @@
    },
    {
     "n": "S&P 500",
-    "v": "7 345",
-    "c": "+0,65 %"
+    "v": "7 404",
+    "c": "+0,81 %"
    },
    {
     "n": "Nasdaq",
-    "v": "24 443",
-    "c": "+1,30 %"
+    "v": "24 800",
+    "c": "+1,31 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "22,56",
-    "c": "−5,25 %"
+    "v": "19,26",
+    "c": "−12,30 %"
    },
    {
     "n": "Brent",
-    "v": "89,0 $",
-    "c": "−6,77 %"
+    "v": "91,8 $",
+    "c": "−4,00 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "83,7 $",
-    "c": "+0,70 %"
+    "v": "86,2 $",
+    "c": "+4,59 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 660 $",
-    "c": "+0,57 %"
+    "v": "3 623 $",
+    "c": "−1,18 %"
    },
    {
     "n": "Bitcoin",
-    "v": "58 966 $",
-    "c": "−1,66 %"
+    "v": "59 762 $",
+    "c": "+0,38 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,97 %",
-    "c": "+0,03 pt"
+    "v": "5,05 %",
+    "c": "+0,13 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,087",
-    "c": "−0,89 %"
+    "v": "1,086",
+    "c": "−0,20 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-02-disparition-de-warren-buffett-figure-emb",
+   "src": "Financial Times",
+   "date": "2026-12-02",
+   "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+   "t": {
+    "fr": "Disparition de Warren Buffett, figure emblématique de la finance mondiale",
+    "en": "Death of Warren Buffett, Iconic Figure of Global Finance"
+   },
+   "s": {
+    "fr": "L'investisseur américain Warren Buffett est décédé à l'âge de 96 ans. Surnommé l'Oracle d'Omaha, sa disparition marque la fin d'une époque majeure pour sa société Berkshire Hathaway. Il s'était illustré par ses succès boursiers exceptionnels tout au long de l'évolution du capitalisme américain.",
+    "en": "American investor Warren Buffett has passed away at the age of 96. Nicknamed the Oracle of Omaha, his death marks the end of a major era for his company Berkshire Hathaway. He was renowned for his outstanding stock market achievements throughout the evolution of American capitalism."
+   },
+   "d": {
+    "fr": "Pour un apprenti trader, le parcours de Warren Buffett incarne la stratégie de l'investissement de valeur axée sur la durée. La réaction des marchés après le décès d'un dirigeant historique illustre aussi l'impact de la gouvernance sur les cours boursiers.",
+    "en": "For a novice trader, Warren Buffett's career embodies long-term value investing. The market reaction following the loss of a historic leader also illustrates how executive management impacts stock prices."
+   },
+   "v": [
+    [
+     "Société holding",
+     "Holding company"
+    ],
+    [
+     "Investissement de valeur",
+     "Value investing"
+    ],
+    [
+     "Cours boursier",
+     "Stock price"
+    ],
+    [
+     "Capitalisation",
+     "Market capitalization"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi la perte d'un dirigeant célèbre affecte-t-elle le cours de bourse d'une entreprise ?",
+    "en": "Why does the loss of a famous CEO affect a company's stock price?"
+   },
+   "r": {
+    "fr": "L'incertitude entourant la future stratégie et le remplacement d'un leader charismatique crée de la méfiance chez les investisseurs.",
+    "en": "Uncertainty surrounding future strategy and the replacement of a charismatic leader creates caution among investors."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-01-asml-pris-dans-la-guerre-technologique-e",
+   "src": "Le Monde",
+   "date": "2026-12-01",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
+   "t": {
+    "fr": "ASML pris dans la guerre technologique et commerciale entre les États-Unis et la Chine",
+    "en": "ASML Caught in the Tech and Trade War Between the US and China"
+   },
+   "s": {
+    "fr": "Le groupe néerlandais ASML fait face aux répercussions du conflit opposant Washington à Pékin. Le durcissement des sanctions américaines risque de lui bloquer la vente d'équipements de fabrication de puces à destination du marché chinois. Cette situation fragilise les activités du leader européen des semi-conducteurs.",
+    "en": "Dutch group ASML is facing the fallout from the conflict between Washington and Beijing. Stricter US sanctions risk blocking its sales of chip-making equipment to the Chinese market. This situation weakens the business of the European semiconductor leader."
+   },
+   "d": {
+    "fr": "Ce dossier montre aux débutants l'effet du risque géopolitique sur la santé financière des grands groupes technologiques. Des restrictions d'exportation imposées par un gouvernement peuvent subitement réduire le chiffre d'affaires potentiel d'une entreprise cotée.",
+    "en": "This case highlights to beginners the impact of geopolitical risk on the financial health of tech giants. Export restrictions imposed by a government can abruptly reduce a listed company's potential revenue."
+   },
+   "v": [
+    [
+     "Semi-conducteur",
+     "Semiconductor"
+    ],
+    [
+     "Restriction d'exportation",
+     "Export restriction"
+    ],
+    [
+     "Risque géopolitique",
+     "Geopolitical risk"
+    ],
+    [
+     "Chiffre d'affaires",
+     "Revenue"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est l'impact potentiel des décisions politiques internationales sur une entreprise exportatrice ?",
+    "en": "What is the potential impact of international political decisions on an exporting company?"
+   },
+   "r": {
+    "fr": "Elles peuvent fermer des marchés stratégiques et entraîner une baisse brutale des ventes anticipées par les marchés.",
+    "en": "They can close strategic markets and cause a sharp drop in sales expected by the markets."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-01-immobilier-en-france-baisses-de-prix-et-",
+   "src": "franceinfo",
+   "date": "2026-12-01",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/immobilier-c-est-le-moment-de-negocier-les-prix-a-la-baisse_8310099.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Immobilier en France : baisses de prix et hausse des taux d'intérêt",
+    "en": "French Real Estate: Price Cuts and Higher Interest Rates"
+   },
+   "s": {
+    "fr": "En France, environ huit logements sur dix se vendent désormais à un prix inférieur à l'estimation initiale. Les taux de crédit immobilier oscillent autour de 4 % sur 20 à 25 ans, ce qui fait hésiter une partie des acquéreurs. Cependant, les personnes en capacité d'acheter bénéficient d'une marge de négociation accrue.",
+    "en": "In France, nearly eight out of ten properties now sell below their initial asking price. Mortgage rates hover around 4% over 20 to 25 years, causing some buyers to hesitate. However, those capable of buying enjoy increased bargaining power."
+   },
+   "d": {
+    "fr": "La hausse des taux d'emprunt renchérit le coût global du crédit et diminue le pouvoir d'achat des acheteurs. Cette dynamique pousse les vendeurs à réviser leurs tarifs à la baisse pour réussir à conclure les transactions.",
+    "en": "Rising borrowing rates increase overall credit costs and reduce buyers' purchasing power. This dynamic forces sellers to lower their prices to successfully close deals."
+   },
+   "v": [
+    [
+     "Taux d'intérêt",
+     "Interest rate"
+    ],
+    [
+     "Crédit immobilier",
+     "Mortgage"
+    ],
+    [
+     "Pouvoir d'achat",
+     "Purchasing power"
+    ],
+    [
+     "Marge de négociation",
+     "Bargaining leverage"
+    ]
+   ],
+   "q": {
+    "fr": "Comment le coût du crédit influence-t-il la valeur des biens sur le marché ?",
+    "en": "How does borrowing cost influence asset values on the market?"
+   },
+   "r": {
+    "fr": "Lorsque le coût du crédit augmente, la capacité d'emprunt des acquéreurs diminue, ce qui tire les prix de vente vers le bas.",
+    "en": "When borrowing costs rise, buyers' borrowing capacity declines, putting downward pressure on selling prices."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-11-30-semi-conducteurs-nvidia-renforce-la-surv",
    "src": "Le Figaro",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "Pour prévenir les risques de surendettement des consommateurs.",
     "en": "To prevent consumer over-indebtedness risks."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-17-chute-importante-du-cours-de-l-or-sur-le",
-   "src": "Le Figaro",
-   "date": "2026-11-17",
-   "url": "https://www.lefigaro.fr/conjoncture/une-chute-de-31-depuis-le-debut-de-l-annee-le-cours-de-l-or-tombe-a-son-plus-bas-depuis-octobre-2025-20261117",
-   "t": {
-    "fr": "Chute importante du cours de l'or sur les marchés",
-    "en": "Significant drop in gold prices on the markets"
-   },
-   "s": {
-    "fr": "Le prix du métal précieux a fortement baissé depuis le début de l'année. Cette baisse fait suite à un record atteint en début d'année et est influencée par l'inflation aux États-Unis.",
-    "en": "The price of the precious metal has dropped sharply since the beginning of the year. This fall follows a record reached earlier in the year and is influenced by US inflation."
-   },
-   "d": {
-    "fr": "En trading, l'or est souvent considéré comme une valeur refuge en période d'incertitude économique. Sa baisse montre que les conditions de marché évoluent et que les investisseurs réajustent leurs portefeuilles face aux données économiques américaines.",
-    "en": "In trading, gold is often seen as a safe haven during economic uncertainty. Its decline shows that market conditions are shifting and investors are readjusting their portfolios in response to US economic data."
-   },
-   "v": [
-    [
-     "valeur refuge",
-     "safe haven"
-    ],
-    [
-     "cours",
-     "price"
-    ],
-    [
-     "métal précieux",
-     "precious metal"
-    ],
-    [
-     "inflation",
-     "inflation"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi l'or est-il traditionnellement surveillé de près par les traders ?",
-    "en": "Why is gold traditionally monitored closely by traders?"
-   },
-   "r": {
-    "fr": "Parce qu'il sert souvent de protection aux investisseurs lorsque l'économie ou l'inflation deviennent instables.",
-    "en": "Because it often acts as protection for investors when the economy or inflation becomes unstable."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-17-forte-baisse-de-l-action-deutsche-bank-e",
-   "src": "Le Figaro",
-   "date": "2026-11-17",
-   "url": "https://www.lefigaro.fr/societes/deutsche-bank-chute-en-bourse-de-pres-de-6-apres-une-enquete-sur-une-fuite-de-documents-internes-20261117",
-   "t": {
-    "fr": "Forte baisse de l'action Deutsche Bank en Bourse",
-    "en": "Sharp drop in Deutsche Bank stock on the stock exchange"
-   },
-   "s": {
-    "fr": "L'action de la banque allemande a chuté à la suite de la publication d'une vaste enquête reposant sur des documents internes ayant fuité. Le ministre des Finances du pays a demandé des explications transparentes à l'établissement.",
-    "en": "The German bank's stock tumbled following the publication of a major investigation based on leaked internal documents. The country's finance minister has asked the institution for transparent explanations."
-   },
-   "d": {
-    "fr": "Cet événement illustre le risque de réputation en Bourse, où une mauvaise nouvelle ou un scandale fait immédiatement chuter la valeur d'une entreprise. Pour un trader, suivre l'actualité des entreprises est indispensable pour anticiper ces variations soudaines.",
-    "en": "This event illustrates reputation risk in the stock market, where bad news or a scandal immediately causes a company's value to drop. For a trader, following corporate news is essential to anticipate these sudden variations."
-   },
-   "v": [
-    [
-     "action",
-     "stock"
-    ],
-    [
-     "Bourse",
-     "stock exchange"
-    ],
-    [
-     "valeur",
-     "value"
-    ],
-    [
-     "risque",
-     "risk"
-    ]
-   ],
-   "q": {
-    "fr": "Quel impact direct une mauvaise nouvelle ou une enquête a-t-elle généralement sur l'action d'une entreprise ?",
-    "en": "What direct impact does bad news or an investigation generally have on a company's stock?"
-   },
-   "r": {
-    "fr": "Elle entraîne souvent une baisse de sa valeur en Bourse car les investisseurs vendent leurs titres par précaution.",
-    "en": "It often leads to a drop in its stock market value as investors sell their shares as a precaution."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-17-alerte-sur-une-possible-bulle-financiere",
-   "src": "Le Figaro",
-   "date": "2026-11-17",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/l-ia-est-une-bulle-qui-va-exploser-a-court-terme-alerte-l-ancien-president-du-gendarme-boursier-americain-20261117",
-   "t": {
-    "fr": "Alerte sur une possible bulle financière liée à l'intelligence artificielle",
-    "en": "Warning about a potential financial bubble related to artificial intelligence"
-   },
-   "s": {
-    "fr": "Un ancien régulateur boursier américain prévient que les investissements massifs dans l'intelligence artificielle pourraient provoquer une crise rapide. Il estime que cette bulle finira par éclater à court terme.",
-    "en": "A former US securities regulator warns that massive investments in artificial intelligence could trigger a rapid crisis. He believes this bubble will eventually burst in the short term."
-   },
-   "d": {
-    "fr": "En finance, une bulle se forme lorsque les prix d'un secteur montent excessivement par rapport à leur valeur réelle en raison d'un engouement spéculatif. Lorsqu'elle éclate, les cours s'effondrent brutalement, ce qui représente un risque majeur pour les investisseurs imprudents.",
-    "en": "In finance, a bubble forms when asset prices rise excessively relative to their real value due to speculative hype. When it bursts, prices collapse sharply, posing a major risk for careless investors."
-   },
-   "v": [
-    [
-     "bulle",
-     "bubble"
-    ],
-    [
-     "investissement",
-     "investment"
-    ],
-    [
-     "crise",
-     "crisis"
-    ],
-    [
-     "spéculation",
-     "speculation"
-    ]
-   ],
-   "q": {
-    "fr": "Qu'appelle-t-on une bulle financière sur les marchés ?",
-    "en": "What is a financial bubble in the markets?"
-   },
-   "r": {
-    "fr": "C'est une situation où la valeur d'actifs monte de façon exagérée avant de chuter brutalement lors de son éclatement.",
-    "en": "It is a situation where asset values rise excessively before plunging sharply when it bursts."
    },
    "ia": "Gemini"
   }
