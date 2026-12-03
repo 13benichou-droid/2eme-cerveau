@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-02T00:17:25.790Z",
+ "updated": "2026-12-03T05:33:08.934Z",
  "snap": {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 150",
-    "c": "−0,07 %"
+    "v": "8 359",
+    "c": "+1,72 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 404",
-    "c": "+0,81 %"
+    "v": "7 401",
+    "c": "−0,04 %"
    },
    {
     "n": "Nasdaq",
-    "v": "24 800",
-    "c": "+1,31 %"
+    "v": "24 689",
+    "c": "−0,45 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "19,26",
-    "c": "−12,30 %"
+    "v": "18,38",
+    "c": "−4,57 %"
    },
    {
     "n": "Brent",
-    "v": "91,8 $",
-    "c": "−4,00 %"
+    "v": "92,2 $",
+    "c": "−3,28 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "86,2 $",
-    "c": "+4,59 %"
+    "v": "86,7 $",
+    "c": "−0,36 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 623 $",
-    "c": "−1,18 %"
+    "v": "3 676 $",
+    "c": "−0,11 %"
    },
    {
     "n": "Bitcoin",
-    "v": "59 762 $",
-    "c": "+0,38 %"
+    "v": "57 771 $",
+    "c": "−3,10 %"
    },
    {
     "n": "US 10 ans",
-    "v": "5,05 %",
-    "c": "+0,13 pt"
+    "v": "5,08 %",
+    "c": "+0,02 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,086",
-    "c": "−0,20 %"
+    "v": "1,082",
+    "c": "−0,33 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-03-les-fonds-obligataires-s-orientent-vers-",
+   "src": "Financial Times",
+   "date": "2026-12-03",
+   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+   "t": {
+    "fr": "Les fonds obligataires s'orientent vers l'intelligence artificielle",
+    "en": "Bond funds shift focus towards artificial intelligence"
+   },
+   "s": {
+    "fr": "Les obligations liées à la technologie et aux données représentent désormais une part plus importante des indices obligataires américains. Cette hausse montre comment un placement traditionnellement jugé stable intègre les tendances technologiques. Les investisseurs cherchent ainsi à s'exposer à la croissance de ce secteur à travers la dette.",
+    "en": "Tech and data-related bonds now account for a larger share of US broad bond indices. This increase shows how a traditionally stable investment integrates tech trends. Investors are thus seeking exposure to this sector's growth through debt."
+   },
+   "d": {
+    "fr": "En trading, analyser l'évolution des indices obligataires permet de comprendre où va l'argent des investisseurs prudents. Quand les obligations se lient à l'intelligence artificielle, cela signale que même les actifs dits de père de famille parient sur cette innovation.",
+    "en": "In trading, analyzing bond index trends helps understand where cautious investors' money is going. When bonds link to artificial intelligence, it signals that even defensive assets are betting on this innovation."
+   },
+   "v": [
+    [
+     "obligation",
+     "bond"
+    ],
+    [
+     "indice",
+     "index"
+    ],
+    [
+     "actif",
+     "asset"
+    ],
+    [
+     "dette",
+     "debt"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi un investisseur en obligations s'intéresserait-il à l'intelligence artificielle ?",
+    "en": "Why would a bond investor be interested in artificial intelligence?"
+   },
+   "r": {
+    "fr": "Pour profiter de la croissance de ce secteur tout en investissant dans des titres de créance technologiques.",
+    "en": "To benefit from the sector's growth while investing in tech debt securities."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-03-stellantis-envisage-de-partager-une-usin",
+   "src": "Le Monde",
+   "date": "2026-12-03",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/03/stellantis-pret-a-partager-une-usine-allemande-en-difficulte-avec-un-constructeur-chinois_6817825_3234.html",
+   "t": {
+    "fr": "Stellantis envisage de partager une usine en Allemagne avec un constructeur chinois",
+    "en": "Stellantis considers sharing a German plant with a Chinese automaker"
+   },
+   "s": {
+    "fr": "Le groupe automobile cherche des solutions pour une usine en difficulté en Allemagne qui affiche une faible production. Des fabricants venus de Chine ont visité le site pour explorer de possibles synergies. Cette démarche illustre les mutations en cours dans l'industrie automobile mondiale.",
+    "en": "The automotive group is looking for solutions for a struggling plant in Germany with low production. Manufacturers from China have visited the site to explore potential synergies. This move illustrates ongoing shifts in the global auto industry."
+   },
+   "d": {
+    "fr": "Pour un trader, les alliances industrielles influencent directement la valeur boursière et la compétitivité des entreprises concernées. Suivre ces rapprochements aide à anticiper les stratégies d'expansion géographique des acteurs du marché.",
+    "en": "For a trader, industrial alliances directly impact the market value and competitiveness of the companies involved. Monitoring these partnerships helps anticipate market players' geographic expansion strategies."
+   },
+   "v": [
+    [
+     "constructeur",
+     "automaker"
+    ],
+    [
+     "usine",
+     "plant"
+    ],
+    [
+     "production",
+     "output"
+    ],
+    [
+     "action",
+     "stock"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est l'objectif d'une telle collaboration pour une usine en difficulté ?",
+    "en": "What is the goal of such a collaboration for a struggling plant?"
+   },
+   "r": {
+    "fr": "Trouver de nouvelles dynamiques de production et faire face aux défis du marché automobile.",
+    "en": "To find new production dynamics and face the challenges of the automotive market."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-03-baisse-record-des-prix-du-carburant-en-n",
+   "src": "BBC",
+   "date": "2026-12-03",
+   "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+   "t": {
+    "fr": "Baisse record des prix du carburant en novembre",
+    "en": "Record drop in fuel prices in November"
+   },
+   "s": {
+    "fr": "Les tarifs de l'essence ont enregistré leur plus forte baisse mensuelle historique au cours du mois dernier. Malgré ce recul notable, les prix restent plus élevés qu'avant le conflit géopolitique impliquant les États-Unis, Israël et l'Iran. Cette volatilité des matières premières impacte directement le pouvoir d'achat.",
+    "en": "Gasoline prices recorded their largest historical monthly drop over the past month. Despite this notable decline, prices remain higher than before the geopolitical conflict involving the US, Israel, and Iran. This commodity volatility directly impacts purchasing power."
+   },
+   "d": {
+    "fr": "Sur les marchés des matières premières, le pétrole et ses produits raffinés connaissent de fortes variations influencées par l'actualité géopolitique. Un trader surveille ces fluctuations car elles modifient les coûts de transport et l'inflation globale.",
+    "en": "In commodity markets, oil and refined products experience sharp variations driven by geopolitical news. A trader monitors these fluctuations because they alter transport costs and overall inflation."
+   },
+   "v": [
+    [
+     "matière première",
+     "commodity"
+    ],
+    [
+     "pétrole",
+     "oil"
+    ],
+    [
+     "inflation",
+     "inflation"
+    ],
+    [
+     "volatilité",
+     "volatility"
+    ]
+   ],
+   "q": {
+    "fr": "Les prix du carburant sont-ils revenus à leur niveau d'avant conflit ?",
+    "en": "Have fuel prices returned to their pre-conflict level?"
+   },
+   "r": {
+    "fr": "Non, ils demeurent nettement plus chers qu'auparavant malgré la baisse mensuelle.",
+    "en": "No, they remain significantly more expensive than before despite the monthly drop."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-02-disparition-de-warren-buffett-figure-emb",
    "src": "Financial Times",
@@ -1270,155 +1405,20 @@
     "en": "Investors generally see their shares transferred or converted into the new entity taking over asset management."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-18-le-poids-economique-des-achats-integres-",
-   "src": "Le Figaro",
-   "date": "2026-11-18",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/sortie-de-gta-vi-les-achats-integres-dans-les-jeux-video-cette-manne-cachee-qui-pese-de-plus-en-plus-lourd-pour-les-editeurs-20261118",
-   "t": {
-    "fr": "Le poids économique des achats intégrés dans le jeu vidéo",
-    "en": "The economic impact of in-game purchases"
-   },
-   "s": {
-    "fr": "Les éditeurs de jeux vidéo génèrent des revenus croissants grâce aux achats in-game. Rockstar Games est particulièrement reconnu pour son expertise dans ce modèle économique.",
-    "en": "Video game publishers are generating increasing revenue through in-game purchases. Rockstar Games is particularly recognized for its expertise in this business model."
-   },
-   "d": {
-    "fr": "Ces achats représentent une source de revenus récurrente et prévisible pour les entreprises. Pour un trader, cela signifie que la valeur d'un éditeur ne dépend plus seulement de la vente initiale du jeu.",
-    "en": "These purchases represent a recurring and predictable revenue stream for companies. For a trader, this means a publisher's value no longer depends solely on the initial game sale."
-   },
-   "v": [
-    [
-     "chiffre d'affaires",
-     "revenue"
-    ],
-    [
-     "modèle économique",
-     "business model"
-    ],
-    [
-     "revenus récurrents",
-     "recurring revenue"
-    ],
-    [
-     "valorisation",
-     "valuation"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi les achats intégrés sont-ils attractifs pour les investisseurs ?",
-    "en": "Why are in-game purchases attractive to investors?"
-   },
-   "r": {
-    "fr": "Ils assurent des flux de trésorerie réguliers après la sortie du jeu.",
-    "en": "They ensure regular cash flows after the game's release."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-18-incertitudes-sur-la-croissance-economiqu",
-   "src": "Le Figaro",
-   "date": "2026-11-18",
-   "url": "https://www.lefigaro.fr/conjoncture/la-prevision-de-croissance-de-1-pour-2027-est-a-risque-reconnait-roland-lescure-20261118",
-   "t": {
-    "fr": "Incertitudes sur la croissance économique française en 2027",
-    "en": "Uncertainties regarding French economic growth in 2027"
-   },
-   "s": {
-    "fr": "Le ministre de l'Économie a admis que la prévision de croissance de 1 % pour 2027 est menacée. Le gouvernement pourrait devoir ajuster ses dépenses pour équilibrer le budget.",
-    "en": "The Minister of Economy admitted that the 1% growth forecast for 2027 is at risk. The government may need to adjust spending to balance the budget."
-   },
-   "d": {
-    "fr": "La croissance est un indicateur clé qui influence la confiance des marchés envers un pays. Une révision à la baisse peut entraîner une hausse des taux d'emprunt de l'État.",
-    "en": "Growth is a key indicator that influences market confidence in a country. A downward revision can lead to an increase in government borrowing rates."
-   },
-   "v": [
-    [
-     "croissance",
-     "growth"
-    ],
-    [
-     "budget",
-     "budget"
-    ],
-    [
-     "déficit",
-     "deficit"
-    ],
-    [
-     "taux d'intérêt",
-     "interest rates"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est l'impact d'une croissance plus faible que prévu sur les finances publiques ?",
-    "en": "What is the impact of lower-than-expected growth on public finances?"
-   },
-   "r": {
-    "fr": "Cela réduit les recettes fiscales et oblige souvent à réduire les dépenses.",
-    "en": "It reduces tax revenues and often forces spending cuts."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-18-le-paiement-fractionne-devient-un-credit",
-   "src": "franceinfo",
-   "date": "2026-11-18",
-   "url": "https://www.franceinfo.fr/economie/le-paiement-en-3-fois-devient-un-credit-a-la-consommation_8287988.html#xtor=RSS-3-%5Beconomie%5D",
-   "t": {
-    "fr": "Le paiement fractionné devient un crédit à la consommation",
-    "en": "Split payments now classified as consumer credit"
-   },
-   "s": {
-    "fr": "Désormais, les paiements en trois ou quatre fois seront encadrés comme des crédits à la consommation. Cette mesure vise à mieux contrôler la solvabilité des emprunteurs.",
-    "en": "From now on, three or four-part payments will be regulated as consumer credit. This measure aims to better control borrower solvency."
-   },
-   "d": {
-    "fr": "Le crédit est un levier financier qui comporte des risques de surendettement. En trading, surveiller l'accès au crédit aide à comprendre la santé de la consommation des ménages.",
-    "en": "Credit is a financial lever that carries risks of over-indebtedness. In trading, monitoring credit access helps understand the health of household consumption."
-   },
-   "v": [
-    [
-     "crédit à la consommation",
-     "consumer credit"
-    ],
-    [
-     "solvabilité",
-     "solvency"
-    ],
-    [
-     "endettement",
-     "indebtedness"
-    ],
-    [
-     "taux de défaut",
-     "default rate"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi le régulateur encadre-t-il davantage le paiement fractionné ?",
-    "en": "Why is the regulator increasing oversight on split payments?"
-   },
-   "r": {
-    "fr": "Pour prévenir les risques de surendettement des consommateurs.",
-    "en": "To prevent consumer over-indebtedness risks."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
-  "date": "2026-11-30",
-  "q": "Quel pourcentage du capital de la holding Artessence a été cédé à l'entreprise espagnole Puig ?",
+  "date": "2026-12-03",
+  "q": "Quelle part représentent désormais les obligations technologiques dans l'indice obligataire américain observé ?",
   "choices": [
-   "25 %",
-   "50 %",
-   "75 %",
-   "100 %"
+   "4,2 %",
+   "6,3 %",
+   "10,5 %",
+   "0,65 %"
   ],
-  "a": 2,
-  "expl": "[object Object]",
-  "src": "Le Monde",
-  "url": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html"
+  "a": 1,
+  "expl": "Les obligations liées à l'informatique et aux données ont progressé pour atteindre 6,3 % de cet indice. Cela montre l'intérêt croissant des marchés pour l'intégration de la tech dans la dette.",
+  "src": "Financial Times",
+  "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1"
  }
 }
