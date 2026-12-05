@@ -5656,7 +5656,9 @@ const EG_LV=["A1 · débutant","A1 · débutant","A1 · débutant","A1+","A1+","
 /* ---- état ---- */
 const egDoc=()=>drill("eng");
 function egSave(p){put("drill","eng",{...egDoc(),...p},true)}
-function egDay(p){const k=todayK(),d=egDoc().d||{},cur=d[k]||{};const nd={...d,[k]:{...cur,...p}};const ks=Object.keys(nd).sort();while(ks.length>60)delete nd[ks.shift()];egSave({d:nd})}
+function egDay(p){const k=todayK(),d=egDoc().d||{},cur=d[k]||{};const nd={...d,[k]:{...cur,...p}};const ks=Object.keys(nd).sort();while(ks.length>60)delete nd[ks.shift()];egSave({d:nd});
+  /* 2.53.1 : leçon + exercice du jour faits → « Anglais » coché tout seul dans tes objectifs */
+  try{const t=nd[k],ex=["t","l","r"][Math.floor(Date.now()/864e5)%3],j=S.jours[k]||{};if(t.g&&t[ex]&&!(j.done&&j.done.ang))habToggle(today(),"ang",true)}catch(e){}}
 const egToday=()=>(egDoc().d||{})[todayK()]||{};
 const egAny=o=>!!(o&&(o.v||o.g||o.o||o.t||o.l||o.r));
 function egStreak(){const d=egDoc().d||{};let s=0,x=today();if(!egAny(d[dkey(x)]))x=add(x,-1);for(let i=0;i<400;i++){const k=dkey(x);if(egAny(d[k])){s++;x=add(x,-1)}else break}return s}
@@ -6608,27 +6610,23 @@ function egUpReady(){const li=egLvI();if(li>=5||!egLv())return false;const L=EN_
   const avg=h.reduce((s,x)=>s+(x.s||0),0)/h.length,ls=(drill("enls").hist||[]).slice(-3);return avg>=.85&&ls.length>=3&&ls.every(x=>(x.q||0)>=2)}
 function egWeek(){const lim=dkey(add(today(),-6)),tr=(drill("entr").hist||[]).filter(x=>x.d>=lim),ls=(drill("enls").hist||[]).filter(x=>x.d>=lim),rs=(drill("enrs").hist||[]).filter(x=>x.d>=lim&&x.sc!=null);
   return{tr:tr.length?Math.round(tr.reduce((s,x)=>s+x.s,0)/tr.length*100):null,ntr:tr.length,ls:ls.length?Math.round(ls.reduce((s,x)=>s+(x.q||0),0)/(ls.length*3)*100):null,rs:rs.length?Math.round(rs.reduce((s,x)=>s+x.sc,0)/rs.length*10)/10:null}}
-function egHome(){const lv=egLv(),doc=egDoc(),td=egToday(),c=srsCount("en"),todo=c.n+c.l+c.r,stk=egStreak(),u=egUnit();
+/* 2.53.1 : page Anglais simplifiée — 3 étapes par jour, le reste replié */
+const EG_CONJ=[2,3,6,8,9,22,10,14,15,24,23,25];/* la conjugaison d'abord, puis le reste */
+function egNextL(){const g=egDoc().g||{},ok=i=>!(g[i]&&g[i].best>=4);return EG_CONJ.find(ok)??EG_ORD.find(ok)??EG_ORD[EG_ORD.length-1]}
+function egHome(){const lv=egLv(),doc=egDoc(),td=egToday(),c=srsCount("en"),ci=srsCount("irr"),todo=c.n+c.l+c.r,ti=ci.n+ci.l+ci.r,stk=egStreak(),L=egNextL();
   const step=(n,ic,t,s,done,btn)=>`<div class="egstep ${done?"done":""}"><span class="egn">${done?"✓":n}</span><div><b>${ic} ${t}</b><small class="muted">${s}</small></div>${btn}</div>`;
-  const gram=`<details class="card egall"><summary><b>📘 Grammaire · ${EG_U.length} leçons (A1 → B2)</b></summary><ol class="eglist">${EG_ORD.map(i=>{const U=EG_U[i],g=(doc.g||{})[i],open=true;return`<li class="${open?"":"off"}">${open?`<button class="linkb" data-eggram="${i}">${esc(U.t)}</button>`:`<span>🔒 ${esc(U.t)}</span>`}${g?` <span class="muted small">· ${g.best}/6</span>`:""}</li>`}).join("")}</ol>
-    <p class="muted small">Toutes les leçons sont ouvertes : fais-les dans l'ordre, ou va direct à celle qui te manque. Leçon conseillée : <b>${esc(EG_U[u].t)}</b>.</p><div class="row"><button class="btn" data-eggram="${u}">Ouvrir la leçon conseillée</button><button class="ghost on" data-egoral="1">🎙️ Oral : dire des phrases</button></div></details>`;
-  if(!lv)return`<div class="card stack egcard"><p class="label" style="margin:0">🇬🇧 Anglais</p><h3 class="egt">Commence par le test de niveau</h3>
-    <p style="margin:0">Des questions de plus en plus difficiles (A1 → C2) pour trouver ton vrai niveau. Ensuite, chaque jour, une séance réglée sur toi : cartes de vocabulaire, traduction, écoute et résumé.</p>
-    <div class="row"><button class="btn" data-etgo="1">🎯 Faire le test (10-25 min)</button><button class="ghost on" data-srsgo="en|en">Juste les cartes${todo?` (${todo})`:""}</button></div></div>${wgSafe(toeflCard)}${gram}`;
-  const li=egLvI(),t=(doc.tests||[]).slice(-1)[0],w=egWeek(),done=[td.v&&!todo,!!td.t,!!td.l,!!td.r],n=done.filter(Boolean).length,artOk=li>=2&&typeof enArt==="function"&&enArt();
-  return`<div class="card stack egcard"><div class="row" style="justify-content:space-between;align-items:flex-start"><div><p class="label" style="margin:0">Ton niveau</p><p class="eglvl"><b>${lv}</b> <span class="muted small">${esc(EN_LVN[lv].split(" · ")[1]||"")}${doc.lvlNear&&li<5?` · presque ${EN_LV[li+1]}`:""}</span></p></div><span class="muted small">${stk?`🔥 ${stk} jour${stk>1?"s":""}`:""}</span></div>
-    ${etLadder(li,doc.lvlNear)}<p class="muted small" style="margin:0">Objectif : <b>C1 au TOEFL iBT</b> pour le Master 203, puis C2.${t?` Test du ${fdate(t.d)}.`:""} <button class="linkb" data-etgo="1">Refaire le test</button></p>
-    ${egUpReady()?`<div class="egfb ok"><b>Tu es prêt pour ${EN_LV[li+1]} !</b> Tes 15 dernières traductions et tes écoutes sont très bonnes. <button class="btn" data-egup="1">Passer en ${EN_LV[li+1]}</button></div>`:""}</div>
-  <div class="card stack" style="gap:12px"><p class="label" style="margin:0">🇬🇧 Ta séance du jour · ${n}/4</p>
-    ${step(1,"🗂️","Cartes de vocabulaire",todo?`${c.n} nouvelle${c.n>1?"s":""} · ${c.l+c.r} à revoir · méthode Anki`:"Fini pour aujourd'hui",done[0],todo?`<button class="btn" data-srsgo="en|en">${td.v?"Continuer":"Commencer"}</button>`:"")}
-    ${step(2,"🔁","Traduction",`5 phrases du français vers l'anglais (niveau ${lv})`,done[1],`<button class="${done[1]?"ghost":"btn"}" data-etrgo="1">${done[1]?"Encore":"Commencer"}</button>`)}
-    ${step(3,"🎧","Écoute","un texte à comprendre + 3 phrases en dictée",done[2],`<button class="${done[2]?"ghost":"btn"}" data-elsgo="1">${done[2]?"Encore":"Commencer"}</button>`)}
-    ${step(4,"✍️","Résumé",`lis un texte et résume-le en anglais${artOk?" (ou l'article du jour)":""}`,done[3],`<div class="stack" style="gap:6px;align-items:flex-end"><button class="${done[3]?"ghost":"btn"}" data-ersgo="ls">${done[3]?"Encore":"Commencer"}</button>${artOk?`<button class="linkb small" data-ersgo="art">l'article du jour</button>`:""}</div>`)}
-    ${srsLate()}<p class="muted small" style="margin:0">Environ 25 minutes. Le plus important : un peu chaque jour.</p></div>
-  ${wgSafe(toeflCard)}
-  ${w.tr!=null||w.ls!=null||w.rs!=null?`<div class="card stack" style="gap:6px"><p class="label" style="margin:0">📈 Tes 7 derniers jours</p><p class="small" style="margin:0">${w.tr!=null?`Traduction : <b>${w.tr} %</b> (${w.ntr} phrases)`:""}${w.ls!=null?` · Écoute : <b>${w.ls} %</b>`:""}${w.rs!=null?` · Résumés : <b>${w.rs}/10</b>`:""} · <b>${c.known}</b> cartes bien sues</p></div>`:""}
-  ${eneCard()}
-  ${gram}`}
+  const P=[["tr","🔁","Traduction","5 phrases du français vers l'anglais","data-etrgo"],["ls","🎧","Écoute","un texte court + 3 phrases en dictée","data-elsgo"],["rs","✍️","Résumé","lis un texte et résume-le en anglais","data-ersgo"]][Math.floor(Date.now()/864e5)%3];
+  const pDone=!!td[P[0][0]];
+  const done=[!!td.g,!todo&&!ti,pDone],n=done.filter(Boolean).length;
+  const gram=`<details class="card egall"><summary><b>📘 Toutes les leçons (${EG_U.length})</b></summary><ol class="eglist">${EG_ORD.map(i=>{const g=(doc.g||{})[i];return`<li><button class="linkb" data-eggram="${i}">${esc(EG_U[i].t)}</button>${g?` <span class="muted small">· ${g.best}/6</span>`:""}</li>`}).join("")}</ol></details>`;
+  const more=`<details class="card"><summary><b>➕ Plus d'exercices</b></summary><div class="stack" style="gap:8px;margin-top:10px">
+    <button class="ghost on" data-etrgo="1">🔁 Traduction</button><button class="ghost on" data-elsgo="1">🎧 Écoute</button><button class="ghost on" data-ersgo="ls">✍️ Résumé</button><button class="ghost on" data-egoral="1">🎙️ Oral : dire des phrases</button><button class="ghost on" data-etgo="1">🎯 ${lv?"Refaire":"Faire"} le test de niveau</button></div></details>`;
+  return`<div class="card stack" style="gap:12px"><div class="row" style="justify-content:space-between"><p class="label" style="margin:0">🇬🇧 Anglais aujourd'hui · ${n}/3</p><span class="muted small">${lv?`Niveau ${lv}`:""}${stk?` · 🔥 ${stk}`:""}</span></div>
+    ${step(1,"📘","Leçon",esc(EG_U[L].t),done[0],`<button class="${done[0]?"ghost":"btn"}" data-eggram="${L}">${done[0]?"Revoir":"Commencer"}</button>`)}
+    ${step(2,"🗂️","Cartes",todo||ti?`${todo} mots${ti?` · ${ti} verbes irréguliers`:""}`:"Fini pour aujourd'hui",done[1],todo?`<button class="btn" data-srsgo="en|en">Mots</button>`:ti?`<button class="btn" data-srsgo="irr|cards">Verbes</button>`:"")}
+    ${step(3,P[1],P[2],P[3],pDone,`<button class="${pDone?"ghost":"btn"}" ${P[4]}="${P[0]==="rs"?"ls":"1"}">${pDone?"Encore":"Commencer"}</button>`)}
+    <p class="muted small" style="margin:0">Environ 25 minutes. Un peu chaque jour, c'est ça qui compte.</p></div>
+  ${gram}${more}`}
 function engPage(){const sr=V.srs&&V.srs.tab==="en",st=sr?{m:"srs"}:V.eg||{m:"home"};let main="";const m=st.m||"home";
   if(sr)main=srsView();
   else if(m==="test")main=etCard();else if(m==="testfin")main=etResult();
@@ -6643,7 +6641,7 @@ function engPage(){const sr=V.srs&&V.srs.tab==="en",st=sr?{m:"srs"}:V.eg||{m:"ho
   else main=egHome();
   const u=egDoc().u||0;
   return`${m!=="home"&&m!=="test"?`<div><button class="ghost" data-eghome="1">‹ Ma séance d'anglais</button></div>`:""}${main}
-  ${m==="home"?`<details class="card egart" ${V.egArtOpen?"open":""}><summary><b>🎙️ Défi oral : explique l'article du jour</b><span class="muted small">parle 1 à 2 minutes, le prof IA te corrige</span></summary><div class="stack" style="gap:12px;margin-top:10px">${entEn()}</div></details>`:""}`}
+  ${false?`<details class="card egart" ${V.egArtOpen?"open":""}><summary><b>🎙️ Défi oral : explique l'article du jour</b><span class="muted small">parle 1 à 2 minutes, le prof IA te corrige</span></summary><div class="stack" style="gap:12px;margin-top:10px">${entEn()}</div></details>`:""}`}
 
 /* ---- clics et saisie ---- */
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-etgo],[data-etbegin],[data-etans],[data-etplay],[data-etstop],[data-etrgo],[data-etrok],[data-etrhint],[data-etrnext],[data-elsgo],[data-elsplay],[data-elsq],[data-elsans],[data-elsnext],[data-elsdict],[data-elsdplay],[data-elsdnext],[data-ersgo],[data-erssay],[data-egup],[data-eghome]");if(!b)return;const d=b.dataset;
@@ -9644,7 +9642,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.53.0";
+const APP_VERSION = "2.53.1";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
