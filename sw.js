@@ -1,6 +1,6 @@
 /* 2ème cerveau : fonctionne hors connexion. Réseau d'abord (pour les mises à jour), copie locale sinon. */
-const CACHE = "cerveau-v1";
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./config.js", "./data/news.json",
+const CACHE = "cerveau-v2";
+const SHELL = ["./", "./index.html", "./appdata.js", "./manifest.webmanifest", "./config.js", "./data/news.json",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
