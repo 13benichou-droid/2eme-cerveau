@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-04T06:18:39.627Z",
+ "updated": "2026-12-07T17:31:19.469Z",
  "snap": {
-  "date": "2026-12-03",
+  "date": "2026-12-07",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 366",
-    "c": "+0,08 %"
+    "v": "8 347",
+    "c": "−0,01 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 406",
-    "c": "+0,06 %"
+    "v": "7 213",
+    "c": "−1,15 %"
    },
    {
     "n": "Nasdaq",
-    "v": "24 773",
-    "c": "+0,34 %"
+    "v": "23 775",
+    "c": "−1,70 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "18,46",
-    "c": "+0,44 %"
+    "v": "23,40",
+    "c": "+7,98 %"
    },
    {
     "n": "Brent",
-    "v": "89,8 $",
-    "c": "−3,43 %"
+    "v": "90,7 $",
+    "c": "−1,05 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "83,9 $",
-    "c": "−0,52 %"
+    "v": "82,1 $",
+    "c": "−1,27 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 670 $",
-    "c": "−2,67 %"
+    "v": "3 786 $",
+    "c": "+0,07 %"
    },
    {
     "n": "Bitcoin",
-    "v": "51 835 $",
-    "c": "−11,95 %"
+    "v": "47 242 $",
+    "c": "+1,79 %"
    },
    {
     "n": "US 10 ans",
-    "v": "5,08 %",
-    "c": "+0,00 pt"
+    "v": "5,02 %",
+    "c": "−0,01 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,082",
-    "c": "−0,26 %"
+    "v": "1,087",
+    "c": "+0,51 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-07-l-ue-assouplit-ses-regles-de-concurrence",
+   "src": "Le Monde",
+   "date": "2026-12-07",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/l-ue-assouplit-ses-regles-sur-les-fusions-des-entreprises-pour-faciliter-l-emergence-de-champions-mondiaux_6819098_3234.html",
+   "t": {
+    "fr": "L'UE assouplit ses règles de concurrence pour stimuler les fusions d'entreprises",
+    "en": "EU relaxes competition rules to boost corporate mergers"
+   },
+   "s": {
+    "fr": "La Commission européenne fait évoluer sa politique en matière de fusions et acquisitions à partir du 1er janvier 2027. L'objectif affiché est d'aider la création de grands groupes capables d'affronter la concurrence mondiale, en prenant davantage en compte l'innovation et la compétitivité. L'institution affirme néanmoins qu'elle continuera de veiller au maintien d'une concurrence équitable.",
+    "en": "The European Commission is updating its merger and acquisition policy starting January 1, 2027. The objective is to foster the creation of large corporations capable of competing globally by giving greater weight to innovation and competitiveness. Nevertheless, the institution stresses that fair market competition will remain protected."
+   },
+   "d": {
+    "fr": "Pour un investisseur en bourse, des règles de concentration plus souples augmentent les opportunités de rachat d'entreprises et peuvent faire monter les cours de bourse des cibles potentielles. En revanche, un marché trop concentré risque de réduire la concurrence et d'altérer la dynamique sectorielle sur le long terme.",
+    "en": "For stock market investors, relaxed merger regulations expand corporate acquisition opportunities and can boost stock prices of potential targets. However, excessive market concentration might weaken competition and negatively alter sector dynamics over time."
+   },
+   "v": [
+    [
+     "Fusion-acquisition",
+     "Merger and acquisition"
+    ],
+    [
+     "Droit de la concurrence",
+     "Antitrust law"
+    ],
+    [
+     "Concentration de marché",
+     "Market concentration"
+    ],
+    [
+     "Compétitivité",
+     "Competitiveness"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi l'assouplissement des règles de fusion peut-il aider les entreprises européennes à l'international ?",
+    "en": "Why can relaxing merger rules help European companies internationally?"
+   },
+   "r": {
+    "fr": "Cela permet aux sociétés de se regrouper pour atteindre une taille critique et combiner leurs budgets d'innovation afin d'affronter des géants étrangers.",
+    "en": "It enables companies to combine forces to reach critical mass and pool innovation budgets to compete against foreign giants."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-07-abandon-du-projet-de-fusion-entre-tesla-",
+   "src": "Le Figaro",
+   "date": "2026-12-07",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/tesla-et-spacex-annoncent-mettre-un-terme-a-leur-projet-de-fusion-20261207",
+   "t": {
+    "fr": "Abandon du projet de fusion entre Tesla et SpaceX",
+    "en": "Tesla and SpaceX abandon merger plans"
+   },
+   "s": {
+    "fr": "Tesla et SpaceX ont mis un terme à leurs négociations en vue d'un rapprochement d'entreprises entamé à l'automne. Les deux entités dirigées par Elon Musk ne sont pas parvenues à trouver un terrain d'entente sur l'évaluation financière de leurs structures. Cet arrêt constitue un revers stratégique pour le chef d'entreprise.",
+    "en": "Tesla and SpaceX have terminated merger talks that began in the autumn. The two entities led by Elon Musk failed to reach an agreement regarding corporate valuation. This cancellation represents a strategic setback for the entrepreneur."
+   },
+   "d": {
+    "fr": "La valorisation financière est le point central de toute transaction en bourse car elle fixe le prix relatif de chaque entreprise. Si les parties ne s'accordent pas sur la valeur réelle des actifs, la transaction échoue, ce qui génère souvent de la volatilité sur le cours de l'action publique.",
+    "en": "Corporate valuation is the core component of any stock transaction as it sets the relative worth of each entity. Disagreeing on asset valuation causes deal failure, often triggering stock price volatility for public companies."
+   },
+   "v": [
+    [
+     "Valorisation",
+     "Valuation"
+    ],
+    [
+     "Action publique",
+     "Public share"
+    ],
+    [
+     "Rapprochement d'entreprises",
+     "Corporate merger"
+    ],
+    [
+     "Volatilité",
+     "Volatility"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi la question de la valorisation empêche-t-elle fréquemment la concrétisation des fusions ?",
+    "en": "Why does corporate valuation frequently prevent merger transactions?"
+   },
+   "r": {
+    "fr": "Chaque partie cherche à faire estimer sa propre société au prix le plus élevé possible pour obtenir la meilleure part dans la nouvelle structure.",
+    "en": "Each entity seeks to maximize its own valuation to secure a larger ownership stake in the combined firm."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-07-accord-de-travail-chez-mercedes-benz-pou",
+   "src": "Le Monde",
+   "date": "2026-12-07",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/chez-mercedes-benz-le-syndicat-ig-metall-accepte-un-allongement-du-temps-de-travail-pour-garantir-le-maintien-des-usines_6819116_3234.html",
+   "t": {
+    "fr": "Accord de travail chez Mercedes-Benz pour préserver les sites de production",
+    "en": "Labor agreement at Mercedes-Benz to safeguard manufacturing plants"
+   },
+   "s": {
+    "fr": "Le syndicat IG Metall a validé l'ajout de 2,5 heures de travail hebdomadaires non rémunérées pour le personnel de Mercedes-Benz. En contrepartie, la direction promet d'éviter toute fermeture d'usine avant l'année 2032. Cet ajustement découle des tensions créées par la concurrence des constructeurs chinois.",
+    "en": "The IG Metall union accepted 2.5 additional unpaid weekly working hours for Mercedes-Benz employees. In exchange, management guaranteed no plant closures prior to 2032. This compromise follows heightened pressure from Chinese competitors."
+   },
+   "d": {
+    "fr": "En analyse financière, les coûts salariaux influencent directement la marge d'exploitation des industriels. Réduire le coût unitaire de fabrication permet à un constructeur d'améliorer sa productivité et de défendre ses marges sans augmenter ses prix de vente.",
+    "en": "In financial analysis, labor expenses directly impact an industrial company's operating margin. Reducing unit production costs enables a manufacturer to improve productivity and defend margins without raising sale prices."
+   },
+   "v": [
+    [
+     "Marge d'exploitation",
+     "Operating margin"
+    ],
+    [
+     "Productivité",
+     "Productivity"
+    ],
+    [
+     "Coût unitaire",
+     "Unit cost"
+    ],
+    [
+     "Compétitivité prix",
+     "Price competitiveness"
+    ]
+   ],
+   "q": {
+    "fr": "Comment un allongement du temps de travail sans hausse de salaire améliore-t-il la position d'une entreprise ?",
+    "en": "How does increasing work hours without wage increases improve a company's market position?"
+   },
+   "r": {
+    "fr": "Cela diminue les dépenses de main-d'œuvre par produit fabriqué, ce qui rend l'entreprise plus compétitive face à des rivaux pratiquant des coûts plus bas.",
+    "en": "It lowers labor expenses per unit produced, making the business more competitive against rivals operating with lower cost structures."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-04-inquietudes-sur-la-rentabilite-de-l-ia-e",
    "src": "Yahoo Finance",
@@ -1270,141 +1405,6 @@
     "en": "They provide strategic supply for future technologies, potentially yielding high margins and growth opportunities for sector firms."
    },
    "ia": "Groq"
-  },
-  {
-   "id": "2026-11-20-reallocation-d-actifs-de-l-automobile-ve",
-   "src": "Le Monde",
-   "date": "2026-11-20",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/20/industrie-pharmaceutique-les-agnelli-et-les-peugeot-misent-sur-les-merieux-pour-s-eloigner-des-essieux_6813617_3234.html",
-   "t": {
-    "fr": "Réallocation d'actifs : de l'automobile vers la santé",
-    "en": "Asset Reallocation: Shifting from Automotive to Healthcare"
-   },
-   "s": {
-    "fr": "Le groupe financier Exor, lié à la famille Agnelli, a doublé sa participation au capital du spécialiste de la santé BioMérieux. Ce renforcement reflète une volonté stratégique de se diversifier afin d'échapper aux difficultés actuelles du marché automobile.",
-    "en": "Investment firm Exor, linked to the Agnelli family, doubled its stake in healthcare company BioMérieux. This move reflects a strategic push to diversify and shield its assets from current automotive industry pressures."
-   },
-   "d": {
-    "fr": "En trading, ce phénomène s'apparente à de la rotation sectorielle, consistant à placer son capital vers des secteurs défensifs pour réduire son exposition au risque. Observer où les gros fonds transfèrent leurs liquidités donne d'excellents indices sur les tendances futures des marchés.",
-    "en": "In trading, this phenomenon aligns with sector rotation, where capital moves into defensive sectors to reduce overall risk exposure. Tracking where major funds relocate their liquidity provides valuable indicators regarding market trends."
-   },
-   "v": [
-    [
-     "Holding financier",
-     "Holding company"
-    ],
-    [
-     "Rotation sectorielle",
-     "Sector rotation"
-    ],
-    [
-     "Secteur défensif",
-     "Defensive sector"
-    ],
-    [
-     "Participation au capital",
-     "Equity stake"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi des investisseurs réduisent-ils leurs positions automobiles au profit du secteur médical ?",
-    "en": "Why would investors trim their automotive positions in favor of the medical sector?"
-   },
-   "r": {
-    "fr": "Le secteur médical est perçu comme plus résilient face aux secousses économiques par rapport à l'industrie automobile qui est très cyclique.",
-    "en": "The medical sector is viewed as more resilient during economic volatility compared to the highly cyclical automotive industry."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-20-modernisation-industrielle-l-oreal-mise-",
-   "src": "Le Figaro",
-   "date": "2026-11-20",
-   "url": "https://www.lefigaro.fr/societes/l-oreal-va-investir-pres-de-300-millions-d-euros-en-france-d-ici-2029-pour-moderniser-ses-usines-et-ses-laboratoires-20261120",
-   "t": {
-    "fr": "Modernisation industrielle : L'Oréal mise sur l'innovation en France",
-    "en": "Industrial Modernization: L'Oréal Bets on Innovation in France"
-   },
-   "s": {
-    "fr": "Le leader mondial des cosmétiques prévoit d'investir près de 300 millions d'euros sur le sol français avant 2029. Ces sommes financeront la transformation écologique des usines ainsi que l'intégration de l'intelligence artificielle dans ses laboratoires de recherche.",
-    "en": "The global cosmetics giant plans to invest nearly 300 million euros in France prior to 2029. These funds will finance factory green initiatives and integrate artificial intelligence into research laboratories."
-   },
-   "d": {
-    "fr": "Les programmes de dépense en capital à long terme (CAPEX) sont suivis de près par les traders car ils démontrent la santé financière d'un groupe. L'adoption d'outils d'IA permet souvent d'accroître l'efficacité opérationnelle et d'améliorer la rentabilité future.",
-    "en": "Long-term capital expenditure (CAPEX) programs are closely monitored by traders as they indicate strong corporate health. Adopting AI tools frequently enhances operational efficiency and boosts long-term profitability."
-   },
-   "v": [
-    [
-     "Dépenses d'investissement",
-     "Capital expenditure"
-    ],
-    [
-     "Recherche et développement",
-     "Research and development"
-    ],
-    [
-     "Gain d'efficacité",
-     "Efficiency gain"
-    ],
-    [
-     "Rentabilité",
-     "Profitability"
-    ]
-   ],
-   "q": {
-    "fr": "Quel message envoie une hausse des investissements dans les laboratoires de recherche ?",
-    "en": "What message does an increase in research lab investments convey?"
-   },
-   "r": {
-    "fr": "Elle indique que l'entreprise dispose d'une trésorerie suffisante et cherche à protéger sa position dominante sur le marché à long terme.",
-    "en": "It shows the company maintains solid cash reserves and aims to protect its dominant market position over the long run."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-20-reglementation-les-decouverts-assimiles-",
-   "src": "Le Monde",
-   "date": "2026-11-20",
-   "url": "https://www.lemonde.fr/argent/article/2026/11/20/les-decouverts-bancaires-de-moins-de-200-euros-desormais-consideres-comme-des-credits-a-la-consommation_6813600_1657007.html",
-   "t": {
-    "fr": "Réglementation : les découverts assimilés à des crédits à la consommation",
-    "en": "Regulation: Overdrafts Reclassified as Consumer Credit"
-   },
-   "s": {
-    "fr": "Dès le 20 novembre, les sommes dues au titre d'un découvert bancaire inférieur à 200 euros entrent dans la catégorie des crédits à la consommation. Les institutions bancaires doivent désormais vérifier au préalable la capacité financière de leurs clients avant toute autorisation.",
-    "en": "Starting November 20, bank overdraft balances under 200 euros fall under consumer credit regulations. Banking institutions must now assess customer solvency prior to granting any overdraft allowance."
-   },
-   "d": {
-    "fr": "Un durcissement des normes réglementaires impose des contraintes opérationnelles supplémentaires aux banques, ce qui peut impacter leurs revenus. Pour un trader, l'analyse des réformes bancaires est essentielle car la conformité juridique influence le profil de risque d'un secteur.",
-    "en": "Tighter regulatory compliance imposes added operational costs on banks, potentially impacting earnings. For a trader, analyzing banking reforms is essential because legal changes alter a sector's risk profile."
-   },
-   "v": [
-    [
-     "Découvert bancaire",
-     "Bank overdraft"
-    ],
-    [
-     "Examen de solvabilité",
-     "Solvency assessment"
-    ],
-    [
-     "Crédit à la consommation",
-     "Consumer credit"
-    ],
-    [
-     "Risque de défaillance",
-     "Default risk"
-    ]
-   ],
-   "q": {
-    "fr": "Comment un contrôle préalable de solvabilité protège-t-il les banques ?",
-    "en": "How does a prior solvency check protect banks?"
-   },
-   "r": {
-    "fr": "Il limite les impayés en évitant d'accorder du crédit à des emprunteurs présentant un risque élevé de non-remboursement.",
-    "en": "It restricts bad debts by preventing credit issuance to borrowers with a high risk of non-repayment."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
