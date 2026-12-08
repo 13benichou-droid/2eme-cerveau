@@ -6318,7 +6318,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
   if(d.srsaside){const st=V.srs;if(!st||!st.cid)return;const n=srsNote(st.cid.split(">")[0]);if(!n)return;const C={...srsCards()};srsCids(n,srsDecks()[n.d]||srsDecks()[st.deck]).forEach(i=>{C[i]={...(C[i]||{}),sus:1,sa:Date.now()}});srsSave({cards:C,mig:1});return srsStart(st.deck,st.tab)}
   /* 2.55.1 : remettre une carte = enlever « de côté » sur TOUS ses sens, quelle que soit la façon dont elle a été mise de côté */
   if(d.srsback){V.srsAsideOpen=true;const id=d.srsback,C={...srsCards()};Object.keys(C).forEach(cid=>{if(cid.split(">")[0]===id&&C[cid]&&C[cid].sus)C[cid]={...C[cid],sus:0,sa:Date.now()}});srsSave({cards:C,mig:1});return render(true)}
-  if(d.srspn){const k=d.srspn,pz={...(srsDoc().pauseNew||{})};if((pz[k]||"")>=todayK())delete pz[k];else pz[k]="9999-12-31";srsSave({pauseNew:pz});return render(true)}
+  if(d.srspn){const k=d.srspn,pz={...(srsDoc().pauseNew||{})},pt={...(srsDoc().pnT||{}),[k]:Date.now()};if((pz[k]||"")>=todayK()){pz[k]="";if(/^ses/.test(k)&&pz.ses){pz.ses="";pt.ses=Date.now()}}else pz[k]="9999-12-31";srsSave({pauseNew:pz,pnT:pt});return render(true)}
   if(d.srsstop){V.srs=null;render(true);return window.scrollTo(0,0)}
   if(d.srsopen){V.srsOpen=V.srsOpen===d.srsopen?null:d.srsopen;return render(true)}
   if(d.srsedit){const n=(srsDoc().notes||{})[d.srsedit];if(!n)return;V.srsAdd={edit:d.srsedit,d:n.d,f:n.f,b:n.b,x:n.x||"",r:n.r};V.srsMsg="";V.srsAddOpen=true;render(true);const el=document.querySelector(".srsaddc");if(el)el.scrollIntoView({block:"start"});return}
@@ -6377,6 +6377,8 @@ function smMerge(id,L,R){
   const o={};Object.keys({...L,...R}).sort().forEach(k=>{
     if(k==="cards"){const c={},A=L.cards||{},B=R.cards||{};Object.keys({...A,...B}).sort().forEach(i=>{c[i]=smCard(A[i],B[i])});o.cards=c}
     else if(k==="rev"){/* les compteurs du jour : le plus grand de chaque appareil */o.rev=smGen(L.rev,R.rev)}
+    /* 2.55.3 : pause des nouvelles cartes : le choix le plus récent gagne (pnT = heure du choix), sinon l'enlever ne tenait pas */
+    else if(k==="pauseNew"){const A=L.pauseNew||{},B=R.pauseNew||{},TA=L.pnT||{},TB=R.pnT||{},p={};Object.keys({...A,...B}).forEach(x=>{const ta=TA[x]||0,tb=TB[x]||0,v=ta!==tb?(ta>tb?A[x]:B[x]):smGen(A[x],B[x]);if(v!==undefined)p[x]=v});o.pauseNew=p}
     else o[k]=smGen(L[k],R[k])});
   return o}
 
@@ -9383,7 +9385,7 @@ function srsLate(){const c=wgSafe(()=>srsCount("en"))||{r:0,l:0},due=(c.r||0)+(c
   if(pz)return`<div class="egfb"><b>⏸️ Pas de nouvelles cartes aujourd'hui.</b> Tu rattrapes tes ${due} cartes à revoir. <button class="linkb" data-srspz="0">Remettre les nouvelles</button></div>`;
   if(due<SRS_LATE)return"";
   return`<div class="egfb warn"><b>⚠️ ${due} cartes à revoir aujourd'hui.</b> Ça s'accumule. Tu peux mettre les nouvelles cartes en pause aujourd'hui pour rattraper (tes ${(srsDecks().en||{}).nd??10} nouvelles par jour reviennent demain). <button class="btn" data-srspz="1">Pause des nouvelles aujourd'hui</button></div>`}
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-srspz]");if(!b)return;const pz={...(srsDoc().pauseNew||{})};if(b.dataset.srspz==="1")pz.en=todayK();else delete pz.en;srsSave({pauseNew:pz});render(true)});
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-srspz]");if(!b)return;const pz={...(srsDoc().pauseNew||{})};if(b.dataset.srspz==="1")pz.en=todayK();else pz.en="";srsSave({pauseNew:pz,pnT:{...(srsDoc().pnT||{}),en:Date.now()}});render(true)});
 /* rappel une fois par mois, sur l'accueil */
 function bkNag(){const dj=bkDays(),sn=lsGet("cerveau-bksnooze",null);if(dj!==null&&dj<30)return"";if(sn&&sn>dkey(today()))return"";
   if(dj===null){const f=lsGet("cerveau-bkfirst",null);if(!f){lsSet("cerveau-bkfirst",dkey(today()));return""}const[y,m,d]=String(f).split("-").map(Number);if(Math.round((+today()-new Date(y,m-1,d))/864e5)<7)return""}
@@ -9654,7 +9656,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.55.2";
+const APP_VERSION = "2.55.3";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
