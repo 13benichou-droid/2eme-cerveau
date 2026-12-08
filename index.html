@@ -6315,9 +6315,9 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
   if(d.srsg)return srsAnswer(+d.srsg);
   if(d.srsundo)return srsUndo();
   /* 2.55.0 : mettre la carte de côté (suspendue) et passer à la suivante, sans toucher à sa progression */
-  if(d.srsaside){const st=V.srs;if(!st||!st.cid)return;const n=srsNote(st.cid.split(">")[0]);if(!n)return;const C={...srsCards()};srsCids(n,srsDecks()[n.d]||srsDecks()[st.deck]).forEach(i=>{C[i]={...(C[i]||{}),sus:1}});srsSave({cards:C,mig:1});return srsStart(st.deck,st.tab)}
+  if(d.srsaside){const st=V.srs;if(!st||!st.cid)return;const n=srsNote(st.cid.split(">")[0]);if(!n)return;const C={...srsCards()};srsCids(n,srsDecks()[n.d]||srsDecks()[st.deck]).forEach(i=>{C[i]={...(C[i]||{}),sus:1,sa:Date.now()}});srsSave({cards:C,mig:1});return srsStart(st.deck,st.tab)}
   /* 2.55.1 : remettre une carte = enlever « de côté » sur TOUS ses sens, quelle que soit la façon dont elle a été mise de côté */
-  if(d.srsback){V.srsAsideOpen=true;const id=d.srsback,C={...srsCards()};Object.keys(C).forEach(cid=>{if(cid.split(">")[0]===id&&C[cid]&&C[cid].sus){const c={...C[cid]};delete c.sus;if(Object.keys(c).length)C[cid]=c;else delete C[cid]}});srsSave({cards:C,mig:1});return render(true)}
+  if(d.srsback){V.srsAsideOpen=true;const id=d.srsback,C={...srsCards()};Object.keys(C).forEach(cid=>{if(cid.split(">")[0]===id&&C[cid]&&C[cid].sus)C[cid]={...C[cid],sus:0,sa:Date.now()}});srsSave({cards:C,mig:1});return render(true)}
   if(d.srspn){const k=d.srspn,pz={...(srsDoc().pauseNew||{})};if((pz[k]||"")>=todayK())delete pz[k];else pz[k]="9999-12-31";srsSave({pauseNew:pz});return render(true)}
   if(d.srsstop){V.srs=null;render(true);return window.scrollTo(0,0)}
   if(d.srsopen){V.srsOpen=V.srsOpen===d.srsopen?null:d.srsopen;return render(true)}
@@ -6325,7 +6325,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
   if(d.srscancel){V.srsAdd={d:(V.srsAdd||{}).d};V.srsMsg="";return render(true)}
   if(d.srsdel){const id=d.srsdel;return confirmOr("srsdel"+id,()=>{const notes={...(srsDoc().notes||{})},C={...srsCards()};notes[id]={...(notes[id]||{}),del:1};delete C[id+">0"];delete C[id+">1"];srsSave({notes,cards:C,mig:1});render(true)})}
   if(d.srssus){const n=srsNote(d.srssus);if(!n)return;const D=srsDecks()[n.d],C={...srsCards()},ids=srsCids(n,D),all=ids.every(i=>C[i]&&C[i].sus);
-    ids.forEach(i=>{if(all){const c={...C[i]};delete c.sus;if(Object.keys(c).length)C[i]=c;else delete C[i]}else C[i]={...(C[i]||{}),sus:1}});srsSave({cards:C,mig:1});return render(true)}
+    ids.forEach(i=>{if(all)C[i]={...(C[i]||{}),sus:0,sa:Date.now()};else C[i]={...(C[i]||{}),sus:1,sa:Date.now()}});srsSave({cards:C,mig:1});return render(true)}
   if(d.srsdeldeck){const k=d.srsdeldeck;return confirmOr("srsdk"+k,()=>{const doc=srsDoc(),notes={...(doc.notes||{})},C={...srsCards()},decks={...(doc.decks||{})};
     Object.entries(notes).forEach(([id,n])=>{if(n&&n.d===k){notes[id]={...n,del:1};delete C[id+">0"];delete C[id+">1"]}});decks[k]={...(decks[k]||{}),del:1};srsSave({notes,cards:C,decks,mig:1});V.srsOpen=null;render(true)})}
   if(d.srsaino){V.srsAI={open:true};return render(true)}
@@ -6370,7 +6370,7 @@ function smGen(a,b){
   if(typeof a==="number"&&typeof b==="number")return Math.max(a,b);
   return smCanon(a)>=smCanon(b)?a:b}
 /* une carte : la révision la plus récente gagne */
-function smCard(a,b){if(!a)return b;if(!b)return a;const la=a.last||"",lb=b.last||"";if(la!==lb)return la>lb?a:b;if((a.r||0)!==(b.r||0))return(a.r||0)>(b.r||0)?a:b;return smCanon(a)>=smCanon(b)?a:b}
+function smCard(a,b){if(!a)return b;if(!b)return a;const la=a.last||"",lb=b.last||"";if(la!==lb)return la>lb?a:b;if((a.sa||0)!==(b.sa||0))return(a.sa||0)>(b.sa||0)?a:b;if((a.r||0)!==(b.r||0))return(a.r||0)>(b.r||0)?a:b;return smCanon(a)>=smCanon(b)?a:b}
 function smMerge(id,L,R){
   if(!L||typeof L!=="object")return R;if(!R||typeof R!=="object")return L;
   if(id!=="srs")return smGen(L,R);
@@ -9654,7 +9654,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.55.1";
+const APP_VERSION = "2.55.2";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
