@@ -6248,7 +6248,7 @@ function srsPage(){if(V.srs&&V.srs.tab==="cards")return srsView();
   ${srsAside()}${srsAddCard()}${srsAiCard()}${srsForecast()}${srsHelp()}`}
 function srsAside(){const C=srsCards(),seen=new Set(),L=[];Object.keys(C).forEach(cid=>{if(!C[cid]||!C[cid].sus)return;const id=cid.split(">")[0];if(seen.has(id))return;seen.add(id);const n=srsNote(id);if(n&&!n.del)L.push(n)});
   if(!L.length)return"";const Ds=srsDecks();
-  return`<details class="card"><summary><b>📥 Cartes mises de côté (${L.length})</b></summary><ul class="srslist" style="margin-top:8px">${L.map(n=>`<li><div><span><b>${esc(n.f)}</b><span class="muted"> → ${esc(n.b)}</span></span><small class="muted">${esc((Ds[n.d]||{}).n||"")}</small></div><button class="ghost small" data-srssus="${esc(n.id)}">↩ Remettre</button></li>`).join("")}</ul></details>`}
+  return`<details class="card" ${V.srsAsideOpen?"open":""}><summary><b>📥 Cartes mises de côté (${L.length})</b></summary><ul class="srslist" style="margin-top:8px">${L.map(n=>`<li><div><span><b>${esc(n.f)}</b><span class="muted"> → ${esc(n.b)}</span></span><small class="muted">${esc((Ds[n.d]||{}).n||"")}</small></div><button class="ghost small" data-srsback="${esc(n.id)}">↩ Remettre</button></li>`).join("")}</ul></details>`}
 function srsDeckPanel(k,D){const C=srsCards(),L=srsNotes(k);
   const stat=cid=>{const c=C[cid];if(c&&c.sus)return"suspendue";if(srsIsNew(c))return"nouvelle";if(c.s===1||c.s===3)return"en cours";const d=srsDays(todayK(),c.dd);return d<=0?"à revoir":"dans "+srsFmtDays(d)};
   return`<div class="srspanel stack">
@@ -6309,13 +6309,15 @@ Réponds UNIQUEMENT en JSON : {"cards":[{"f":"la question","b":"la réponse"}]}`
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-srstype],[data-srsai]");if(!b)return;
   if(b.dataset.srsai!==undefined)return srsAiCheck();
   const dk=b.dataset.srstype,t={...(srsDoc().typ||{})};t[dk]=srsTyping(dk)?0:1;srsSave({typ:t});render(true);srsFocus()});
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-srsgo],[data-srsflip],[data-srsg],[data-srsstop],[data-srsundo],[data-srsopen],[data-srsedit],[data-srsdel],[data-srssus],[data-srsaside],[data-srspn],[data-srsdeldeck],[data-srscancel],[data-srsaiadd],[data-srsaino],[data-srsart]");if(!b)return;const d=b.dataset;
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-srsgo],[data-srsflip],[data-srsg],[data-srsstop],[data-srsundo],[data-srsopen],[data-srsedit],[data-srsdel],[data-srssus],[data-srsaside],[data-srsback],[data-srspn],[data-srsdeldeck],[data-srscancel],[data-srsaiadd],[data-srsaino],[data-srsart]");if(!b)return;const d=b.dataset;
   if(d.srsgo){const[k,tb]=d.srsgo.split("|");V.entTab=tb==="cards"?"cards":"en";if(V.page!=="ent"){V.page="ent";saveV()}return srsStart(k,tb)}
   if(d.srsflip){if(V.srs&&srsTyping(V.srs.deck)&&!V.srs.flip)V.srs.res={v:"ko",ans:"",note:"",sug:1};return srsFlip()}
   if(d.srsg)return srsAnswer(+d.srsg);
   if(d.srsundo)return srsUndo();
   /* 2.55.0 : mettre la carte de côté (suspendue) et passer à la suivante, sans toucher à sa progression */
   if(d.srsaside){const st=V.srs;if(!st||!st.cid)return;const n=srsNote(st.cid.split(">")[0]);if(!n)return;const C={...srsCards()};srsCids(n,srsDecks()[n.d]||srsDecks()[st.deck]).forEach(i=>{C[i]={...(C[i]||{}),sus:1}});srsSave({cards:C,mig:1});return srsStart(st.deck,st.tab)}
+  /* 2.55.1 : remettre une carte = enlever « de côté » sur TOUS ses sens, quelle que soit la façon dont elle a été mise de côté */
+  if(d.srsback){V.srsAsideOpen=true;const id=d.srsback,C={...srsCards()};Object.keys(C).forEach(cid=>{if(cid.split(">")[0]===id&&C[cid]&&C[cid].sus){const c={...C[cid]};delete c.sus;if(Object.keys(c).length)C[cid]=c;else delete C[cid]}});srsSave({cards:C,mig:1});return render(true)}
   if(d.srspn){const k=d.srspn,pz={...(srsDoc().pauseNew||{})};if((pz[k]||"")>=todayK())delete pz[k];else pz[k]="9999-12-31";srsSave({pauseNew:pz});return render(true)}
   if(d.srsstop){V.srs=null;render(true);return window.scrollTo(0,0)}
   if(d.srsopen){V.srsOpen=V.srsOpen===d.srsopen?null:d.srsopen;return render(true)}
@@ -9652,7 +9654,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.55.0";
+const APP_VERSION = "2.55.1";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
