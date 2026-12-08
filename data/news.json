@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-07T17:31:19.469Z",
+ "updated": "2026-12-08T17:07:49.957Z",
  "snap": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 347",
-    "c": "−0,01 %"
+    "v": "8 310",
+    "c": "−0,43 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 213",
-    "c": "−1,15 %"
+    "v": "7 233",
+    "c": "+0,15 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 775",
-    "c": "−1,70 %"
+    "v": "23 915",
+    "c": "+0,37 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "23,40",
-    "c": "+7,98 %"
+    "v": "22,65",
+    "c": "−2,62 %"
    },
    {
     "n": "Brent",
-    "v": "90,7 $",
-    "c": "−1,05 %"
+    "v": "89,9 $",
+    "c": "+0,00 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "82,1 $",
-    "c": "−1,27 %"
+    "v": "81,6 $",
+    "c": "−0,05 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 786 $",
-    "c": "+0,07 %"
+    "v": "3 794 $",
+    "c": "+0,25 %"
    },
    {
     "n": "Bitcoin",
-    "v": "47 242 $",
-    "c": "+1,79 %"
+    "v": "46 279 $",
+    "c": "−2,37 %"
    },
    {
     "n": "US 10 ans",
-    "v": "5,02 %",
-    "c": "−0,01 pt"
+    "v": "4,99 %",
+    "c": "−0,02 pt"
    },
    {
     "n": "EUR/USD",
     "v": "1,087",
-    "c": "+0,51 %"
+    "c": "+0,45 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-08-transports-aeriens-prevision-d-une-forte",
+   "src": "Le Monde",
+   "date": "2026-12-08",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/08/le-lobby-du-transport-aerien-alerte-sur-la-grande-compression-des-marges-en-cours-dans-le-secteur_6819499_3234.html",
+   "t": {
+    "fr": "Transports aériens : prévision d'une forte baisse des profits face au choc énergétique",
+    "en": "Air Transport: Forecast of Steep Profit Decline Amid Energy Shock"
+   },
+   "s": {
+    "fr": "L'Association internationale du transport aérien anticipe un effondrement de 36 % des profits des compagnies pour l'année 2027. Cette dégradation marquée survient pourtant dans un contexte de croissance du nombre de passagers et des recettes. Le secteur souffre principalement des répercussions liées au choc énergétique.",
+    "en": "The International Air Transport Association projects a 36% collapse in airline profits for 2027. This sharp decline comes despite an increase in passenger numbers and revenues. The industry is primarily suffering from the repercussions of an energy shock."
+   },
+   "d": {
+    "fr": "Pour un apprenti trader, ce cas illustre qu'une hausse des ventes ne garantit pas une augmentation des bénéfices si les coûts d'exploitation explosent. Il est crucial d'étudier l'évolution des marges et l'impact des matières premières avant d'acheter une action.",
+    "en": "For a novice trader, this case illustrates that growing sales do not guarantee higher profits if operating costs explode. It is crucial to examine margin trends and raw material impacts before buying a stock."
+   },
+   "v": [
+    [
+     "Marge bénéficiaire",
+     "Profit margin"
+    ],
+    [
+     "Choc énergétique",
+     "Energy shock"
+    ],
+    [
+     "Chiffre d'affaires",
+     "Revenue"
+    ],
+    [
+     "Avertissement sur résultats",
+     "Profit warning"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi la rentabilité d'une entreprise peut-elle chuter alors que ses ventes augmentent ?",
+    "en": "Why can a company's profitability drop while its sales are increasing?"
+   },
+   "r": {
+    "fr": "Cela arrive quand les dépenses d'exploitation, comme le carburant, progressent beaucoup plus vite que les revenus tirés de la clientèle.",
+    "en": "This happens when operating expenses, such as fuel, rise much faster than customer revenue."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-08-energie-commande-gouvernementale-de-huit",
+   "src": "Le Monde",
+   "date": "2026-12-08",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
+   "t": {
+    "fr": "Énergie : commande gouvernementale de huit nouveaux réacteurs nucléaires EPR2",
+    "en": "Energy: Government Order for Eight New EPR2 Nuclear Reactors"
+   },
+   "s": {
+    "fr": "Le chef de l'État a demandé à l'entreprise EDF de procéder à la construction de huit réacteurs EPR2 supplémentaires, venant s'ajouter aux six réacteurs déjà prévus. Les emplacements retenus pour héberger ces chantiers sont Chinon, Nogent-sur-Seine, Le Blayais et Creys-Malville. Cette initiative entend donner une impulsion décisive à la relance du secteur énergétique national.",
+    "en": "The Head of State has requested EDF to build eight additional EPR2 reactors, on top of the six already planned. The chosen locations for these projects are Chinon, Nogent-sur-Seine, Le Blayais, and Creys-Malville. This initiative aims to give a decisive boost to the national energy sector restart."
+   },
+   "d": {
+    "fr": "Sur les marchés, la commande publique d'infrastructures majeures influence directement la valorisation des géants de l'énergie et du secteur industriel. De tels projets de long terme offrent de la visibilité aux investisseurs sur la santé financière des acteurs impliqués.",
+    "en": "In the markets, public procurement of major infrastructure directly influences the valuation of energy and industrial giants. Such long-term projects offer investors visibility into the financial health of the involved companies."
+   },
+   "v": [
+    [
+     "Dépenses d'investissement",
+     "Capital expenditure"
+    ],
+    [
+     "Secteur énergétique",
+     "Energy sector"
+    ],
+    [
+     "Marché de l'électricité",
+     "Electricity market"
+    ],
+    [
+     "Commande publique",
+     "Public procurement"
+    ]
+   ],
+   "q": {
+    "fr": "De quelle manière les grandes décisions d'investissement de l'État impactent-elles les actions du secteur énergétique ?",
+    "en": "How do major state investment decisions impact energy sector stocks?"
+   },
+   "r": {
+    "fr": "Elles garantissent des contrats d'envergure sur plusieurs décennies, ce qui tend à rassurer les investisseurs sur la solidité du carnet de commandes.",
+    "en": "They guarantee large-scale contracts over several decades, which tends to reassure investors about the strength of the order book."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-08-marches-financiers-nette-progression-des",
+   "src": "Le Figaro",
+   "date": "2026-12-08",
+   "url": "https://www.lefigaro.fr/conjoncture/une-aggravation-inedite-21-des-francais-ont-ete-victimes-d-une-arnaque-sur-un-placement-financier-en-2026-alerte-l-amf-20261208",
+   "t": {
+    "fr": "Marchés financiers : nette progression des escroqueries ciblant les épargnants en 2026",
+    "en": "Financial Markets: Sharp Rise in Scams Targeting Retail Investors in 2026"
+   },
+   "s": {
+    "fr": "Selon l'Autorité des marchés financiers, 21 % des Français affirment avoir été cibles ou victimes d'une arnaque financière au cours de l'année 2026. Cela représente une hausse annuelle de plus de 31 % du nombre de personnes touchées. Le gendarme boursier alerte sur cette détérioration inédite de la sécurité des investissements individuels.",
+    "en": "According to the Financial Markets Authority, 21% of French people report being targeted or victimized by a financial scam in 2026. This represents an annual increase of over 31% in affected individuals. The market regulator warns of an unprecedented deterioration in individual investment security."
+   },
+   "d": {
+    "fr": "Pour pratiquer le trading en toute sécurité, il est impératif de savoir détecter les arnaques et de se méfier des promesses de rendements irréalistes. Un débutant doit systématiquement contrôler le statut réglementaire de son courtier auprès des institutions de tutelle.",
+    "en": "To trade safely, it is essential to know how to spot scams and be wary of promises of unrealistic returns. A beginner must systematically check their broker's regulatory status with oversight bodies."
+   },
+   "v": [
+    [
+     "Régulateur financier",
+     "Financial regulator"
+    ],
+    [
+     "Escroquerie financière",
+     "Financial fraud"
+    ],
+    [
+     "Gestion du risque",
+     "Risk management"
+    ],
+    [
+     "Protection des épargnants",
+     "Investor protection"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi un investisseur doit-il s'assurer qu'un intermédiaire financier est contrôlé par le régulateur ?",
+    "en": "Why must an investor ensure a financial intermediary is regulated?"
+   },
+   "r": {
+    "fr": "Cela permet d'éviter les plateformes frauduleuses et de s'assurer que ses fonds sont déposés auprès d'établissements soumis à un cadre légal strict.",
+    "en": "This helps avoid fraudulent platforms and ensures funds are deposited with institutions subject to a strict legal framework."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-07-l-ue-assouplit-ses-regles-de-concurrence",
    "src": "Le Monde",
@@ -1270,155 +1405,20 @@
     "en": "It indicates that individuals need to tap into their financial reserves to meet their expenses."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-23-jensen-huang-de-retour-chez-nvidia-l-act",
-   "src": "Le Figaro",
-   "date": "2026-11-23",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/retour-de-jensen-huang-a-la-tete-de-nvidia-l-action-du-geant-americain-s-envole-de-pres-de-30-a-wall-street-20261123",
-   "t": {
-    "fr": "Jensen Huang de retour chez Nvidia, l'action grimpe",
-    "en": "Jensen Huang returns to Nvidia, stock soars"
-   },
-   "s": {
-    "fr": "Le conseil d'administration a réintégré Jensen Huang à la tête de Nvidia, dix jours après sa démission. L'annonce a immédiatement fait bondir le cours de l'action de près de 30 % à Wall Street.",
-    "en": "The board reinstated Jensen Huang as CEO of Nvidia ten days after his resignation. The news instantly pushed Nvidia’s share price up by roughly 30 % on the NYSE."
-   },
-   "d": {
-    "fr": "Un retour de dirigeant emblématique crée un effet de confiance qui attire les acheteurs à court terme. Les traders surveillent ce type de surprise pour profiter du rebond rapide du cours.",
-    "en": "A high‑profile CEO comeback generates a confidence boost that draws short‑term buyers. Traders watch such surprises to capture the quick price rally."
-   },
-   "v": [
-    [
-     "action",
-     "stock"
-    ],
-    [
-     "capitalisation boursière",
-     "market capitalization"
-    ],
-    [
-     "directeur général",
-     "CEO"
-    ],
-    [
-     "secteur technologique",
-     "technology sector"
-    ]
-   ],
-   "q": {
-    "fr": "Comment la réintégration d’un dirigeant peut‑elle influencer le cours d’une action ?",
-    "en": "How can the reinstatement of a CEO affect a stock’s price?"
-   },
-   "r": {
-    "fr": "Elle signale une stabilité de la stratégie et rassure les investisseurs, ce qui peut déclencher un afflux d’achats et faire monter le cours.",
-    "en": "It signals strategic continuity and reassures investors, often triggering buying pressure that lifts the price."
-   },
-   "ia": "Groq"
-  },
-  {
-   "id": "2026-11-23-mise-en-service-de-la-ligne-18-du-grand-",
-   "src": "Le Monde",
-   "date": "2026-11-23",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/23/grand-paris-express-valerie-pecresse-juge-tres-compromise-la-mise-en-service-de-la-ligne-18-avant-la-fin-de-l-annee_6814396_3234.html",
-   "t": {
-    "fr": "Mise en service de la ligne 18 du Grand Paris Express très compromise",
-    "en": "Line 18 of Grand Paris Express launch highly compromised"
-   },
-   "s": {
-    "fr": "Valérie Pécresse estime que la mise en service de la ligne 18 avant la fin de l’année est « très compromise ». Le retard est attribué à des difficultés d’exploitation et à un logiciel d’automatisation d’Alstom.",
-    "en": "Valérie Pécresse says the opening of Line 18 before year‑end is “highly compromised”. Delays stem from operational issues and an Alstom automation software problem."
-   },
-   "d": {
-    "fr": "Les retards d’infrastructures peuvent peser sur les actions des entreprises de construction et de transport. Les investisseurs surveillent les calendriers pour ajuster leurs positions.",
-    "en": "Infrastructure delays can weigh on construction and transport stocks. Investors track project timelines to adjust their holdings."
-   },
-   "v": [
-    [
-     "chantier",
-     "construction site"
-    ],
-    [
-     "retard",
-     "delay"
-    ],
-    [
-     "logiciel d’automatisation",
-     "automation software"
-    ],
-    [
-     "investisseurs",
-     "investors"
-    ]
-   ],
-   "q": {
-    "fr": "Quel impact un retard majeur sur un projet de transport peut‑il avoir sur les marchés ?",
-    "en": "What impact can a major delay in a transport project have on the markets?"
-   },
-   "r": {
-    "fr": "Il peut entraîner une baisse des cours des entreprises impliquées et augmenter la volatilité du secteur, les analystes révisant leurs prévisions de revenus.",
-    "en": "It may cause share prices of involved firms to fall and raise sector volatility as analysts downgrade revenue forecasts."
-   },
-   "ia": "Groq"
-  },
-  {
-   "id": "2026-11-23-la-finlande-fer-de-lance-europeen-des-ma",
-   "src": "Le Figaro",
-   "date": "2026-11-23",
-   "url": "https://www.lefigaro.fr/conjoncture/nous-sommes-le-seul-pays-en-europe-qui-possede-lithium-cobalt-nickel-et-terres-rares-la-finlande-fer-de-lance-en-europe-des-materiaux-critiques-20261123",
-   "t": {
-    "fr": "La Finlande, fer de lance européen des matières critiques",
-    "en": "Finland, Europe's leader in critical raw materials"
-   },
-   "s": {
-    "fr": "La Finlande possède du lithium, du cobalt, du nickel et des terres rares, faisant d’elle le seul pays européen à couvrir l’ensemble de ces ressources stratégiques. Elle accueille plusieurs projets soutenus par l’UE.",
-    "en": "Finland holds lithium, cobalt, nickel and rare earths, making it the only European nation with the full suite of these strategic resources. It hosts several EU‑backed projects."
-   },
-   "d": {
-    "fr": "Les matières critiques sont essentielles pour les technologies vertes, ce qui crée une demande soutenue et des prix volatils. Les traders surveillent ces marchés pour anticiper les mouvements liés aux politiques environnementales.",
-    "en": "Critical minerals are key for green tech, driving steady demand and price volatility. Traders watch these markets to anticipate moves tied to environmental policies."
-   },
-   "v": [
-    [
-     "matières critiques",
-     "critical minerals"
-    ],
-    [
-     "lithium",
-     "lithium"
-    ],
-    [
-     "cobalt",
-     "cobalt"
-    ],
-    [
-     "marché des matières premières",
-     "commodities market"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi les investisseurs s’intéressent‑ils aux pays producteurs de matières critiques ?",
-    "en": "Why do investors focus on countries that produce critical minerals?"
-   },
-   "r": {
-    "fr": "Ces pays offrent un approvisionnement stratégique pour les technologies d’avenir, ce qui peut générer des marges élevées et des opportunités de croissance pour les entreprises du secteur.",
-    "en": "They provide strategic supply for future technologies, potentially yielding high margins and growth opportunities for sector firms."
-   },
-   "ia": "Groq"
   }
  ],
  "actu": {
-  "date": "2026-12-04",
-  "q": "De combien de points de base la banque centrale de l'Inde a-t-elle augmenté ses taux ?",
+  "date": "2026-12-08",
+  "q": "D'après l'Association internationale du transport aérien, de combien les bénéfices mondiaux des compagnies aériennes doivent-ils diminuer en 2027 ?",
   "choices": [
-   "25 points de base",
-   "50 points de base",
-   "75 points de base",
-   "100 points de base"
+   "15 %",
+   "21 %",
+   "36 %",
+   "50 %"
   ],
-  "a": 1,
-  "expl": "La banque centrale indienne a surpris les marchés en augmentant son taux de 50 points de base. Cette décision s'explique par une inflation au détail qui s'est élevée à 6,09 % en octobre.",
-  "src": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+  "a": 2,
+  "expl": "L'IATA prévoit une chute de 36 % des profits du secteur aérien en 2027 en raison du choc énergétique. Cette détérioration survient malgré la hausse du nombre de passagers et du chiffre d'affaires.",
+  "src": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/08/le-lobby-du-transport-aerien-alerte-sur-la-grande-compression-des-marges-en-cours-dans-le-secteur_6819499_3234.html"
  }
 }
