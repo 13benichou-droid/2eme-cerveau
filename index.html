@@ -3323,7 +3323,8 @@ function jHwDone(x){return pnDoneAny(x)}
 function pnCat(s){const n=" "+String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ")+" ";
   if(/expert/.test(n))return"exp";if(/ econo| ses | s e s /.test(n))return"ses";if(/philo/.test(n))return"phi";if(/histoire|geograph| hg |moral|civique| emc /.test(n))return"his";
   if(/espagnol/.test(n))return"esp";if(/anglais/.test(n))return"ang";if(/scien/.test(n))return"sci";if(/math/.test(n))return"math";if(/ eps | sport/.test(n))return"eps";return""}
-function jHwCats(d){return new Set(planOf(d).map(h=>pnCat(habL(h))).filter(Boolean))}
+/* 2.55.4 : un devoir reste rangé sous sa matière même si tu as retiré la matière de ta journée (elle est dans « Ajouter » avec « 1 devoir ») : plus de bloc devoir tout seul */
+function jHwCats(d){const k=dkey(d);let B=[];try{B=planBase(k,d.getDay())||[]}catch(e){}return new Set([...planOf(d),...B,...Object.keys(HABITS||{})].map(h=>pnCat(habL(h))).filter(Boolean))}
 /* 2.41.0 : sous chaque matière, les devoirs Pronote + ce que TU ajoutes (devoir, consigne) ; ✕ pour enlever, ↺ pour revenir à la liste de base */
 const hwxDoc=()=>drill("hwx");
 function hwxOf(h){return(hwxDoc()[h])||{add:[],hid:{}}}
@@ -9656,7 +9657,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.55.3";
+const APP_VERSION = "2.55.4";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
