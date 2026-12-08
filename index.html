@@ -1652,7 +1652,7 @@ body.pbdrag .pbc[data-pbok] .pbo{border-color:var(--c);border-style:solid}
 :root[data-skin="journal"] .axqbar i{background:#111}
 :root[data-skin="journal"] .gear{filter:grayscale(1)}
 :root:root:root[data-skin="journal"] .axq{border-width:1.5px}
-</style>
+.srspzb{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:8px;background:#eee;color:#555;margin-left:4px}</style>
 <script src="config.js"></script>
 </head>
 <body>
@@ -6195,7 +6195,7 @@ function srsView(){const st=V.srs,D=srsDecks()[st.deck]||{n:"?",e:""};
   return`<div class="card stack srscard">${head}
     <div class="srsface">${n.th||n.ch||tag?`<div class="row" style="justify-content:center;gap:8px">${tag}${n.th?`<small class="muted">${esc(n.th)}</small>`:""}${n.ch?`<small class="muted">📖 ${esc(n.ch)}</small>`:""}</div>`:""}${front}${st.flip?back:""}</div>
     ${st.flip?`${verdict}<div class="srsbtns">${SRS_G.map(([g,l,k])=>`<button class="srsb ${k} ${r&&r.sug===g?"sug":""}" data-srsg="${g}"><small class="num">${srsLbl(cur,g)}</small><b>${l}</b></button>`).join("")}</div>${r?`<button class="btn srsnext" data-srsg="${r.sug}">Continuer →</button>`:""}`:ty?typeBox:`<button class="btn srsshow" data-srsflip="1">Voir la réponse</button>`}
-    <div class="row srsfoot"><button class="linkb" data-srsstop="1">Terminer</button>${st.undo?`<button class="linkb" data-srsundo="1">↶ Annuler</button>`:""}<button class="linkb" data-srstype="${esc(st.deck)}">${ty?"✍️ Écrire : oui":"✍️ Écrire : non"}</button>${pc&&!ty?`<span class="muted small">Espace : retourner · 1 2 3 4 : répondre</span>`:""}</div></div>`}
+    <div class="row srsfoot"><button class="linkb" data-srsstop="1">Terminer</button><button class="linkb" data-srsaside="1">📥 Mettre de côté</button>${st.undo?`<button class="linkb" data-srsundo="1">↶ Annuler</button>`:""}<button class="linkb" data-srstype="${esc(st.deck)}">${ty?"✍️ Écrire : oui":"✍️ Écrire : non"}</button>${pc&&!ty?`<span class="muted small">Espace : retourner · 1 2 3 4 : répondre</span>`:""}</div></div>`}
 
 /* ---- 2.10.0 : écrire sa réponse, avec de la tolérance ----
    « to know » = « savoir, connaître » : écrire seulement « savoir » est juste ;
@@ -6240,11 +6240,15 @@ function srsPage(){if(V.srs&&V.srs.tab==="cards")return srsView();
   const Ds=srsDecks(),day=(srsDoc().rev||{})[todayK()]||{};let a=0,ok=0;Object.values(day).forEach(x=>{a+=x.a||0;ok+=x.ok||0});
   /* 2.44.1 : expressions et Méga vocabulaire sont déjà dans « Anglais » : plus de paquets en double dans la liste */
   let lastG="";const rows=Object.entries(Ds).filter(([k,D])=>!["xq","xf","mg"].includes(k)&&!D.vt).map(([k,D])=>{const c=srsCount(k),todo=c.n+c.l+c.r,op=V.srsOpen===k,gh=D.grp&&D.grp!==lastG?`<p class="srsgrp">${esc(D.grp)}</p>${D.grp.includes("SES")?sesPick():""}`:"";lastG=D.grp||"";
-    return gh+`<div class="srsrow${D.grp?" srsin":""}"><button class="srsname" data-srsopen="${k}" aria-expanded="${op}"><span class="srse" aria-hidden="true">${esc(D.e)}</span><span><b>${esc(D.n)}</b><small class="muted">${c.tot?`${c.tot} carte${c.tot>1?"s":""}${c.known?` · ${c.known} bien sue${c.known>1?"s":""}`:""}`:"vide : ajoute des cartes"} ${op?"▴":"▾"}</small></span></button>${c.tot?srsCnt(c):""}${todo?`<button class="btn srsgo" data-srsgo="${k}|cards">Étudier</button>`:`<span class="srsok" aria-label="Rien à réviser">✓</span>`}</div>${op?srsDeckPanel(k,D):""}`}).join("");
+    const pn=((srsDoc().pauseNew||{})[k]||"")>=todayK();
+    return gh+`<div class="srsrow${D.grp?" srsin":""}"><button class="srsname" data-srsopen="${k}" aria-expanded="${op}"><span class="srse" aria-hidden="true">${esc(D.e)}</span><span><b>${esc(D.n)}</b>${pn?` <span class="srspzb">⏸ Pause</span>`:""}<small class="muted">${c.tot?`${c.tot} carte${c.tot>1?"s":""}${c.known?` · ${c.known} bien sue${c.known>1?"s":""}`:""}`:"vide : ajoute des cartes"} ${op?"▴":"▾"}</small></span></button>${c.tot?srsCnt(c):""}${todo?`<button class="btn srsgo" data-srsgo="${k}|cards">Étudier</button>`:`<span class="srsok" aria-label="Rien à réviser">✓</span>`}</div>${op?`<div class="row" style="padding:4px 0 8px"><button class="ghost small" data-srspn="${k}">${pn?"▶ Reprendre les nouvelles cartes":"⏸ Pause nouvelles cartes"}</button></div>`+srsDeckPanel(k,D):""}`}).join("");
   return`<div class="card stack" style="gap:10px"><div class="row" style="justify-content:space-between"><p class="label" style="margin:0">🗂️ Mes paquets de cartes</p><span class="muted small">${a?`aujourd'hui : ${a} réponse${a>1?"s":""} · ${Math.round(ok/a*100)} % de bonnes`:""}</span></div>
     <div class="srsleg muted small"><span><i class="srsN"></i>nouvelles</span><span><i class="srsL"></i>en cours</span><span><i class="srsR"></i>à revoir</span></div>
     <div class="srsrows">${rows}</div>${srsNewDeck()}</div>
-  ${srsAddCard()}${srsAiCard()}${srsForecast()}${srsHelp()}`}
+  ${srsAside()}${srsAddCard()}${srsAiCard()}${srsForecast()}${srsHelp()}`}
+function srsAside(){const C=srsCards(),seen=new Set(),L=[];Object.keys(C).forEach(cid=>{if(!C[cid]||!C[cid].sus)return;const id=cid.split(">")[0];if(seen.has(id))return;seen.add(id);const n=srsNote(id);if(n&&!n.del)L.push(n)});
+  if(!L.length)return"";const Ds=srsDecks();
+  return`<details class="card"><summary><b>📥 Cartes mises de côté (${L.length})</b></summary><ul class="srslist" style="margin-top:8px">${L.map(n=>`<li><div><span><b>${esc(n.f)}</b><span class="muted"> → ${esc(n.b)}</span></span><small class="muted">${esc((Ds[n.d]||{}).n||"")}</small></div><button class="ghost small" data-srssus="${esc(n.id)}">↩ Remettre</button></li>`).join("")}</ul></details>`}
 function srsDeckPanel(k,D){const C=srsCards(),L=srsNotes(k);
   const stat=cid=>{const c=C[cid];if(c&&c.sus)return"suspendue";if(srsIsNew(c))return"nouvelle";if(c.s===1||c.s===3)return"en cours";const d=srsDays(todayK(),c.dd);return d<=0?"à revoir":"dans "+srsFmtDays(d)};
   return`<div class="srspanel stack">
@@ -6305,11 +6309,14 @@ Réponds UNIQUEMENT en JSON : {"cards":[{"f":"la question","b":"la réponse"}]}`
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-srstype],[data-srsai]");if(!b)return;
   if(b.dataset.srsai!==undefined)return srsAiCheck();
   const dk=b.dataset.srstype,t={...(srsDoc().typ||{})};t[dk]=srsTyping(dk)?0:1;srsSave({typ:t});render(true);srsFocus()});
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-srsgo],[data-srsflip],[data-srsg],[data-srsstop],[data-srsundo],[data-srsopen],[data-srsedit],[data-srsdel],[data-srssus],[data-srsdeldeck],[data-srscancel],[data-srsaiadd],[data-srsaino],[data-srsart]");if(!b)return;const d=b.dataset;
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-srsgo],[data-srsflip],[data-srsg],[data-srsstop],[data-srsundo],[data-srsopen],[data-srsedit],[data-srsdel],[data-srssus],[data-srsaside],[data-srspn],[data-srsdeldeck],[data-srscancel],[data-srsaiadd],[data-srsaino],[data-srsart]");if(!b)return;const d=b.dataset;
   if(d.srsgo){const[k,tb]=d.srsgo.split("|");V.entTab=tb==="cards"?"cards":"en";if(V.page!=="ent"){V.page="ent";saveV()}return srsStart(k,tb)}
   if(d.srsflip){if(V.srs&&srsTyping(V.srs.deck)&&!V.srs.flip)V.srs.res={v:"ko",ans:"",note:"",sug:1};return srsFlip()}
   if(d.srsg)return srsAnswer(+d.srsg);
   if(d.srsundo)return srsUndo();
+  /* 2.55.0 : mettre la carte de côté (suspendue) et passer à la suivante, sans toucher à sa progression */
+  if(d.srsaside){const st=V.srs;if(!st||!st.cid)return;const n=srsNote(st.cid.split(">")[0]);if(!n)return;const C={...srsCards()};srsCids(n,srsDecks()[n.d]||srsDecks()[st.deck]).forEach(i=>{C[i]={...(C[i]||{}),sus:1}});srsSave({cards:C,mig:1});return srsStart(st.deck,st.tab)}
+  if(d.srspn){const k=d.srspn,pz={...(srsDoc().pauseNew||{})};if((pz[k]||"")>=todayK())delete pz[k];else pz[k]="9999-12-31";srsSave({pauseNew:pz});return render(true)}
   if(d.srsstop){V.srs=null;render(true);return window.scrollTo(0,0)}
   if(d.srsopen){V.srsOpen=V.srsOpen===d.srsopen?null:d.srsopen;return render(true)}
   if(d.srsedit){const n=(srsDoc().notes||{})[d.srsedit];if(!n)return;V.srsAdd={edit:d.srsedit,d:n.d,f:n.f,b:n.b,x:n.x||"",r:n.r};V.srsMsg="";V.srsAddOpen=true;render(true);const el=document.querySelector(".srsaddc");if(el)el.scrollIntoView({block:"start"});return}
@@ -9645,7 +9652,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.54.0";
+const APP_VERSION = "2.55.0";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
