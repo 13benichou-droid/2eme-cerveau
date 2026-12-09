@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-08T17:07:49.957Z",
+ "updated": "2026-12-09T19:23:17.948Z",
  "snap": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 310",
-    "c": "−0,43 %"
+    "v": "8 376",
+    "c": "+0,79 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 233",
-    "c": "+0,15 %"
+    "v": "7 199",
+    "c": "−0,80 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 915",
-    "c": "+0,37 %"
+    "v": "23 848",
+    "c": "−0,74 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "22,65",
-    "c": "−2,62 %"
+    "v": "22,27",
+    "c": "+2,02 %"
    },
    {
     "n": "Brent",
-    "v": "89,9 $",
-    "c": "+0,00 %"
+    "v": "88,1 $",
+    "c": "−2,93 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "81,6 $",
-    "c": "−0,05 %"
+    "v": "82,4 $",
+    "c": "+0,09 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 794 $",
-    "c": "+0,25 %"
+    "v": "3 748 $",
+    "c": "−1,30 %"
    },
    {
     "n": "Bitcoin",
-    "v": "46 279 $",
-    "c": "−2,37 %"
+    "v": "49 765 $",
+    "c": "+5,22 %"
    },
    {
     "n": "US 10 ans",
     "v": "4,99 %",
-    "c": "−0,02 pt"
+    "c": "−0,01 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,087",
-    "c": "+0,45 %"
+    "v": "1,082",
+    "c": "−0,44 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-09-tencent-injecte-448-millions-d-euros-dan",
+   "src": "Le Figaro",
+   "date": "2026-12-09",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/jeu-video-ubisoft-annonce-un-investissement-de-448-millions-d-euros-du-groupe-chinois-tencent-20261209",
+   "t": {
+    "fr": "Tencent injecte 448 millions d'euros dans Ubisoft",
+    "en": "Tencent invests 448 million euros in Ubisoft"
+   },
+   "s": {
+    "fr": "Le géant chinois du jeu vidéo Tencent a décidé d'investir 448 millions d'euros dans Ubisoft. Cet apport intervient alors que l'éditeur français accuse une hausse de ses pertes financières sur son premier semestre, en dépit de bonnes ventes pour son dernier titre.",
+    "en": "Chinese video game giant Tencent has decided to invest 448 million euros in Ubisoft. This capital infusion comes as the French publisher reports deepening financial losses in its first half, despite strong sales for its latest game."
+   },
+   "d": {
+    "fr": "En trading, l'arrivée d'un investisseur majeur est un signal fort de soutien stratégique à long terme. Cependant, l'aggravation des pertes rappelle aux marchés que l'entreprise doit rapidement assainir ses finances.",
+    "en": "In trading, the entry of a major investor signals strong long-term strategic support. However, worsening operational losses remind markets that the company must quickly clean up its financials."
+   },
+   "v": [
+    [
+     "Injection de capital",
+     "Capital injection"
+    ],
+    [
+     "Pertes financières",
+     "Financial losses"
+    ],
+    [
+     "Exercice décalé",
+     "Non-calendar fiscal year"
+    ],
+    [
+     "Secteur du jeu vidéo",
+     "Gaming sector"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi un grand groupe investit-il dans une entreprise qui enregistre des pertes ?",
+    "en": "Why would a major corporation invest in a loss-making company?"
+   },
+   "r": {
+    "fr": "L'investisseur vise un partenariat stratégique et s'attend à ce que l'entreprise retrouve sa rentabilité future grâce à ses licences fortes.",
+    "en": "The investor seeks a strategic partnership, expecting the company to regain profitability through its valuable intellectual property."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-09-menace-sur-les-prets-immobiliers-a-taux-",
+   "src": "Le Figaro",
+   "date": "2026-12-09",
+   "url": "https://www.lefigaro.fr/conjoncture/credit-immobilier-les-prets-a-taux-fixe-vont-ils-bientot-disparaitre-en-france-20261209",
+   "t": {
+    "fr": "Menace sur les prêts immobiliers à taux fixe en France",
+    "en": "Threat to fixed-rate mortgages in France"
+   },
+   "s": {
+    "fr": "Le durcissement des réglementations bancaires en Europe augmente les frais supportés par le secteur bancaire. En réaction, les établissements financiers français préviennent qu'ils pourraient réviser leurs conditions d'octroi de crédits à taux fixe.",
+    "en": "Stricter European banking regulations are driving up operating costs for financial institutions. In response, French banks warn they might reconsider offering favorable fixed-rate mortgages."
+   },
+   "d": {
+    "fr": "Les décisions réglementaires impactent directement le coût du crédit et la rentabilité des banques cotées. Un resserrement des conditions de prêt peut freiner l'activité du secteur immobilier et peser sur les valeurs bancaires.",
+    "en": "Regulatory shifts directly impact credit costs and listed banks' profitability. Tightening lending terms can slow real estate activity and put pressure on banking stocks."
+   },
+   "v": [
+    [
+     "Prêt à taux fixe",
+     "Fixed-rate loan"
+    ],
+    [
+     "Réglementation bancaire",
+     "Banking regulation"
+    ],
+    [
+     "Conditions d'octroi",
+     "Lending conditions"
+    ],
+    [
+     "Crédit immobilier",
+     "Mortgage credit"
+    ]
+   ],
+   "q": {
+    "fr": "Quel risque court une banque lorsqu'elle prête à taux fixe pendant plusieurs décennies ?",
+    "en": "What risk does a bank take when lending at a fixed rate over several decades?"
+   },
+   "r": {
+    "fr": "Si les coûts d'emprunt de la banque augmentent plus tard, sa marge d'intérêt diminue car le taux appliqué aux clients ne varie pas.",
+    "en": "If the bank's own funding costs rise later on, its interest margin shrinks because the customer rate remains frozen."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-09-volkswagen-indemnise-les-departs-volonta",
+   "src": "Le Figaro",
+   "date": "2026-12-09",
+   "url": "https://www.lefigaro.fr/societes/automobile-volkswagen-va-verser-jusqu-a-50-000-euros-de-prime-pour-les-salaries-qui-acceptent-un-depart-volontaire-rapide-20261209",
+   "t": {
+    "fr": "Volkswagen indemnise les départs volontaires pour réduire ses coûts",
+    "en": "Volkswagen offers voluntary severance payouts to cut costs"
+   },
+   "s": {
+    "fr": "Volkswagen propose des primes de départ volontaire pouvant atteindre 50 000 euros aux salariés acceptant de quitter rapidement le groupe. Cette initiative vise à alléger la masse salariale pour regagner de la compétitivité face aux constructeurs chinois.",
+    "en": "Volkswagen is offering voluntary severance bonuses up to 50,000 euros for employees agreeing to leave quickly. This initiative aims to reduce payroll costs and regain competitiveness against Chinese rivals."
+   },
+   "d": {
+    "fr": "Pour les traders, les réductions de coûts sont souvent perçues positivement à terme car elles améliorent les marges. Néanmoins, le besoin de verser de grosses indemnités immédiates reflète de réelles difficultés face à la concurrence.",
+    "en": "Traders often view cost-cutting measures positively long-term as they boost margins. However, paying high upfront severance packages highlights serious underlying pressure from competitors."
+   },
+   "v": [
+    [
+     "Départ volontaire",
+     "Voluntary departure"
+    ],
+    [
+     "Masse salariale",
+     "Payroll expenses"
+    ],
+    [
+     "Compétitivité",
+     "Competitiveness"
+    ],
+    [
+     "Restructuration",
+     "Restructuring"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi dépenser de gros montants pour licencier si le but est de faire des économies ?",
+    "en": "Why spend large sums on severance payouts if the goal is saving money?"
+   },
+   "r": {
+    "fr": "C'est une dépense ponctuelle qui permet d'économiser durablement sur les salaires futurs et d'améliorer la rentabilité sur le long terme.",
+    "en": "It is a one-time expense that secures permanent long-term payroll savings and improves future profit margins."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-08-transports-aeriens-prevision-d-une-forte",
    "src": "Le Monde",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "Comme une volonté de diminuer les charges pour préserver les marges financières du groupe.",
     "en": "As an effort to lower expenses in order to protect the group's financial margins."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-24-montagnes-russes-boursieres-pour-l-actio",
-   "src": "Le Figaro",
-   "date": "2026-11-24",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/2000-milliards-de-dollars-partis-en-fumee-puis-un-rebond-de-36-en-quelques-heures-l-incroyable-mois-de-l-action-nvidia-20261123",
-   "t": {
-    "fr": "Montagnes russes boursières pour l'action Nvidia",
-    "en": "Stock market rollercoaster for Nvidia shares"
-   },
-   "s": {
-    "fr": "Au cours du mois de novembre 2026, le cours du géant des puces informatiques Nvidia a subi d'importantes secousses. Après l'abandon temporaire de son poste par son cofondateur, l'action a brusquement grimpé de 31 % dès l'annonce de sa réintégration.",
-    "en": "During November 2026, the share price of chip giant Nvidia experienced major turbulence. Following the temporary departure of its co-founder, the stock surged 31% as soon as his return was announced."
-   },
-   "d": {
-    "fr": "Cette vive réaction boursière montre l'impact direct des annonces de gouvernance sur la valeur perçue d'une entreprise par les investisseurs. Pour un apprenti trader, comprendre cette volatilité est essentiel car elle génère des opportunités rapides mais implique un risque élevé.",
-    "en": "This sharp market reaction shows how governance news directly impacts how investors value a company. For a novice trader, understanding this volatility is key as it creates fast opportunities alongside high risk."
-   },
-   "v": [
-    [
-     "Volatilité",
-     "Volatility"
-    ],
-    [
-     "Capitalisation boursière",
-     "Market capitalization"
-    ],
-    [
-     "Rebond boursier",
-     "Stock rebound"
-    ],
-    [
-     "Action",
-     "Share / Stock"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi les marchés réagissent-ils si fort au retour d'un dirigeant historique ?",
-    "en": "Why do markets react so strongly to the return of a historic CEO?"
-   },
-   "r": {
-    "fr": "Les investisseurs lient souvent la performance future de l'entreprise à la vision du dirigeant, ce qui restaure immédiatement leur confiance.",
-    "en": "Investors often tie the company's future performance to the leader's vision, which instantly restores market confidence."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-24-sanofi-realise-son-plus-important-rachat",
-   "src": "Le Monde",
-   "date": "2026-11-24",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/24/sanofi-pret-a-debourser-37-6-milliards-d-euros-pour-l-americain-insmed-un-specialiste-du-traitement-des-maladies-respiratoires_6814758_3234.html",
-   "t": {
-    "fr": "Sanofi réalise son plus important rachat depuis 2004",
-    "en": "Sanofi completes its largest acquisition since 2004"
-   },
-   "s": {
-    "fr": "Le groupe pharmaceutique français Sanofi a conclu l'acquisition de la société américaine Insmed pour 37,6 milliards d'euros. Cette firme médicale possède un médicament générant plus d'un milliard de dollars par an ainsi que d'autres traitements prometteurs.",
-    "en": "French pharmaceutical group Sanofi has agreed to acquire US company Insmed for 37.6 billion euros. This biotech company holds a drug generating over one billion dollars annually alongside other promising treatments."
-   },
-   "d": {
-    "fr": "Les géants du secteur achètent fréquemment des biotechs innovantes pour renouveler leur portefeuille de produits et soutenir leur croissance future. L'annonce d'une telle transaction fait généralement grimper le cours de la cible et modifie la perception stratégique de l'acheteur.",
-    "en": "Industry giants frequently acquire innovative biotechs to refresh their product pipeline and fuel future growth. Announcing such a deal typically pushes up the target's share price and alters the buyer's strategic outlook."
-   },
-   "v": [
-    [
-     "Fusion-acquisition",
-     "Mergers and acquisitions"
-    ],
-    [
-     "Biotech",
-     "Biotech company"
-    ],
-    [
-     "Rachat d'entreprise",
-     "Corporate takeover"
-    ],
-    [
-     "Chiffre d'affaires",
-     "Revenue"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi un grand groupe paie-t-il une somme importante pour racheter une biotech ?",
-    "en": "Why does a large corporation pay a high sum to acquire a biotech firm?"
-   },
-   "r": {
-    "fr": "Cela lui permet de s'approprier directement des médicaments déjà rentables et des traitements innovants en cours de développement.",
-    "en": "It allows the buyer to directly acquire established profitable drugs and promising novel treatments under development."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-24-decollecte-importante-observee-sur-le-li",
-   "src": "franceinfo",
-   "date": "2026-11-24",
-   "url": "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-baisse-de-l-encours-du-livret-a-en-2026-est-un-signal-reel-de-la-baisse-du-pouvoir-d-achat-des-francais-explique-un-economiste_8297811.html#xtor=RSS-3-%5Beconomie%5D",
-   "t": {
-    "fr": "Décollecte importante observée sur le Livret A en 2026",
-    "en": "Significant net outflow observed on Livret A in 2026"
-   },
-   "s": {
-    "fr": "En France, le Livret A a connu en 2026 son résultat annuel le plus bas depuis 2008. Les retraits de fonds effectués par les épargnants ont dépassé les d'épôts de près de 10 milliards d'euros depuis le début de l'année.",
-    "en": "In France, the Livret A registered its lowest annual result since 2008 in 2026. Fund withdrawals by savers exceeded deposits by nearly 10 billion euros since the beginning of the year."
-   },
-   "d": {
-    "fr": "Quand les ménages retirent massivement leur argent des placements sécurisés, cela traduit souvent une pression sur leur pouvoir d'achat quotidien. En macroéconomie, le trader analyse ce comportement de consommation pour anticiper la santé globale de l'économie.",
-    "en": "When households withdraw cash heavily from safe accounts, it often signals pressure on daily purchasing power. In macroeconomics, traders analyze consumer savings behavior to gauge broader economic health."
-   },
-   "v": [
-    [
-     "Décollecte",
-     "Net outflow"
-    ],
-    [
-     "Épargne",
-     "Savings"
-    ],
-    [
-     "Pouvoir d'achat",
-     "Purchasing power"
-    ],
-    [
-     "Encours",
-     "Outstanding balance"
-    ]
-   ],
-   "q": {
-    "fr": "Que révèle une supériorité des retraits sur les dépôts d'épargne d'un pays ?",
-    "en": "What does a higher volume of withdrawals over savings deposits reveal?"
-   },
-   "r": {
-    "fr": "Cela indique que les particuliers ont besoin de piocher dans leurs réserves financières pour couvrir leurs dépenses.",
-    "en": "It indicates that individuals need to tap into their financial reserves to meet their expenses."
    },
    "ia": "Gemini"
   }
