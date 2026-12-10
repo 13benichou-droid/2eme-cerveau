@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-09T19:23:17.948Z",
+ "updated": "2026-12-10T21:18:10.251Z",
  "snap": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 376",
-    "c": "+0,79 %"
+    "v": "8 261",
+    "c": "−1,37 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 199",
-    "c": "−0,80 %"
+    "v": "7 047",
+    "c": "−2,91 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 848",
-    "c": "−0,74 %"
+    "v": "23 334",
+    "c": "−3,03 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "22,27",
-    "c": "+2,02 %"
+    "v": "26,24",
+    "c": "+26,58 %"
    },
    {
     "n": "Brent",
-    "v": "88,1 $",
-    "c": "−2,93 %"
+    "v": "89,7 $",
+    "c": "+0,00 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "82,4 $",
-    "c": "+0,09 %"
+    "v": "81,4 $",
+    "c": "−0,72 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 748 $",
-    "c": "−1,30 %"
+    "v": "3 717 $",
+    "c": "−2,22 %"
    },
    {
     "n": "Bitcoin",
-    "v": "49 765 $",
-    "c": "+5,22 %"
+    "v": "47 259 $",
+    "c": "−6,27 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,99 %",
+    "v": "4,93 %",
     "c": "−0,01 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,082",
-    "c": "−0,44 %"
+    "v": "1,076",
+    "c": "−0,98 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-10-rebond-du-dollar-et-chute-des-marches-ap",
+   "src": "Financial Times",
+   "date": "2026-12-10",
+   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+   "t": {
+    "fr": "Rebond du dollar et chute des marchés après les annonces de la Fed",
+    "en": "Dollar Surges and Stocks Slide Following Fed Signals"
+   },
+   "s": {
+    "fr": "La Réserve fédérale américaine a laissé entendre que de nouvelles hausses des taux d'intérêt seraient nécessaires pour contrer une inflation élevée. Cette annonce a fait baisser les indices boursiers à Wall Street tout en renforçant la valeur du dollar.",
+    "en": "The US Federal Reserve indicated that further interest rate hikes will be required to fight persistent inflation. This statement pushed Wall Street equity indices down while driving up the value of the dollar."
+   },
+   "d": {
+    "fr": "Lorsque la banque centrale augmente ses taux, le coût de l'emprunt augmente pour les entreprises, ce qui réduit leurs perspectives de bénéfices et pèse sur les actions. En parallèle, des taux d'intérêt plus élevés rendent les placements en dollars plus attractifs pour les investisseurs internationaux.",
+    "en": "When the central bank raises rates, borrowing costs increase for companies, dampening profit expectations and hurting stock prices. At the same time, higher interest rates make dollar-denominated investments more appealing to global investors."
+   },
+   "v": [
+    [
+     "taux directeur",
+     "benchmark rate"
+    ],
+    [
+     "inflation",
+     "inflation"
+    ],
+    [
+     "indice boursier",
+     "stock index"
+    ],
+    [
+     "devise",
+     "currency"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi des taux d'intérêt plus élevés font-ils généralement baisser les cours de la bourse ?",
+    "en": "Why do higher interest rates generally cause stock prices to fall?"
+   },
+   "r": {
+    "fr": "Des taux élevés renchérissent le coût du crédit pour les entreprises et incitent les investisseurs à privilégier des placements moins risqués qui offrent désormais de meilleurs rendements.",
+    "en": "Higher rates increase borrowing costs for businesses and encourage investors to favor lower-risk assets that now offer better yields."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-10-alstom-decroche-un-contrat-majeur-a-l-ae",
+   "src": "Le Monde",
+   "date": "2026-12-10",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/alstom-en-remportant-le-contrat-des-liaisons-automatiques-de-l-aeroport-roissy-charles-de-gaulle-devient-operateur-de-transport-en-france_6820367_3234.html",
+   "t": {
+    "fr": "Alstom décroche un contrat majeur à l'aéroport de Roissy",
+    "en": "Alstom Secures Major Contract at Roissy Airport"
+   },
+   "s": {
+    "fr": "Le groupe ferroviaire Alstom a remporté un marché de 1,2 milliard d'euros pour fournir le matériel roulant et gérer les navettes automatiques à Roissy - Charles-de-Gaulle. Prévue de 2028 à 2032, cette mission marque l'entrée du groupe en tant qu'opérateur de transport sur le marché français.",
+    "en": "Rail company Alstom won a 1.2 billion euro contract to supply rolling stock and manage automated shuttles at Roissy - Charles-de-Gaulle. Running from 2028 to 2032, this deal marks the firm's debut as a transport operator in the French market."
+   },
+   "d": {
+    "fr": "Décrocher un contrat de grande ampleur offre une excellente visibilité financière sur le long terme, ce qui rassure souvent les marchés financiers. En devenant exploitant de réseau, l'entreprise se dote également de revenus réguliers en plus de ses ventes d'équipements.",
+    "en": "Winning a large-scale contract provides strong long-term financial visibility, which often reassures financial markets. By becoming an operator, the company also secures steady recurring revenue alongside its equipment sales."
+   },
+   "v": [
+    [
+     "matériel roulant",
+     "rolling stock"
+    ],
+    [
+     "opérateur de transport",
+     "transport operator"
+    ],
+    [
+     "contrat",
+     "contract"
+    ],
+    [
+     "marché financier",
+     "financial market"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est le bénéfice pour un constructeur ferroviaire d'assurer aussi l'exploitation des lignes ?",
+    "en": "What is the benefit for a train manufacturer to also operate transport lines?"
+   },
+   "r": {
+    "fr": "Cela lui permet de générer des flux de trésorerie prévisibles et continus sur plusieurs années, réduisant ainsi sa dépendance aux seules ventes de trains.",
+    "en": "It allows the firm to generate predictable and ongoing cash flows over multiple years, reducing reliance solely on train sales."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-10-le-groupe-belge-rossel-finalise-l-acquis",
+   "src": "Le Monde",
+   "date": "2026-12-10",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-belge-rossel-finalise-le-rachat-du-groupe-francais-sud-ouest_6820357_3234.html",
+   "t": {
+    "fr": "Le groupe belge Rossel finalise l'acquisition de Sud Ouest",
+    "en": "Belgian Group Rossel Finalizes Acquisition of Sud Ouest"
+   },
+   "s": {
+    "fr": "L'entreprise belge de médias Rossel a conclu le rachat du groupe français Sud Ouest. Le nouvel ensemble affiche un chiffre d'affaires de 400 millions d'euros et devient le troisième acteur de la presse régionale en France.",
+    "en": "Belgian media company Rossel has completed the acquisition of French group Sud Ouest. The newly formed entity reports revenue of 400 million euros, becoming the third-largest regional press publisher in France."
+   },
+   "d": {
+    "fr": "Les opérations de fusion-acquisition permettent aux entreprises de renforcer leur position concurrentielle et de réaliser des économies d'échelle. Pour les traders, le suivi de ces rachats permet d'identifier les consolidations sectorielles et leur impact sur le marché.",
+    "en": "Mergers and acquisitions enable companies to strengthen their competitive position and realize economies of scale. For traders, tracking acquisitions helps identify sector consolidation and its impact on the market."
+   },
+   "v": [
+    [
+     "fusion-acquisition",
+     "mergers and acquisitions"
+    ],
+    [
+     "chiffre d'affaires",
+     "revenue"
+    ],
+    [
+     "consolidation",
+     "consolidation"
+    ],
+    [
+     "économie d'échelle",
+     "economy of scale"
+    ]
+   ],
+   "q": {
+    "fr": "Comment la création d'un groupe plus grand peut-elle améliorer sa rentabilité ?",
+    "en": "How can creating a larger group improve profitability?"
+   },
+   "r": {
+    "fr": "En regroupant les structures, l'entreprise réduit certains coûts fixes et gagne un pouvoir de négociation plus fort face à ses partenaires commercialaux.",
+    "en": "By consolidating operations, the firm reduces fixed costs and gains stronger bargaining power with commercial partners."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-09-tencent-injecte-448-millions-d-euros-dan",
    "src": "Le Figaro",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "La pénalité constitue un montant à décaisser immédiatement, réduisant le résultat net et les montants attribuables aux actionnaires.",
     "en": "The financial penalty is an immediate cash outflow that lowers net earnings and payouts available to shareholders."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-25-nouvelle-vague-de-taxes-douanieres-decid",
-   "src": "Le Monde",
-   "date": "2026-11-25",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/25/donald-trump-persiste-avec-une-nouvelle-salve-de-droits-de-douane-malgre-la-claque-electorale_6815108_3234.html",
-   "t": {
-    "fr": "Nouvelle vague de taxes douanières décidée par Washington",
-    "en": "New Wave of Import Tariffs Imposed by Washington"
-   },
-   "s": {
-    "fr": "L'administration américaine remet en place des taxes sur les importations touchant 14 de ses partenaires commerciaux, dont l'Union européenne et la Chine. Cette décision intervient à la suite d'une enquête officielle ouverte plus tôt dans l'année. Les pays concernés s'opposent aux sanctions et contestent la position des États-Unis.",
-    "en": "The US administration is introducing import tariffs targeting 14 trade partners, including the European Union and China. This decision concludes an official investigation started earlier this year. Affected nations contest the sanctions and oppose the American stance."
-   },
-   "d": {
-    "fr": "Pour un apprenti trader, les annonces de surtaxes douanières provoquent souvent de la volatilité sur le marché des devises et des actions exportatrices. Cela s'explique par la hausse des craintes de ralentissement du commerce international.",
-    "en": "For a beginner trader, announcements of import tariffs often cause volatility in currency markets and exporting stocks. This stems from concerns over a slowdown in international trade."
-   },
-   "v": [
-    [
-     "droits de douane",
-     "customs duties"
-    ],
-    [
-     "surtaxe",
-     "surcharge"
-    ],
-    [
-     "partenaire commercial",
-     "trading partner"
-    ],
-    [
-     "importation",
-     "import"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi les marchés réagissent-ils fortement aux annonces de taxes douanières ?",
-    "en": "Why do markets react strongly to announcements of import tariffs?"
-   },
-   "r": {
-    "fr": "Elles augmentent le coût des échanges commerciaux et risquent de réduire les ventes des entreprises à l'export.",
-    "en": "They increase trading costs and risk reducing sales for exporting businesses."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-25-l-union-europeenne-projette-un-fonds-de-",
-   "src": "Le Figaro",
-   "date": "2026-11-25",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/ia-informatique-quantique-l-union-europeenne-veut-lancer-un-fonds-souverain-de-50-milliards-d-euros-20261125",
-   "t": {
-    "fr": "L'Union européenne projette un fonds de 50 milliards d'euros pour la tech",
-    "en": "European Union Plans a 50 Billion Euro Fund for Tech"
-   },
-   "s": {
-    "fr": "Bruxelles envisage la création d'un fonds souverain de 50 milliards d'euros combinant capitaux publics et privés. L'initiative vise à soutenir les développements dans l'intelligence artificielle et l'informatique quantique. Ce projet cherche à renforcer la souveraineté technologique du continent européen.",
-    "en": "Brussels is considering a 50 billion euro sovereign fund combining public and private capital. The initiative aims to support developments in artificial intelligence and quantum computing. This project seeks to strengthen the European continent's technological sovereignty."
-   },
-   "d": {
-    "fr": "Les programmes d'investissement public de grande ampleur attirent l'attention des investisseurs vers les entreprises innovantes du secteur concerné. Ils permettent de repérer les futurs champions technologiques financés par ces fonds.",
-    "en": "Large-scale public investment programs attract investor attention toward innovative companies in the targeted sector. They help identify potential tech leaders backed by these funds."
-   },
-   "v": [
-    [
-     "fonds souverain",
-     "sovereign wealth fund"
-    ],
-    [
-     "capitaux publics",
-     "public capital"
-    ],
-    [
-     "indépendance technologique",
-     "technological independence"
-    ],
-    [
-     "sécurité économique",
-     "economic security"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est l'objectif d'un fonds souverain technologique ?",
-    "en": "What is the goal of a technology sovereign fund?"
-   },
-   "r": {
-    "fr": "Il finance des projets stratégiques pour accroître l'autonomie et la compétitivité industrielle de la région.",
-    "en": "It finances strategic projects to increase the region's autonomy and industrial competitiveness."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-25-remy-cointreau-prevoit-une-diminution-de",
-   "src": "Le Figaro",
-   "date": "2026-11-25",
-   "url": "https://www.lefigaro.fr/societes/le-geant-des-spiritueux-remy-cointreau-souhaite-reduire-de-12-a-15-ses-effectifs-20261125",
-   "t": {
-    "fr": "Rémy Cointreau prévoit une diminution de ses effectifs",
-    "en": "Rémy Cointreau Plans Workforce Reductions"
-   },
-   "s": {
-    "fr": "Le producteur de spiritueux projette de réduire son personnel de 12% à 15% au niveau mondial. Les coupes concerneront jusqu'à 14% des postes en France et jusqu'à 16% dans les filiales internationales. Les détails ont été présentés dans des documents officiels de la société.",
-    "en": "The spirits manufacturer plans to decrease its global staff by 12% to 15%. Reductions will affect up to 14% of positions in France and up to 16% in international subsidiaries. Details were outlined in the company's official documents."
-   },
-   "d": {
-    "fr": "Une restructuration d'effectifs signale aux traders qu'une entreprise tente de réduire ses coûts d'exploitation. La réaction du cours de bourse dépendra de la capacité de ces mesures à redresser la rentabilité.",
-    "en": "Workforce restructuring signals to traders that a company is trying to cut operating costs. The stock price reaction will depend on whether these measures restore profitability."
-   },
-   "v": [
-    [
-     "réduction d'effectifs",
-     "workforce reduction"
-    ],
-    [
-     "spiritueux",
-     "spirits"
-    ],
-    [
-     "restructuration",
-     "restructuring"
-    ],
-    [
-     "coûts d'exploitation",
-     "operating costs"
-    ]
-   ],
-   "q": {
-    "fr": "Comment un trader interprète-t-il une annonce de réduction d'effectifs ?",
-    "en": "How does a trader interpret a workforce reduction announcement?"
-   },
-   "r": {
-    "fr": "Comme une volonté de diminuer les charges pour préserver les marges financières du groupe.",
-    "en": "As an effort to lower expenses in order to protect the group's financial margins."
    },
    "ia": "Gemini"
   }
