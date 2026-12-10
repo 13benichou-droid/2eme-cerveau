@@ -1652,7 +1652,7 @@ body.pbdrag .pbc[data-pbok] .pbo{border-color:var(--c);border-style:solid}
 :root[data-skin="journal"] .axqbar i{background:#111}
 :root[data-skin="journal"] .gear{filter:grayscale(1)}
 :root:root:root[data-skin="journal"] .axq{border-width:1.5px}
-.srspzb{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:8px;background:#eee;color:#555;margin-left:4px}</style>
+.srspzb{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:8px;background:#eee;color:#555;margin-left:4px}.pblv{display:inline-block;font-style:normal;font-size:10px;font-weight:700;padding:1px 5px;border-radius:6px;margin-left:3px;vertical-align:middle}.pblv-sur{background:#dcefe3;color:#1d6b3a}.pblv-real{background:#e3ecf7;color:#1f4f8a}.pblv-amb{background:#f7e6d8;color:#8a4a1f}</style>
 <script src="config.js"></script>
 </head>
 <body>
@@ -7854,6 +7854,28 @@ const PB=[
  {id:"mk",r:5,e:"💹",n:"Marchés en banque",s:"trader, sales",ref:"mk",set:{job:"mk"}},
  {id:"ib",r:5,e:"🤝",n:"Banque d'affaires",s:"et private equity",ref:"ib",set:{job:"ib"}}];
 /* les métiers sont accessibles depuis les cases de l'étape 4 qui y mènent */
+/* 2.56.0 : l'an prochain plus réaliste. On garde les voies qui collent à ton dossier (maths + SES, anglais à rattraper),
+   rangées du plus sûr au plus ambitieux, et on retire celles qui ne te correspondent pas (prépa D2, prépa MP2I/MPSI, bachelor payant). */
+(()=>{const N=id=>PB.find(n=>n.id===id);
+  const set=(id,o)=>{const n=N(id);if(n)Object.assign(n,o)};
+  set("mi",{reco:1,lv:"real",s:"ton vœu principal",w:"Mon conseil pour toi : maths appliquées + éco, exactement ton profil maths-SES, et moins demandée que la double licence. Une très bonne L1-L2 ici t'ouvre la L3 de Dauphine, les magistères d'éco (AMSE à Aix, Paris 1) et les masters de finance."});
+  set("lm",{lv:"real",s:"plus sûr hors Aix",facs:["tln1","avi1","amu1","uca1","mtp","lyo1m","str1","tls3","ren","lil","nan","cle","pau","smpa","tps","dau1","sor1","pc1","ors1"],
+    in:"Parcoursup, sur dossier. À Aix-Marseille et Nice, c'est très demandé ; à Toulon et Avignon, beaucoup plus accessible.",
+    w:"Toulon ou Avignon : des vœux plus sûrs pour faire une très bonne L1, puis rebondir. Les grandes facs parisiennes restent des paris."});
+  set("dl",{reco:0,lv:"amb",s:"très demandée",w:"Mets-en 1 ou 2 en vœux, mais pas seulement : avec 12 de moyenne en maths au 1er trimestre, ce sera serré. Elles deviennent jouables si tu montres un vrai 15+ en maths au 2e et au 3e trimestre."});
+  set("ecg",{lv:"amb",s:"rythme très dur",w:"Possible en maths appliquées dans une prépa de proximité, mais 2 ans très intenses, et elle vise surtout les écoles de commerce, pas directement Dauphine. Un vœu de plus, pas ton plan principal."});
+  PB.splice(PB.findIndex(n=>n.id==="ecg")+1,0,{id:"eg",r:1,e:"🏦",n:"Licence économie-gestion",s:"le filet de sécurité",lv:"sur",from:["T"],
+    c:"Une licence d'économie et de gestion à la fac (par exemple à Aix-Marseille, faculté d'économie et de gestion) : économie, maths, statistiques, gestion.",
+    in:"Parcoursup, sur dossier. Beaucoup de places : c'est le vœu qui te garantit une place à la rentrée.",d:"3 ans",co:"Fac publique : environ 180 € par an.",
+    w:"Moins de maths, mais avec la tête de promo et de bonnes notes en maths, la L3 éco de Dauphine reste possible. C'est ton filet : mets-le pour être sûr d'avoir une place."});
+  ["l2","r2d","r2s"].forEach(id=>{const n=N(id);if(n&&!n.from.includes("eg"))n.from.push("eg")});
+  set("l2",{reco:1});set("r2d",{lv:"amb",s:"en L2"});set("r2s",{lv:"amb",s:"en L2"});
+  /* retirer les voies qui ne te correspondent pas, et ce qui n'en découle que d'elles */
+  const out=new Set(["d2","mp","bba"]);let ch=true;while(ch){ch=false;PB.forEach(n=>{if(!out.has(n.id)&&n.r>0&&n.r<5&&n.from&&n.from.length&&n.from.every(f=>out.has(f))){out.add(n.id);ch=true}})}
+  PB.forEach(n=>{if(n.from)n.from=n.from.filter(f=>!out.has(f))});for(let i=PB.length-1;i>=0;i--)if(out.has(PB[i].id))PB.splice(i,1);
+  /* l'ordre de l'an prochain : du plus sûr au plus ambitieux */
+  const ord=["eg","lm","mi","dl","ecg"],r1=PB.filter(n=>n.r===1).sort((a,b)=>ord.indexOf(a.id)-ord.indexOf(b.id)),i0=PB.findIndex(n=>n.r===1);
+  for(let i=PB.length-1;i>=0;i--)if(PB[i].r===1)PB.splice(i,1);PB.splice(i0,0,...r1)})();
 PB.filter(n=>n.r===5).forEach(j=>{j.from=PB.filter(n=>n.r===4&&(n.to||[]).includes(j.id)).map(n=>n.id)});
 const pbNode=id=>PB.find(n=>n.id===id);
 
@@ -7879,7 +7901,7 @@ function pbCase(n,p,desc,job){const L=p.length,on=p[n.r]===n.id,here=on&&n.r===L
   const st=here?"here":on?"on":k==="fwd"?"go":k==="alt"?"alt":n.r>=L&&desc.has(n.id)?"poss":"off";
   const aim=n.r===4&&(n.to||[]).includes(job)||n.r===5&&n.id===job;
   const lbl=`${n.n}${n.s?" ("+n.s+")":""}${here?", ton pion est ici":k==="fwd"?", tu peux sauter ici":k==="alt"?", autre voie possible":""}`;
-  return`<button class="pbc ${st}" data-pbc="${n.id}" ${k?`data-pbok="${k}"`:""} aria-label="${esc(lbl)}"><span class="pbo"><span class="pbe" aria-hidden="true">${n.e}</span>${n.reco?`<i class="pbstar" title="Mon conseil">⭐</i>`:""}${aim?`<i class="pbaim" title="Mène à ton objectif">🎯</i>`:""}${here?`<span class="pbpawn" data-pbpawn="1" aria-hidden="true">♟</span>`:""}</span><span class="pbn">${esc(n.n)}</span>${n.s?`<small>${esc(n.s)}</small>`:""}</button>`}
+  return`<button class="pbc ${st}" data-pbc="${n.id}" ${k?`data-pbok="${k}"`:""} aria-label="${esc(lbl)}"><span class="pbo"><span class="pbe" aria-hidden="true">${n.e}</span>${n.reco?`<i class="pbstar" title="Mon conseil">⭐</i>`:""}${n.lv?`<i class="pblv pblv-${n.lv}">${{sur:"sûr",real:"réaliste",amb:"ambitieux"}[n.lv]}</i>`:""}${aim?`<i class="pbaim" title="Mène à ton objectif">🎯</i>`:""}${here?`<span class="pbpawn" data-pbpawn="1" aria-hidden="true">♟</span>`:""}</span><span class="pbn">${esc(n.n)}</span>${n.s?`<small>${esc(n.s)}</small>`:""}</button>`}
 function pbFacName(){const f=psFacName();return f?f.split(" · ").slice(1).join(" · ")||f:""}
 function pbChemin(p){return p.map(id=>{const n=pbNode(id);return id==="T"?"🎓 Terminale":(["dl","lm","mi"].includes(id)&&pbFacName()?`${n.e} ${n.n} (${pbFacName()})`:`${n.e} ${n.n}`)}).join(" → ")}
 function avBoard(){const p=pbPath(),L=p.length,desc=pbDesc(p[L-1]),job=avJob(),done=L===PB_ROWS.length;
@@ -9657,7 +9679,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.55.4";
+const APP_VERSION = "2.56.0";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
