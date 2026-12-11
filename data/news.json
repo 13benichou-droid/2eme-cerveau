@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-10T21:18:10.251Z",
+ "updated": "2026-12-11T22:21:14.176Z",
  "snap": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 261",
-    "c": "−1,37 %"
+    "v": "8 230",
+    "c": "−0,37 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 047",
-    "c": "−2,91 %"
+    "v": "7 066",
+    "c": "+0,28 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 334",
-    "c": "−3,03 %"
+    "v": "23 588",
+    "c": "+1,09 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "26,24",
-    "c": "+26,58 %"
+    "v": "23,25",
+    "c": "−11,36 %"
    },
    {
     "n": "Brent",
-    "v": "89,7 $",
-    "c": "+0,00 %"
+    "v": "82,7 $",
+    "c": "−8,25 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "81,4 $",
-    "c": "−0,72 %"
+    "v": "76,9 $",
+    "c": "−6,06 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 717 $",
-    "c": "−2,22 %"
+    "v": "3 753 $",
+    "c": "+0,20 %"
    },
    {
     "n": "Bitcoin",
-    "v": "47 259 $",
-    "c": "−6,27 %"
+    "v": "46 619 $",
+    "c": "−0,55 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,93 %",
-    "c": "−0,01 pt"
+    "v": "4,88 %",
+    "c": "−0,05 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,076",
-    "c": "−0,98 %"
+    "v": "1,079",
+    "c": "−0,93 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-11-forex-recul-du-peso-argentin-par-rapport",
+   "src": "Le Figaro",
+   "date": "2026-12-11",
+   "url": "https://www.lefigaro.fr/conjoncture/milei-a-mis-son-pays-a-genoux-ce-que-revele-vraiment-la-depreciation-du-peso-argentin-brandie-par-clemence-guette-20261211",
+   "t": {
+    "fr": "Forex : Recul du peso argentin par rapport au dollar",
+    "en": "Forex: Decline of the Argentine peso against the dollar"
+   },
+   "s": {
+    "fr": "En l'espace de six mois, la valeur de la devise argentine a chuté d'environ 12 % face au dollar américain. Ce mouvement monétaire suscite des débats politiques intenses en France autour de l'efficacité des réformes économiques libérales. Les données financières permettent de mesurer concrètement l'évolution de la monnaie.",
+    "en": "Over a six-month period, the value of the Argentine currency dropped by nearly 12% against the US dollar. This monetary shift triggers intense political debates in France regarding the effectiveness of liberal economic reforms. Financial data allows for a concrete measurement of the currency's evolution."
+   },
+   "d": {
+    "fr": "Sur le marché des devises (Forex), un décrochage rapide d'une monnaie traduit souvent des incertitudes économiques ou une perte de confiance des investisseurs. Pour un trader débutant, ces variations brutales génèrent de la volatilité mais accroissent aussi fortement les risques d'exécution.",
+    "en": "In the foreign exchange market (Forex), a rapid currency drop often reflects economic uncertainty or a loss of investor confidence. For a novice trader, these sharp fluctuations create volatility while significantly increasing execution risk."
+   },
+   "v": [
+    [
+     "Taux de change",
+     "Exchange rate"
+    ],
+    [
+     "Dépréciation",
+     "Depreciation"
+    ],
+    [
+     "Marché des devises",
+     "Foreign exchange market"
+    ],
+    [
+     "Volatilité",
+     "Volatility"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi la baisse d'une monnaie nationale importe-t-elle aux investisseurs ?",
+    "en": "Why does the decline of a national currency matter to investors?"
+   },
+   "r": {
+    "fr": "Elle impacte le pouvoir d'achat international du pays concerné et crée des opportunités de spéculation sur la paire de devises.",
+    "en": "It impacts the country's international purchasing power and creates trading opportunities on the currency pair."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-11-medias-expansion-du-groupe-belge-rossel-",
+   "src": "Le Figaro",
+   "date": "2026-12-11",
+   "url": "https://www.lefigaro.fr/medias/avec-le-rachat-du-groupe-sud-ouest-le-belge-rossel-change-de-dimension-sur-le-marche-de-la-presse-20261211",
+   "t": {
+    "fr": "Médias : Expansion du groupe belge Rossel avec le rachat de Sud Ouest",
+    "en": "Media: Expansion of Belgian group Rossel with the takeover of Sud Ouest"
+   },
+   "s": {
+    "fr": "L'éditeur belge Rossel prend une nouvelle dimension en absorbant le groupe français Sud Ouest, juste après avoir acquis son concurrent IPM en Belgique. Ces opérations successives transforment la structure du marché de la presse régionale. Les acteurs historiques français se retrouvent ainsi directement bousculés.",
+    "en": "Belgian publisher Rossel reaches a new scale by absorbing the French group Sud Ouest, right after acquiring its competitor IPM in Belgium. These successive transactions transform the regional press market structure, directly disrupting established French players."
+   },
+   "d": {
+    "fr": "Les opérations de fusions-acquisitions permettent à une entreprise de consolider sa position ou de pénétrer de nouveaux marchés. Pour un investisseur en Bourse, l'annonce d'un rachat entraîne souvent une hausse rapide du cours de l'entreprise cible.",
+    "en": "Mergers and acquisitions allow a company to consolidate its market position or enter new geographies. For a stock market investor, a takeover announcement often drives a swift surge in the target company's share price."
+   },
+   "v": [
+    [
+     "Fusion-acquisition",
+     "Merger and acquisition"
+    ],
+    [
+     "Part de marché",
+     "Market share"
+    ],
+    [
+     "Consolidation",
+     "Consolidation"
+    ],
+    [
+     "Prime de contrôle",
+     "Control premium"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est l'objectif principal d'un rachat d'entreprise pour un groupe ?",
+    "en": "What is the main goal of a company acquisition for a group?"
+   },
+   "r": {
+    "fr": "Gagner des parts de marché rapidement et réaliser des économies d'échelle.",
+    "en": "Quickly gain market share and achieve economies of scale."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-11-macroeconomie-revision-a-la-baisse-de-la",
+   "src": "Le Figaro",
+   "date": "2026-12-11",
+   "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211",
+   "t": {
+    "fr": "Macroéconomie : Révision à la baisse de la croissance française pour 2027",
+    "en": "Macroeconomics: Downward revision of French growth forecasts for 2027"
+   },
+   "s": {
+    "fr": "Le ministère de l'Économie precise ses estimations relatives aux taux d'intérêt, à l'énergie et à l'inflation pour l'année 2027. Les autorités ont abaissé leur perspective de progression du produit intérieur brut de 1 % à 0,5 %. Ces données chiffrées traduisent un ralentissement anticipé de l'activité.",
+    "en": "The Ministry of Economy has detailed its estimates regarding interest rates, energy, and inflation for 2027. Authorities cut their gross domestic product growth outlook from 1% down to 0.5%. These figures reflect an anticipated slowdown in economic activity."
+   },
+   "d": {
+    "fr": "Les perspectives de croissance macroéconomique sont décisives car elles orientent les décisions de politique monétaire et l'humeur générale des marchés. Si la croissance faiblit, les anticipations de bénéfices des entreprises cotées risquent d'être révisées à la baisse.",
+    "en": "Macroeconomic growth outlooks are crucial because they drive monetary policy decisions and overall market sentiment. If growth slows, earnings expectations for listed companies may be revised downward."
+   },
+   "v": [
+    [
+     "Produit intérieur brut",
+     "Gross domestic product"
+    ],
+    [
+     "Prévision économique",
+     "Economic forecast"
+    ],
+    [
+     "Taux d'intérêt",
+     "Interest rate"
+    ],
+    [
+     "Inflation",
+     "Inflation"
+    ]
+   ],
+   "q": {
+    "fr": "Comment un chiffre de croissance plus faible peut-il impacter les actions ?",
+    "en": "How can a lower growth figure impact stocks?"
+   },
+   "r": {
+    "fr": "Il signale une consommation et des investissements potentiellement plus faibles, ce qui pèse sur les profits des sociétés.",
+    "en": "It signals potentially weaker consumption and investment, weighing on corporate profits."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-10-rebond-du-dollar-et-chute-des-marches-ap",
    "src": "Financial Times",
@@ -1270,155 +1405,20 @@
     "en": "Lower orders point to a drop in sales and profits, driving investors to sell their stock and pushing the price down."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-26-passage-de-flambeau-a-la-presidence-de-l",
-   "src": "Le Figaro",
-   "date": "2026-11-26",
-   "url": "https://www.lefigaro.fr/conjoncture/l-espagnol-pablo-hernandez-de-cos-va-succeder-a-christine-lagarde-a-la-bce-20261126",
-   "t": {
-    "fr": "Passage de flambeau à la présidence de la BCE",
-    "en": "Leadership Shift at the European Central Bank"
-   },
-   "s": {
-    "fr": "Pablo Hernandez de Cos a été désigné pour succéder à Christine Lagarde à la tête de la Banque centrale européenne. L'ancien gouverneur de la Banque d'Espagne exerçait récemment la fonction de directeur de la Banque des règlements internationaux à Bâle. Son profil a été préféré à celui du candidat néerlandais Klaas Knot.",
-    "en": "Pablo Hernandez de Cos has been selected to succeed Christine Lagarde as president of the European Central Bank. The former governor of the Bank of Spain was recently serving as director of the Bank for International Settlements in Basel. He was chosen over Dutch candidate Klaas Knot."
-   },
-   "d": {
-    "fr": "Le changement de direction au sein d'une banque centrale influence la politique monétaire globale et l'évolution future des taux d'intérêt. Les traders surveillent attentivement ce poste car les annonces du président ont un impact immédiat sur le cours de l'euro et des obligations.",
-    "en": "A leadership change at a central bank impacts overall monetary policy and the future path of interest rates. Traders closely track this position because statements from the president directly influence the euro and bond markets."
-   },
-   "v": [
-    [
-     "Banque centrale",
-     "Central bank"
-    ],
-    [
-     "Politique monétaire",
-     "Monetary policy"
-    ],
-    [
-     "Taux d'intérêt",
-     "Interest rate"
-    ],
-    [
-     "Zone euro",
-     "Eurozone"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi les acteurs des marchés financiers observent-ils de près la désignation du dirigeant de la BCE ?",
-    "en": "Why do financial market participants closely monitor the appointment of the ECB leader?"
-   },
-   "r": {
-    "fr": "Le président de la BCE définit les choix d'orientations des taux d'intérêt, ce qui réagit directement sur la valeur des monnaies et des titres financiers.",
-    "en": "The ECB president shapes interest rate policy decisions, which directly impacts currency values and financial securities."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-26-enquete-judiciaire-et-perquisitions-chez",
-   "src": "Le Monde",
-   "date": "2026-11-26",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/26/airbags-takata-stellantis-et-l-equipementier-joyson-safety-systems-france-ont-ete-perquisitionnes-selon-le-parquet-de-paris_6815521_3234.html",
-   "t": {
-    "fr": "Enquête judiciaire et perquisitions chez Stellantis",
-    "en": "Judicial Investigation and Searches at Stellantis"
-   },
-   "s": {
-    "fr": "Une enquête ouverte à Paris a conduit à des perquisitions dans les locaux de Stellantis et de l'équipementier Joyson Safety Systems France. Les magistrats cherchent à déterminer si le constructeur a manqué de réactivité dans le remplacement d'airbags défectueux fournis par Takata. Les poursuites découlent notamment de plaintes déposées par des propriétaires et l'association UFC-Que choisir.",
-    "en": "A judicial inquiry opened in Paris led to searches at the premises of Stellantis and supplier Joyson Safety Systems France. Investigators are assessing whether the automaker failed to act quickly enough in replacing defective Takata airbags. The legal action follows complaints from vehicle owners and the consumer association UFC-Que Choisir."
-   },
-   "d": {
-    "fr": "Les procédures pénales font peser un risque réputationnel et financier important sur les entreprises en bourse. L'émergence de sanctions potentielles ou de campagnes de rappel coûteuses pousse souvent les investisseurs à céder leurs titres.",
-    "en": "Criminal proceedings impose significant reputational and financial risk on publicly listed companies. Potential regulatory fines or costly recall campaigns often prompt investors to sell their shares."
-   },
-   "v": [
-    [
-     "Action",
-     "Share / Stock"
-    ],
-    [
-     "Risque juridique",
-     "Legal risk"
-    ],
-    [
-     "Équipementier",
-     "Auto parts supplier"
-    ],
-    [
-     "Marché boursier",
-     "Stock market"
-    ]
-   ],
-   "q": {
-    "fr": "En quoi les soucis judiciaires d'une entreprise peuvent-ils faire chuter son cours en bourse ?",
-    "en": "How can a company's legal troubles cause its stock price to drop?"
-   },
-   "r": {
-    "fr": "L'incertitude liée aux amendes judiciaires et aux indemnités réduit la rentabilité future anticipée, ce qui décourage les acheteurs d'actions.",
-    "en": "Uncertainty surrounding potential court fines and compensation reduces expected future profitability, discouraging stock buyers."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-26-plus-de-500-millions-d-amende-pour-enten",
-   "src": "Le Monde",
-   "date": "2026-11-26",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/26/pour-le-cartel-des-parfums-finalement-c-est-le-consommateur-qui-a-paye-l-addition_6815514_3234.html",
-   "t": {
-    "fr": "Plus de 500 millions d'amende pour entente dans les parfums",
-    "en": "Over 500 Million Euros in Fines for Perfume Cartel"
-   },
-   "s": {
-    "fr": "Les autorités de la concurrence européenne et britannique ont sanctionné les entreprises Firmenich, Givaudan et IFF à hauteur de plus de 500 millions d'euros. Ces acteurs de la parfumerie s'étaient concertés illégalement sur les prix fixés au groupe Unilever. Cette stratégie d'entente commerciale s'est répercutée sur les tarifs finaux payés par les acheteurs.",
-    "en": "European and British competition regulators fined Firmenich, Givaudan, and IFF over 500 million euros combined. These fragrance industry players illegally colluded on pricing offered to Unilever. This price-fixing agreement ultimately resulted in higher costs for retail consumers."
-   },
-   "d": {
-    "fr": "Les ententes sur les prix perturbent le libre jeu du marché et sont sévèrement combattues par les régulateurs. L'application de lourdes amendes ampute directement les bénéfices des entreprises cotées, affectant leur valeur boursière.",
-    "en": "Price collusion distorts fair market competition and faces strict penalties from regulators. Heavy fines directly reduce the net profits of listed companies, negatively impacting their stock value."
-   },
-   "v": [
-    [
-     "Entente sur les prix",
-     "Price collusion / Fixing"
-    ],
-    [
-     "Amende réglementaire",
-     "Regulatory fine"
-    ],
-    [
-     "Autorité de la concurrence",
-     "Antitrust authority"
-    ],
-    [
-     "Bénéfice net",
-     "Net profit"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est l'impact financier direct d'une décision de l'autorité de la concurrence sur une société ?",
-    "en": "What is the direct financial impact of an antitrust decision on a company?"
-   },
-   "r": {
-    "fr": "La pénalité constitue un montant à décaisser immédiatement, réduisant le résultat net et les montants attribuables aux actionnaires.",
-    "en": "The financial penalty is an immediate cash outflow that lowers net earnings and payouts available to shareholders."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
-  "date": "2026-12-08",
-  "q": "D'après l'Association internationale du transport aérien, de combien les bénéfices mondiaux des compagnies aériennes doivent-ils diminuer en 2027 ?",
+  "date": "2026-12-11",
+  "q": "À combien le gouvernement a-t-il révisé sa prévision de croissance économique pour l'année 2027 ?",
   "choices": [
-   "15 %",
-   "21 %",
-   "36 %",
-   "50 %"
+   "De 2 % à 1 %",
+   "De 1,5 % à 1 %",
+   "De 1 % à 0,5 %",
+   "De 0,5 % à 0 %"
   ],
   "a": 2,
-  "expl": "L'IATA prévoit une chute de 36 % des profits du secteur aérien en 2027 en raison du choc énergétique. Cette détérioration survient malgré la hausse du nombre de passagers et du chiffre d'affaires.",
-  "src": "Le Monde",
-  "url": "https://www.lemonde.fr/economie/article/2026/12/08/le-lobby-du-transport-aerien-alerte-sur-la-grande-compression-des-marges-en-cours-dans-le-secteur_6819499_3234.html"
+  "expl": "Bercy a ajusté sa prévision de croissance pour 2027 en la ramenant à 0,5 %, contre 1 % initialement prévu. Cette révision à la baisse a été communiquée par les services de l'État.",
+  "src": "Le Figaro",
+  "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211"
  }
 }
