@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:21:14.176Z",
+ "updated": "2026-12-14T23:19:06.833Z",
  "snap": {
   "date": "2026-12-11",
   "items": [
@@ -10,52 +10,187 @@
    },
    {
     "n": "S&P 500",
-    "v": "7 066",
-    "c": "+0,28 %"
+    "v": "6 985",
+    "c": "−1,15 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 588",
-    "c": "+1,09 %"
+    "v": "23 309",
+    "c": "−1,18 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "23,25",
-    "c": "−11,36 %"
+    "v": "24,61",
+    "c": "+5,85 %"
    },
    {
     "n": "Brent",
-    "v": "82,7 $",
-    "c": "−8,25 %"
+    "v": "84,5 $",
+    "c": "−0,29 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "76,9 $",
-    "c": "−6,06 %"
+    "v": "77,4 $",
+    "c": "+0,28 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 753 $",
-    "c": "+0,20 %"
+    "v": "3 684 $",
+    "c": "−1,59 %"
    },
    {
     "n": "Bitcoin",
-    "v": "46 619 $",
-    "c": "−0,55 %"
+    "v": "45 432 $",
+    "c": "−4,53 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,88 %",
-    "c": "−0,05 pt"
+    "v": "4,86 %",
+    "c": "−0,02 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,079",
-    "c": "−0,93 %"
+    "v": "1,074",
+    "c": "−0,16 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-14-la-banque-centrale-europeenne-devoile-le",
+   "src": "Le Figaro",
+   "date": "2026-12-14",
+   "url": "https://www.lefigaro.fr/conjoncture/des-fleuves-et-des-oiseaux-decouvrez-les-visages-des-prochains-billets-en-euros-devoiles-ce-lundi-par-la-bce-20261214",
+   "t": {
+    "fr": "La Banque centrale européenne dévoile le thème des prochains billets en euros",
+    "en": "The European Central Bank unveils the theme for upcoming euro banknotes"
+   },
+   "s": {
+    "fr": "La Banque centrale européenne a sélectionné le thème des fleuves et des oiseaux pour la nouvelle série de billets en euros. Ce choix fait suite à une large consultation citoyenne menée à travers l'Europe. La mise en circulation de ces nouvelles coupures est prévue pour le début des années 2030.",
+    "en": "The European Central Bank has chosen the theme of rivers and birds for the new series of euro banknotes. This decision follows a broad public consultation conducted across Europe. The issuance of these new notes is scheduled for the early 2030s."
+   },
+   "d": {
+    "fr": "Pour un trader sur le marché des devises, le design des billets ne modifie pas directement les cours du change. Cependant, ces évolutions illustrent la cohésion institutionnelle et la continuité de la zone euro à long terme.",
+    "en": "For a forex trader, banknote design does not directly affect exchange rates. However, these updates illustrate the long-term institutional cohesion and continuity of the eurozone."
+   },
+   "v": [
+    [
+     "Banque centrale",
+     "Central bank"
+    ],
+    [
+     "Devise",
+     "Currency"
+    ],
+    [
+     "Masse monétaire",
+     "Money supply"
+    ],
+    [
+     "Zone euro",
+     "Eurozone"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi les décisions de la Banque centrale européenne influencent-elles la valeur de l'euro ?",
+    "en": "Why do European Central Bank decisions influence the value of the euro?"
+   },
+   "r": {
+    "fr": "Elles fixent les règles de la politique monétaire qui orientent la confiance des investisseurs et l'attractivité de la monnaie unique.",
+    "en": "They establish monetary policy rules that guide investor confidence and the attractiveness of the single currency."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-14-engie-cede-une-part-de-sa-filiale-de-sto",
+   "src": "Le Figaro",
+   "date": "2026-12-14",
+   "url": "https://www.lefigaro.fr/societes/moins-de-gaz-plus-d-electricite-engie-poursuit-sa-strategie-de-cessions-pour-se-desendetter-et-reequilibrer-son-portefeuille-20261214",
+   "t": {
+    "fr": "Engie cède une part de sa filiale de stockage de gaz pour se désendetter",
+    "en": "Engie sells a stake in its gas storage subsidiary to lower debt"
+   },
+   "s": {
+    "fr": "Le groupe Engie vend 30 % des actions de sa filiale Storengy à la Caisse des dépôts. L'opération repose sur une valorisation globale d'entreprise de 4,9 milliards d'euros. Cette démarche vise à réduire la dette du groupe tout en réorientant ses activités vers l'électricité.",
+    "en": "The Engie group is selling a 30% stake in its subsidiary Storengy to the Caisse des dépôts. The deal is based on a total enterprise value of 4.9 billion euros. This move aims to reduce group debt while shifting focus toward electricity."
+   },
+   "d": {
+    "fr": "Vendre des actifs permet à une entreprise de lever des capitaux frais sans émettre de nouvelles actions. En bourse, le désendettement est souvent perçu comme un signe de consolidation du bilan d'un groupe.",
+    "en": "Selling assets allows a company to raise fresh capital without issuing new shares. On stock markets, debt reduction is often seen as a strengthening of a group's balance sheet."
+   },
+   "v": [
+    [
+     "Cession d'actifs",
+     "Asset divestment"
+    ],
+    [
+     "Désendettement",
+     "Deleveraging"
+    ],
+    [
+     "Valeur d'entreprise",
+     "Enterprise value"
+    ],
+    [
+     "Portefeuille d'actifs",
+     "Asset portfolio"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est l'objectif principal d'une entreprise qui cède une partie de ses activités ?",
+    "en": "What is the primary goal of a company divesting part of its operations?"
+   },
+   "r": {
+    "fr": "Cela lui permet de récupérer des fonds pour rembourser ses dettes ou financer des projets stratégiques plus rentables.",
+    "en": "It allows the firm to generate funds to pay down debt or finance more profitable strategic projects."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-14-crise-de-la-construction-nexity-annonce-",
+   "src": "franceinfo",
+   "date": "2026-12-14",
+   "url": "https://www.franceinfo.fr/economie/immobilier/le-promoteur-immobilier-nexity-va-supprimer-475-postes-face-a-la-crise-de-la-construction_8329320.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Crise de la construction : Nexity annonce des suppressions d'emplois",
+    "en": "Construction crisis: Nexity announces job cuts"
+   },
+   "s": {
+    "fr": "Le groupe immobilier Nexity prévoit la suppression de 475 postes pour faire face aux difficultés du secteur de la construction. L'entreprise souhaite se recentrer sur sa marque principale et privilégier des opérations moins gourmandes en fonds propres.",
+    "en": "Real estate group Nexity plans to cut 475 jobs to address ongoing difficulties in the construction sector. The company intends to refocus on its core brand and prioritize projects requiring less equity capital."
+   },
+   "d": {
+    "fr": "Lorsqu'un secteur traverse une crise, les entreprises cherchent à réduire leurs coûts fixes pour préserver leurs marges. Les investisseurs étudient ces restructurations pour mesurer la capacité de résistance financière de la firme.",
+    "en": "When a sector faces a downturn, companies seek to reduce fixed costs to protect their margins. Investors evaluate these restructurings to gauge the firm's financial resilience."
+   },
+   "v": [
+    [
+     "Promoteur immobilier",
+     "Real estate developer"
+    ],
+    [
+     "Restructuration",
+     "Restructuring"
+    ],
+    [
+     "Fonds propres",
+     "Equity capital"
+    ],
+    [
+     "Réduction de coûts",
+     "Cost reduction"
+    ]
+   ],
+   "q": {
+    "fr": "Comment un ralentissement du secteur immobilier impacte-t-il les entreprises de construction ?",
+    "en": "How does a real estate slowdown impact construction companies?"
+   },
+   "r": {
+    "fr": "La baisse de la demande diminue leur chiffre d'affaires, les obligeant à restructurer leurs équipes et à cibler des projets moins risqués.",
+    "en": "Lower demand reduces their revenue, forcing them to restructure workforce numbers and target lower-risk projects."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-11-forex-recul-du-peso-argentin-par-rapport",
    "src": "Le Figaro",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "Racheter une marque déjà établie évite des années de développement commercial et garantit immédiatement une clientèle fidèle prête à payer des prix élevés.",
     "en": "Buying an established brand skips years of brand development and instantly delivers loyal buyers willing to pay premium prices."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-27-la-france-entre-en-recession-au-troisiem",
-   "src": "Le Figaro",
-   "date": "2026-11-27",
-   "url": "https://www.lefigaro.fr/conjoncture/visualisez-la-croissance-francaise-en-2025-20261030",
-   "t": {
-    "fr": "La France entre en récession au troisième trimestre",
-    "en": "France Enters Recession in the Third Quarter"
-   },
-   "s": {
-    "fr": "Le produit intérieur brut français a diminué de 0,2 % au cours du troisième trimestre, marquant l'entrée officielle du pays en récession. Selon les données de l'Insee, la progression annuelle s'établit à 0,1 %, ce qui rend difficile l'atteinte de l'objectif de 0,5 % visé par le gouvernement.",
-    "en": "French gross domestic product contracted by 0.2% during the third quarter, marking the country's entry into recession. According to Insee, full-year growth stands at 0.1%, making the government's 0.5% target hard to reach."
-   },
-   "d": {
-    "fr": "Pour un trader, un recul du PIB signale un ralentissement général de l'économie qui pèse sur les bénéfices des entreprises. Cette dégradation incite souvent la banque centrale à baisser ses taux pour relancer la consommation et l'investissement.",
-    "en": "For a trader, a GDP contraction signals a general economic slowdown that weighs on corporate earnings. This downturn often prompts the central bank to lower interest rates to stimulate spending and investment."
-   },
-   "v": [
-    [
-     "Produit intérieur brut (PIB)",
-     "Gross Domestic Product (GDP)"
-    ],
-    [
-     "Récession",
-     "Recession"
-    ],
-    [
-     "Taux de croissance",
-     "Growth rate"
-    ],
-    [
-     "Banque centrale",
-     "Central bank"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi une récession économique a-t-elle un impact direct sur la valeur des actions ?",
-    "en": "Why does an economic recession directly impact stock values?"
-   },
-   "r": {
-    "fr": "En période de récession, les ménages et les entreprises réduisent leurs dépenses, ce qui fait chuter le chiffre d'affaires et les profits futurs des sociétés cotées.",
-    "en": "During a recession, households and businesses cut back spending, which reduces the revenue and future profits of listed companies."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-27-pertes-massives-sur-les-fonds-de-retrait",
-   "src": "Le Figaro",
-   "date": "2026-11-27",
-   "url": "https://www.lefigaro.fr/conjoncture/11-milliards-de-dollars-de-retraites-partis-en-fumee-au-chili-le-coup-de-poker-qui-a-aneanti-l-epargne-de-millions-de-travailleurs-20261127",
-   "t": {
-    "fr": "Pertes massives sur les fonds de retraite au Chili",
-    "en": "Massive Losses in Chilean Pension Funds"
-   },
-   "s": {
-    "fr": "Au Chili, le fonds de pension considéré comme le plus sécurisé a perdu près de 10 % de sa valeur en l'espace de neuf mois. Cette chute équivaut à la disparition de 11 milliards de dollars et a provoqué l'ouverture d'une enquête par l'autorité de régulation.",
-    "en": "In Chile, the pension fund considered the safest lost nearly 10% of its value in just nine months. This decline represents 11 billion dollars wiped out and triggered an investigation by the financial regulator."
-   },
-   "d": {
-    "fr": "Les fonds de pension placent l'épargne des salariés sur les marchés financiers pour générer du rendement sur le long terme. Quand les actifs sous-jacents perdent de la valeur, le capital des futurs retraités subit directement la volatilité des marchés.",
-    "en": "Pension funds invest workers' savings in financial markets to generate long-term returns. When underlying assets drop in value, future retirees' capital is directly exposed to market volatility."
-   },
-   "v": [
-    [
-     "Fonds de pension",
-     "Pension fund"
-    ],
-    [
-     "Système par capitalisation",
-     "Fully funded pension system"
-    ],
-    [
-     "Régulateur",
-     "Regulator"
-    ],
-    [
-     "Épargne",
-     "Savings"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est le risque principal pour les épargnants dans un système de retraite par capitalisation ?",
-    "en": "What is the main risk for savers in a capital-based pension system?"
-   },
-   "r": {
-    "fr": "Les épargnants sont exposés au risque de marché : si la valeur des placements chute au moment de leur départ à la retraite, leur capital disponible est réduit.",
-    "en": "Savers face market risk: if investment values drop when they retire, their available capital is reduced."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-27-stellantis-interrompt-la-production-dans",
-   "src": "franceinfo",
-   "date": "2026-11-27",
-   "url": "https://www.franceinfo.fr/economie/industrie/on-est-quand-meme-inquiets-pour-l-avenir-du-site-des-salaries-de-stellantis-mis-en-chomage-partiel-a-rennes-et-mulhouse-face-aux-difficultes-du-groupe_8303127.html#xtor=RSS-3-%5Beconomie%5D",
-   "t": {
-    "fr": "Stellantis interrompt la production dans plusieurs usines",
-    "en": "Stellantis Halts Production Across Multiple Plants"
-   },
-   "s": {
-    "fr": "Le constructeur automobile Stellantis impose le chômage partiel à ses salariés sur les sites de Mulhouse et Rennes en raison d'une baisse importante des commandes. Cette baisse d'activité suscite de vive inquiétudes chez les employés quant à la situation financière de l'entreprise.",
-    "en": "Automaker Stellantis is placing workers on partial unemployment at its Mulhouse and Rennes sites due to a sharp drop in orders. This slowdown is raising strong concerns among staff regarding the group's financial health."
-   },
-   "d": {
-    "fr": "Une baisse du carnet de commandes indique que la demande des consommateurs recule, ce qui annonce une diminution des revenus futurs du groupe. Les traders anticipent généralement cette dégradation de la rentabilité en vendant les actions de la société.",
-    "en": "A shrinking order book shows falling consumer demand, signaling lower future corporate revenues. Traders typically anticipate this drop in profitability by selling the company's shares."
-   },
-   "v": [
-    [
-     "Chômage partiel",
-     "Short-time work"
-    ],
-    [
-     "Carnet de commandes",
-     "Order book"
-    ],
-    [
-     "Constructeur automobile",
-     "Automaker"
-    ],
-    [
-     "Rentabilité",
-     "Profitability"
-    ]
-   ],
-   "q": {
-    "fr": "Comment un ralentissement des commandes affecte-t-il le cours en bourse d'un constructeur ?",
-    "en": "How does a slowdown in orders affect an automaker's stock price?"
-   },
-   "r": {
-    "fr": "La baisse des commandes annonce une chute des ventes et des bénéfices, ce qui incite les investisseurs à céder leurs titres et fait baisser le cours.",
-    "en": "Lower orders point to a drop in sales and profits, driving investors to sell their stock and pushing the price down."
    },
    "ia": "Gemini"
   }
