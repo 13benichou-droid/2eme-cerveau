@@ -5185,20 +5185,34 @@ function micToggle(el){if(MIC){const same=MIC.el===el;micStop();if(same)return}i
 function micStop(){if(!MIC)return;const m=MIC;if(m.mode==="sr"){m.stopped=true;try{m.r.stop()}catch(e){}micEnd()}else if(m.mode==="rec"&&m.st==="rec"){try{m.mr.stop()}catch(e){micEnd()}}else if(m.st==="wait"){}}
 function micEnd(){const m=MIC;MIC=null;if(m){clearInterval(m.tick);clearTimeout(m.dog);if(m.stream)m.stream.getTracks().forEach(t=>t.stop());if(m.o&&m.o.node&&!m.o.node.data&&m.o.node.isConnected)m.o.node.remove()}micState()}
 
-/* 1. reconnaissance vocale de l'appareil */
-function micSR(el){let r;try{r=new MIC_SR()}catch(e){micSRoff=true;return micRec(el)}
-  const m=MIC={mode:"sr",st:"sr",el,r,o:micBegin(el),got:false,started:false};r.lang=(el.dataset&&el.dataset.miclang)||"fr-FR";r.interimResults=true;r.continuous=true;r.maxAlternatives=1;
-  r.onstart=()=>{m.started=true};
+/* 1. reconnaissance vocale de l'appareil
+   2.56.1 : plus fiable. L'iPhone coupe l'écoute dès que tu fais une pause (ou au bout de quelques secondes) :
+   on relance tout seul tant que tu n'as pas touché ■, en gardant ce qui est déjà écrit. Et un raté ne désactive plus la dictée pour toute la session. */
+function micSR(el,retry){let r;try{r=new MIC_SR()}catch(e){return micRec(el)}
+  const m=MIC={mode:"sr",st:"sr",el,r,o:micBegin(el),got:false,started:false,restarts:0};
+  const lang=(el.dataset&&el.dataset.miclang)||"fr-FR";
+  const go=()=>{r.lang=lang;r.interimResults=true;r.continuous=true;r.maxAlternatives=1;try{r.start();return true}catch(e){return false}};
+  const again=()=>{if(MIC!==m||m.stopped)return;if(m.restarts++>40)return micEnd();
+    if(m.o.txt)m.o=micBegin(el); /* ce qui est déjà dicté reste, la suite s'écrit après */
+    setTimeout(()=>{if(MIC!==m||m.stopped)return;if(go())return;
+      /* l'ancien micro ne veut pas redémarrer : on en crée un neuf */
+      try{const n=new MIC_SR();n.onstart=r.onstart;n.onresult=r.onresult;n.onerror=r.onerror;n.onend=r.onend;try{r.onend=null;r.abort()}catch(e){}r=m.r=n;if(!go())micEnd()}catch(e){micEnd()}},250)};
+  r.onstart=()=>{m.started=true;micState()};
   r.onresult=e=>{if(MIC!==m)return;m.got=true;let t="";for(let i=0;i<e.results.length;i++)t+=e.results[i][0].transcript+" ";micPut(m.o,t)};
   r.onerror=e=>{if(MIC!==m)return;const er=e.error;
-    if(er==="aborted")return;
-    if(er==="no-speech"){m.stopped=true;if(!m.got)micMsg("Je n'ai rien entendu : touche 🎤 et parle juste après.");return micEnd()}
-    /* l'appareil refuse la reconnaissance vocale dans l'appli : on passe à l'enregistrement + Gemini (s'il manque l'autorisation du micro, c'est là qu'on le dira) */
-    if(!m.got){m.stopped=true;micSRoff=true;micEnd();return micRec(el)}
-    micMsg("La dictée s'est arrêtée ("+er+"). Ce qui a été dit est gardé.");m.stopped=true;micEnd()};
-  r.onend=()=>{if(MIC!==m)return;if(!m.stopped&&!m.got&&!m.started){micSRoff=true;micEnd();return micRec(el)}micEnd()};
-  m.dog=setTimeout(()=>{if(MIC===m&&!m.started&&!m.got){try{r.abort()}catch(e){}micSRoff=true;micEnd();micRec(el)}},8000);
-  try{r.start()}catch(e){micSRoff=true;micEnd();return micRec(el)}micState()}
+    if(er==="aborted"||er==="no-speech")return; /* onend relancera l'écoute */
+    if(er==="not-allowed"||er==="service-not-allowed"){m.stopped=true;micEnd();
+      if(!m.got&&!retry)return micRec(el);
+      return micMsg("Le micro est bloqué pour la dictée : autorise-le (Réglages de l'iPhone → Safari → Micro), ou utilise le micro 🎙️ du clavier.")}
+    if(er==="network"&&!m.got&&!retry){m.stopped=true;micEnd();return setTimeout(()=>micSR(el,true),300)}
+    if(!m.got&&!retry){m.stopped=true;micEnd();return micRec(el)}
+    if(m.got)return; /* petit raté après avoir déjà entendu : onend relance */
+    micMsg("La dictée s'est arrêtée ("+er+"). Touche 🎤 pour reprendre.");m.stopped=true;micEnd()};
+  r.onend=()=>{if(MIC!==m)return;if(m.stopped)return micEnd();
+    if(!m.started&&!m.got){m.stopped=true;micEnd();return retry?micRec(el):micSR(el,true)}
+    again()};
+  m.dog=setTimeout(()=>{if(MIC===m&&!m.started&&!m.got){try{r.abort()}catch(e){}m.stopped=true;micEnd();retry?micRec(el):micSR(el,true)}},6000);
+  if(!go()){m.stopped=true;micEnd();return retry?micRec(el):micSR(el,true)}micState()}
 
 /* 2. enregistrement, puis Gemini écrit le texte */
 async function micRec(el){const a=aiCfg();
@@ -9679,7 +9693,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.56.0";
+const APP_VERSION = "2.56.1";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
