@@ -4838,7 +4838,9 @@ function wbonSet(d,id,on){const k=dkey(weBlock(d)[0]),j=jDayDoc(k),b={...(j.bon|
 function wbonN(d){const o=wbonOf(d);return WBON.filter(b=>o[b.id]).length}
 /* 2.48.0 : matières facultatives : elles restent dans la journée, mais ne comptent que si elles sont faites */
 const OPT_HAB=new Set(["esp"]);
-function dayStats(d){const u0=unitItems(d),k=u0.dn,u={...u0,hab:u0.hab.filter(h=>!OPT_HAB.has(h)||k[h])},bn=wbonN(d);return{n:bn+u.hab.filter(h=>k[h]).length+u.pn.filter(x=>pnDoneAny(x)||k["pn:"+x.id]).length+u.xs.filter(x=>x.ok).length,t:bn+u.hab.length+u.pn.length+u.xs.length}}
+/* 2.56.2 : un devoir rangé dans le bloc d'une matière compte comme fait quand tu coches ce bloc (comme dans ta journée) */
+function pnInDone(x,k,hab){try{const c=pnCat(x.m);return !!c&&Object.keys(k).some(h=>k[h]&&!h.includes(":")&&pnCat(habL(h))===c)}catch(e){return false}}
+function dayStats(d){const u0=unitItems(d),k=u0.dn,u={...u0,hab:u0.hab.filter(h=>!OPT_HAB.has(h)||k[h])},bn=wbonN(d);return{n:bn+u.hab.filter(h=>k[h]).length+u.pn.filter(x=>pnDoneAny(x)||k["pn:"+x.id]||pnInDone(x,k,u.hab)).length+u.xs.filter(x=>x.ok).length,t:bn+u.hab.length+u.pn.length+u.xs.length}}
 /* objectif Master Dauphine : le bloc week-end compte une fois (le samedi tant que dimanche n'est pas arrivé, sinon le dimanche) */
 function dayW(d){if(d.getDay()===6&&+today()>+d)return{n:0,t:0};
   const u=unitItems(d),k=u.dn;let n=0,t=0;u.hab.forEach(h=>{if(OPT_HAB.has(h)&&!k[h])return;const w=tW(h);t+=w;if(k[h])n+=w});u.pn.forEach(x=>{const w=tW("devoir");t+=w;if(pnDoneAny(x)||k["pn:"+x.id])n+=w});u.xs.forEach(x=>{t+=1;if(x.ok)n+=1});return{n,t}}
@@ -9693,7 +9695,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.56.1";
+const APP_VERSION = "2.56.2";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
