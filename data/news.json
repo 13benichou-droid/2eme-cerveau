@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-16T01:31:13.574Z",
+ "updated": "2026-12-16T16:18:37.931Z",
  "snap": {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 216",
-    "c": "−0,17 %"
+    "v": "8 014",
+    "c": "−1,36 %"
    },
    {
     "n": "S&P 500",
-    "v": "6 893",
-    "c": "−1,30 %"
+    "v": "6 899",
+    "c": "+0,08 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 106",
-    "c": "−0,87 %"
+    "v": "23 090",
+    "c": "−0,07 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "25,40",
-    "c": "+3,21 %"
+    "v": "25,01",
+    "c": "−1,54 %"
    },
    {
     "n": "Brent",
-    "v": "81,9 $",
-    "c": "−3,39 %"
+    "v": "83,8 $",
+    "c": "+0,79 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "76,1 $",
-    "c": "−1,84 %"
+    "v": "77,8 $",
+    "c": "+2,27 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 713 $",
-    "c": "+0,64 %"
+    "v": "3 644 $",
+    "c": "−2,51 %"
    },
    {
     "n": "Bitcoin",
-    "v": "44 524 $",
-    "c": "−2,57 %"
+    "v": "42 694 $",
+    "c": "−3,48 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,84 %",
-    "c": "−0,02 pt"
+    "v": "4,86 %",
+    "c": "+0,02 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,076",
-    "c": "+0,20 %"
+    "v": "1,069",
+    "c": "−0,48 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-16-matieres-premieres-l-envolee-prevue-de-l",
+   "src": "Le Figaro",
+   "date": "2026-12-16",
+   "url": "https://www.lefigaro.fr/societes/nucleaire-le-plan-d-orano-pour-securiser-ses-approvisionnements-en-uranium-20261216",
+   "t": {
+    "fr": "Matières premières : l'envolée prévue de la demande mondiale d'uranium",
+    "en": "Commodities: Projected Surge in Global Uranium Demand"
+   },
+   "s": {
+    "fr": "Avec le renouveau du secteur nucléaire au niveau mondial, la consommation d'uranium s'apprête à augmenter fortement d'ici 2040. Les besoins annuels devraient ainsi passer de 60 000 tonnes actuellement à une fourchette comprise entre 100 000 et 150 000 tonnes.",
+    "en": "With the global resurgence of the nuclear sector, uranium consumption is set to increase sharply by 2040. Annual requirements are expected to grow from the current 60,000 tonnes to between 100,000 and 150,000 tonnes."
+   },
+   "d": {
+    "fr": "Pour un investisseur, anticiper une hausse durable de la demande sur une matière première permet d'identifier des tensions potentielles sur l'offre. Cela remet en avant l'importance stratégique de la sécurisation des approvisionnements pour les acteurs de l'énergie.",
+    "en": "For an investor, anticipating a lasting demand surge in a commodity helps identify potential supply pressures. This highlights the strategic importance of securing supply lines for energy players."
+   },
+   "v": [
+    [
+     "Matière première",
+     "Commodity"
+    ],
+    [
+     "Offre et demande",
+     "Supply and demand"
+    ],
+    [
+     "Approvisionnement",
+     "Supply chain"
+    ],
+    [
+     "Secteur énergétique",
+     "Energy sector"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est l'effet d'une hausse de la demande de matière première sur les entreprises qui la produisent ?",
+    "en": "How does an increase in demand for a commodity affect the companies producing it?"
+   },
+   "r": {
+    "fr": "Cela peut stimuler leurs revenus et valoriser leurs actions si elles parviennent à produire suffisamment.",
+    "en": "It can boost their revenues and increase their stock value if they can supply enough volume."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-16-aviation-spicejet-en-detresse-financiere",
+   "src": "Le Monde",
+   "date": "2026-12-16",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/en-inde-les-deboires-de-la-compagnie-low-cost-spicejet-revelent-la-vulnerabilite-du-secteur-aerien_6822195_3234.html",
+   "t": {
+    "fr": "Aviation : SpiceJet en détresse financière malgré la croissance du secteur indien",
+    "en": "Aviation: SpiceJet in Financial Distress Despite Indian Market Growth"
+   },
+   "s": {
+    "fr": "En Inde, la compagnie aérienne à bas coût SpiceJet souffre d'un manque de trésorerie et d'un endettement lourd qui menacent son avenir. Cette situation est un paradoxe alors même que le trafic aérien de passagers a plus que doublé dans le pays en dix ans.",
+    "en": "In India, low-cost airline SpiceJet suffers from cash shortages and heavy debt threatening its future. This creates a paradox given that domestic passenger traffic has more than doubled over the past decade."
+   },
+   "d": {
+    "fr": "Un marché globalement en forte expansion ne garantit pas le succès de chaque entreprise qui y opère. En trading, il faut toujours examiner la santé financière et la dette d'une société, au-delà du potentiel de son secteur.",
+    "en": "A rapidly growing overall market does not guarantee the success of every company operating within it. In trading, one must always analyze a firm's cash position and debt load beyond just its industry trends."
+   },
+   "v": [
+    [
+     "Trésorerie",
+     "Cash flow"
+    ],
+    [
+     "Endettement",
+     "Indebtedness"
+    ],
+    [
+     "Compagnie à bas coût",
+     "Low-cost carrier"
+    ],
+    [
+     "Faillite",
+     "Bankruptcy"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi la hausse du nombre de passagers n'a-t-elle pas sauvé la compagnie SpiceJet ?",
+    "en": "Why didn't the increase in passenger numbers save SpiceJet?"
+   },
+   "r": {
+    "fr": "Parce qu'une mauvaise gestion de la dette et des liquidités peut annuler les profits générés par l'augmentation de la clientèle.",
+    "en": "Because poor debt and cash management can erase profits generated by a growing customer base."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-16-immobilier-nette-chute-des-ventes-dans-l",
+   "src": "franceinfo",
+   "date": "2026-12-16",
+   "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Immobilier : nette chute des ventes dans le secteur du logement neuf",
+    "en": "Real Estate: Sharp Drop in New Housing Sales"
+   },
+   "s": {
+    "fr": "Bien que la France connaisse un manque de logements, les transactions portant sur des appartements neufs connaissent un net repli de plus de 20 % en trois mois. Les acteurs de la promotion immobilière s'inquiètent d'un blocage important des acheteurs.",
+    "en": "Although France faces a housing shortage, new apartment transactions have dropped by over 20% in three months. Real estate developers are concerned about a severe pullback from buyers."
+   },
+   "d": {
+    "fr": "La baisse des ventes immobilières impacte directement les promoteurs ainsi que les banques qui accordent des crédits. Ce type de contraction signale souvent un durcissement de l'accès au financement ou un ralentissement économique.",
+    "en": "A fall in property sales directly hits developers as well as banks issuing mortgages. Such a contraction often signals tighter credit conditions or a broader economic slowdown."
+   },
+   "v": [
+    [
+     "Promoteur immobilier",
+     "Property developer"
+    ],
+    [
+     "Transaction",
+     "Transaction"
+    ],
+    [
+     "Crédit immobilier",
+     "Mortgage"
+    ],
+    [
+     "Marché immobilier",
+     "Real estate market"
+    ]
+   ],
+   "q": {
+    "fr": "En quoi l'effondrement des ventes de logements neufs affecte-t-il l'économie globale ?",
+    "en": "How does a slump in new housing sales affect the broader economy?"
+   },
+   "r": {
+    "fr": "Il ralentit l'activité du bâtiment et fait baisser la distribution de prêts par les institutions financières.",
+    "en": "It slows down construction activity and lowers loan distribution by financial institutions."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-16-politique-monetaire-de-nouvelles-hausses",
    "src": "Yahoo Finance",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "Non, ils demeurent nettement plus chers qu'auparavant malgré la baisse mensuelle.",
     "en": "No, they remain significantly more expensive than before despite the monthly drop."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-02-disparition-de-warren-buffett-figure-emb",
-   "src": "Financial Times",
-   "date": "2026-12-02",
-   "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-   "t": {
-    "fr": "Disparition de Warren Buffett, figure emblématique de la finance mondiale",
-    "en": "Death of Warren Buffett, Iconic Figure of Global Finance"
-   },
-   "s": {
-    "fr": "L'investisseur américain Warren Buffett est décédé à l'âge de 96 ans. Surnommé l'Oracle d'Omaha, sa disparition marque la fin d'une époque majeure pour sa société Berkshire Hathaway. Il s'était illustré par ses succès boursiers exceptionnels tout au long de l'évolution du capitalisme américain.",
-    "en": "American investor Warren Buffett has passed away at the age of 96. Nicknamed the Oracle of Omaha, his death marks the end of a major era for his company Berkshire Hathaway. He was renowned for his outstanding stock market achievements throughout the evolution of American capitalism."
-   },
-   "d": {
-    "fr": "Pour un apprenti trader, le parcours de Warren Buffett incarne la stratégie de l'investissement de valeur axée sur la durée. La réaction des marchés après le décès d'un dirigeant historique illustre aussi l'impact de la gouvernance sur les cours boursiers.",
-    "en": "For a novice trader, Warren Buffett's career embodies long-term value investing. The market reaction following the loss of a historic leader also illustrates how executive management impacts stock prices."
-   },
-   "v": [
-    [
-     "Société holding",
-     "Holding company"
-    ],
-    [
-     "Investissement de valeur",
-     "Value investing"
-    ],
-    [
-     "Cours boursier",
-     "Stock price"
-    ],
-    [
-     "Capitalisation",
-     "Market capitalization"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi la perte d'un dirigeant célèbre affecte-t-elle le cours de bourse d'une entreprise ?",
-    "en": "Why does the loss of a famous CEO affect a company's stock price?"
-   },
-   "r": {
-    "fr": "L'incertitude entourant la future stratégie et le remplacement d'un leader charismatique crée de la méfiance chez les investisseurs.",
-    "en": "Uncertainty surrounding future strategy and the replacement of a charismatic leader creates caution among investors."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-01-asml-pris-dans-la-guerre-technologique-e",
-   "src": "Le Monde",
-   "date": "2026-12-01",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
-   "t": {
-    "fr": "ASML pris dans la guerre technologique et commerciale entre les États-Unis et la Chine",
-    "en": "ASML Caught in the Tech and Trade War Between the US and China"
-   },
-   "s": {
-    "fr": "Le groupe néerlandais ASML fait face aux répercussions du conflit opposant Washington à Pékin. Le durcissement des sanctions américaines risque de lui bloquer la vente d'équipements de fabrication de puces à destination du marché chinois. Cette situation fragilise les activités du leader européen des semi-conducteurs.",
-    "en": "Dutch group ASML is facing the fallout from the conflict between Washington and Beijing. Stricter US sanctions risk blocking its sales of chip-making equipment to the Chinese market. This situation weakens the business of the European semiconductor leader."
-   },
-   "d": {
-    "fr": "Ce dossier montre aux débutants l'effet du risque géopolitique sur la santé financière des grands groupes technologiques. Des restrictions d'exportation imposées par un gouvernement peuvent subitement réduire le chiffre d'affaires potentiel d'une entreprise cotée.",
-    "en": "This case highlights to beginners the impact of geopolitical risk on the financial health of tech giants. Export restrictions imposed by a government can abruptly reduce a listed company's potential revenue."
-   },
-   "v": [
-    [
-     "Semi-conducteur",
-     "Semiconductor"
-    ],
-    [
-     "Restriction d'exportation",
-     "Export restriction"
-    ],
-    [
-     "Risque géopolitique",
-     "Geopolitical risk"
-    ],
-    [
-     "Chiffre d'affaires",
-     "Revenue"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est l'impact potentiel des décisions politiques internationales sur une entreprise exportatrice ?",
-    "en": "What is the potential impact of international political decisions on an exporting company?"
-   },
-   "r": {
-    "fr": "Elles peuvent fermer des marchés stratégiques et entraîner une baisse brutale des ventes anticipées par les marchés.",
-    "en": "They can close strategic markets and cause a sharp drop in sales expected by the markets."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-01-immobilier-en-france-baisses-de-prix-et-",
-   "src": "franceinfo",
-   "date": "2026-12-01",
-   "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/immobilier-c-est-le-moment-de-negocier-les-prix-a-la-baisse_8310099.html#xtor=RSS-3-%5Beconomie%5D",
-   "t": {
-    "fr": "Immobilier en France : baisses de prix et hausse des taux d'intérêt",
-    "en": "French Real Estate: Price Cuts and Higher Interest Rates"
-   },
-   "s": {
-    "fr": "En France, environ huit logements sur dix se vendent désormais à un prix inférieur à l'estimation initiale. Les taux de crédit immobilier oscillent autour de 4 % sur 20 à 25 ans, ce qui fait hésiter une partie des acquéreurs. Cependant, les personnes en capacité d'acheter bénéficient d'une marge de négociation accrue.",
-    "en": "In France, nearly eight out of ten properties now sell below their initial asking price. Mortgage rates hover around 4% over 20 to 25 years, causing some buyers to hesitate. However, those capable of buying enjoy increased bargaining power."
-   },
-   "d": {
-    "fr": "La hausse des taux d'emprunt renchérit le coût global du crédit et diminue le pouvoir d'achat des acheteurs. Cette dynamique pousse les vendeurs à réviser leurs tarifs à la baisse pour réussir à conclure les transactions.",
-    "en": "Rising borrowing rates increase overall credit costs and reduce buyers' purchasing power. This dynamic forces sellers to lower their prices to successfully close deals."
-   },
-   "v": [
-    [
-     "Taux d'intérêt",
-     "Interest rate"
-    ],
-    [
-     "Crédit immobilier",
-     "Mortgage"
-    ],
-    [
-     "Pouvoir d'achat",
-     "Purchasing power"
-    ],
-    [
-     "Marge de négociation",
-     "Bargaining leverage"
-    ]
-   ],
-   "q": {
-    "fr": "Comment le coût du crédit influence-t-il la valeur des biens sur le marché ?",
-    "en": "How does borrowing cost influence asset values on the market?"
-   },
-   "r": {
-    "fr": "Lorsque le coût du crédit augmente, la capacité d'emprunt des acquéreurs diminue, ce qui tire les prix de vente vers le bas.",
-    "en": "When borrowing costs rise, buyers' borrowing capacity declines, putting downward pressure on selling prices."
    },
    "ia": "Gemini"
   }
