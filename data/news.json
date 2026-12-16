@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-14T23:19:06.833Z",
+ "updated": "2026-12-16T01:31:13.574Z",
  "snap": {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 230",
-    "c": "−0,37 %"
+    "v": "8 216",
+    "c": "−0,17 %"
    },
    {
     "n": "S&P 500",
-    "v": "6 985",
-    "c": "−1,15 %"
+    "v": "6 893",
+    "c": "−1,30 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 309",
-    "c": "−1,18 %"
+    "v": "23 106",
+    "c": "−0,87 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "24,61",
-    "c": "+5,85 %"
+    "v": "25,40",
+    "c": "+3,21 %"
    },
    {
     "n": "Brent",
-    "v": "84,5 $",
-    "c": "−0,29 %"
+    "v": "81,9 $",
+    "c": "−3,39 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "77,4 $",
-    "c": "+0,28 %"
+    "v": "76,1 $",
+    "c": "−1,84 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 684 $",
-    "c": "−1,59 %"
+    "v": "3 713 $",
+    "c": "+0,64 %"
    },
    {
     "n": "Bitcoin",
-    "v": "45 432 $",
-    "c": "−4,53 %"
+    "v": "44 524 $",
+    "c": "−2,57 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,86 %",
+    "v": "4,84 %",
     "c": "−0,02 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,074",
-    "c": "−0,16 %"
+    "v": "1,076",
+    "c": "+0,20 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-16-politique-monetaire-de-nouvelles-hausses",
+   "src": "Yahoo Finance",
+   "date": "2026-12-16",
+   "url": "https://www.fool.com/investing/2026/12/15/the-federal-reserve-keeps-hiking-interest-rates-will-it-crash-the-stock-market/?.tsrc=rss",
+   "t": {
+    "fr": "Politique monétaire : de nouvelles hausses de taux envisagées par la Fed",
+    "en": "Monetary Policy: Further Rate Hikes Considered by the Fed"
+   },
+   "s": {
+    "fr": "La Réserve fédérale américaine pourrait décider de deux augmentations supplémentaires de ses taux d'intérêt au cours de l'année 2027. Cette trajectoire soulève des inquiétudes quant aux risques de décrochage pour les marchés boursiers. Les investisseurs suivent de près ces arbitrages de la banque centrale.",
+    "en": "The US Federal Reserve could decide on two additional interest rate increases during 2027. This trajectory raises concerns regarding potential pullbacks in the stock markets. Investors are closely monitoring these central bank decisions."
+   },
+   "d": {
+    "fr": "Pour un débutant en trading, il faut retenir que des taux d'intérêt élevés renchérissent le coût des emprunts pour les entreprises et diminuent leurs bénéfices futurs. Cela pousse souvent les investisseurs à vendre leurs actions pour privilégier des placements moins risqués.",
+    "en": "For a beginner trader, remember that high interest rates increase borrowing costs for companies and reduce future profits. This often leads investors to sell stocks in favor of less risky investments."
+   },
+   "v": [
+    [
+     "Taux d'intérêt",
+     "Interest rate"
+    ],
+    [
+     "Réserve fédérale",
+     "Federal Reserve"
+    ],
+    [
+     "Marché boursier",
+     "Stock market"
+    ],
+    [
+     "Banque centrale",
+     "Central bank"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi une hausse des taux par la banque centrale handicape-t-elle les actions ?",
+    "en": "Why does a central bank rate hike harm stocks?"
+   },
+   "r": {
+    "fr": "Des taux plus élevés alourdissent la dette des entreprises et réduisent les dépenses des ménages, ce qui pèse sur la rentabilité des sociétés cotées.",
+    "en": "Higher rates increase corporate debt costs and reduce consumer spending, which weighs on listed companies' profitability."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-15-automobile-accord-reglementaire-pour-le-",
+   "src": "Le Monde",
+   "date": "2026-12-15",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html",
+   "t": {
+    "fr": "Automobile : accord réglementaire pour le système de conduite de Tesla",
+    "en": "Automotive: Regulatory Approval for Tesla's Driving System"
+   },
+   "s": {
+    "fr": "Le comité technique des véhicules à moteur a validé le dispositif de conduite assistée développé par le constructeur Tesla. La mesure sera officiellement publiée en janvier 2027 pour permettre son activation dans plusieurs pays dont la France. L'utilisation reste toutefois conditionnée à l'attention constante du conducteur.",
+    "en": "The motor vehicle technical committee approved the driver assistance system developed by manufacturer Tesla. The decision will be officially published in January 2027, allowing its activation in several countries including France. Use remains conditional on constant driver alertness."
+   },
+   "d": {
+    "fr": "L'accès à de nouveaux marchés réglementés constitue un catalyseur potentiel de croissance pour la valeur des actions d'un groupe technologique. Un trader analyse ces autorisations légales pour anticiper les ventes futures d'options ou d'équipements innovants.",
+    "en": "Access to newly regulated markets serves as a potential growth catalyst for a tech company's stock price. A trader analyzes these legal authorizations to anticipate future sales of innovative options or equipment."
+   },
+   "v": [
+    [
+     "Homologation",
+     "Regulatory approval"
+    ],
+    [
+     "Secteur automobile",
+     "Automotive sector"
+    ],
+    [
+     "Perspectives de croissance",
+     "Growth prospects"
+    ],
+    [
+     "Valorisation boursière",
+     "Market valuation"
+    ]
+   ],
+   "q": {
+    "fr": "Quel impact l'autorisation d'une technologie a-t-elle sur la perception des investisseurs ?",
+    "en": "What impact does technology authorization have on investor perception?"
+   },
+   "r": {
+    "fr": "Elle lève des incertitudes juridiques et permet de commercialiser de nouvelles fonctions payantes, renforçant le potentiel financier de l'entreprise.",
+    "en": "It removes legal uncertainty and enables the monetization of new features, boosting the company's financial potential."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-15-immobilier-fort-repli-des-prix-pour-les-",
+   "src": "Le Figaro",
+   "date": "2026-12-15",
+   "url": "https://www.lefigaro.fr/economie/les-francais-n-en-veulent-plus-declassees-les-passoires-thermiques-voient-leur-prix-plonger-20261215",
+   "t": {
+    "fr": "Immobilier : fort repli des prix pour les logements à faible efficacité énergétique",
+    "en": "Real Estate: Steep Price Drop for Energy-Inefficient Homes"
+   },
+   "s": {
+    "fr": "Dans un marché immobilier ralenti par des taux de crédit sur 20 ans supérieurs à 4 %, les habitations très énergivores subissent une baisse marquée de leur valeur. Les acquéreurs boudent ces biens mal notés sur le plan environnemental. La décote appliquée à ces passoires thermiques s'accentue au fil des mois.",
+    "en": "In a real estate market slowed down by 20-year mortgage rates above 4%, energy-inefficient properties face a sharp decline in value. Buyers are shunning poorly rated properties. The price discount on these inefficient homes deepens over time."
+   },
+   "d": {
+    "fr": "En trading, l'analyse des tendances sectorielles permet de repérer quels actifs souffrent d'un changement de dynamique environnementale ou financière. La hausse des taux combinée aux contraintes écologiques modifie directement la rentabilité des investissements immobiliers.",
+    "en": "In trading, analyzing sector trends helps identify which assets suffer from shifts in environmental or financial dynamics. Rising interest rates combined with green standards directly alter real estate investment returns."
+   },
+   "v": [
+    [
+     "Taux de crédit",
+     "Mortgage rate"
+    ],
+    [
+     "Marché immobilier",
+     "Real estate market"
+    ],
+    [
+     "Dépréciation d'actif",
+     "Asset impairment"
+    ],
+    [
+     "Décote",
+     "Price discount"
+    ]
+   ],
+   "q": {
+    "fr": "Comment la combinaison de taux élevés et d'exigences écologiques affecte-t-elle le marché ?",
+    "en": "How does the combination of high interest rates and green standards affect the market?"
+   },
+   "r": {
+    "fr": "Des crédits chers réduisent le pouvoir d'achat des acheteurs, qui refusent de payer cher des biens nécessitant d'importants travaux de rénovation.",
+    "en": "Expensive mortgages reduce buyer purchasing power, making them unwilling to pay high prices for properties requiring costly renovations."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-14-la-banque-centrale-europeenne-devoile-le",
    "src": "Le Figaro",
@@ -1270,155 +1405,20 @@
     "en": "When borrowing costs rise, buyers' borrowing capacity declines, putting downward pressure on selling prices."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-30-semi-conducteurs-nvidia-renforce-la-surv",
-   "src": "Le Figaro",
-   "date": "2026-11-30",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/nvidia-annonce-renforcer-le-controle-de-l-utilisation-de-ses-puces-a-l-etranger-20261130",
-   "t": {
-    "fr": "Semi-conducteurs : Nvidia renforce la surveillance de ses puces à l'international",
-    "en": "Semiconductors: Nvidia tightens oversight on foreign chip distribution"
-   },
-   "s": {
-    "fr": "Le concepteur américain de processeurs Nvidia durcit ses protocoles pour empêcher la redirection illicite de ses composants vers la Chine. Cette initiative intervient à la veille d'une audition de son dirigeant, Jensen Huang, devant le Congrès des États-Unis.",
-    "en": "American processor maker Nvidia is tightening its controls to prevent unauthorized diversion of its components toward Chinese players. The move comes right before its leader, Jensen Huang, testifies before the United States Congress."
-   },
-   "d": {
-    "fr": "Les tensions géopolitiques constituent un risque réglementaire direct capable de limiter les ventes des géants technologiques sur des marchés cruciaux. Pour un trader, surveiller ces contraintes d'exportation est indispensable pour évaluer le potentiel de croissance future de l'action.",
-    "en": "Geopolitical tensions represent a direct regulatory risk capable of restricting tech leaders from selling into crucial foreign markets. For a trader, tracking export curbs is essential to assess a growth stock's future earnings trajectory."
-   },
-   "v": [
-    [
-     "semi-conducteurs",
-     "semiconductors"
-    ],
-    [
-     "risque réglementaire",
-     "regulatory risk"
-    ],
-    [
-     "valeur de croissance",
-     "growth stock"
-    ],
-    [
-     "chaîne d'approvisionnement",
-     "supply chain"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi les restrictions d'exportation de matériel technologique influencent-elles le cours de bourse d'un fabricant ?",
-    "en": "Why do tech export restrictions affect a manufacturer's share price?"
-   },
-   "r": {
-    "fr": "Elles risquent de fermer brutalement l'accès à de vastes marchés acheteurs, ce qui diminue les volumes de ventes et les bénéfices attendus.",
-    "en": "They can suddenly cut off access to huge consumer markets, reducing expected sales volumes and future corporate profits."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-30-energie-nette-baisse-du-cout-des-carbura",
-   "src": "Le Figaro",
-   "date": "2026-11-30",
-   "url": "https://www.lefigaro.fr/conso/carburants-les-prix-du-gazole-et-de-l-essence-poursuivent-leur-chute-au-plus-bas-depuis-juillet-20261130",
-   "t": {
-    "fr": "Énergie : nette baisse du coût des carburants à la pompe en France",
-    "en": "Energy: noticeable drop in French fuel pump prices"
-   },
-   "s": {
-    "fr": "Les prix du gazole et de l'essence ont enregistré un net repli sur le territoire français, tombant à leurs plus bas niveaux depuis juillet. Le tarif moyen du diesel a notamment perdu presque huit centimes en l'espace d'une semaine d'après les relevés ministériels.",
-    "en": "Gasoline and diesel prices have declined markedly across France, reaching their lowest marks since July. The average diesel pump price notably dropped by nearly eight cents within a single week according to ministry data."
-   },
-   "d": {
-    "fr": "Le tarif des carburants reflète avec un léger décalage les fluctuations du pétrole brut échangé sur les marchés financiers. Quand l'énergie devient moins chère, cela détend les pressions inflationnistes et redonne du pouvoir d'achat aux consommateurs.",
-    "en": "Fuel pump prices reflect, with a slight lag, the price swings of crude oil traded on financial commodity exchanges. When energy costs fall, inflationary pressures ease and support overall consumer purchasing power."
-   },
-   "v": [
-    [
-     "matières premières",
-     "commodities"
-    ],
-    [
-     "pétrole brut",
-     "crude oil"
-    ],
-    [
-     "marché à terme",
-     "futures market"
-    ],
-    [
-     "pouvoir d'achat",
-     "purchasing power"
-    ]
-   ],
-   "q": {
-    "fr": "De quelle manière un investisseur peut-il anticiper une variation des tarifs du carburant à la pompe ?",
-    "en": "How can an investor anticipate movements in retail fuel prices?"
-   },
-   "r": {
-    "fr": "En analysant l'évolution des contrats à terme de barils de pétrole sur les places de marché avant que les stations n'ajustent leurs prix.",
-    "en": "By following crude oil futures contracts on commodity exchanges before gas stations adjust their local retail prices."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-11-30-luxe-le-groupe-puig-s-empare-de-la-major",
-   "src": "Le Monde",
-   "date": "2026-11-30",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html",
-   "t": {
-    "fr": "Luxe : le groupe Puig s'empare de la majorité de Parfums de Marly",
-    "en": "Luxury: Puig group acquires majority control of Parfums de Marly"
-   },
-   "s": {
-    "fr": "L'entreprise espagnole Puig prend possession de 75 % de la société Artessence, qui chapeaute la marque Parfums de Marly. Cette transaction souligne l'attrait grandissant pour les parfums exclusifs, qui représentent déjà un cinquième des ventes totales de la parfumerie aux États-Unis.",
-    "en": "Spanish beauty company Puig is acquiring 75% of Artessence, the parent firm behind Parfums de Marly. The acquisition highlights strong interest in niche fragrances, which already capture a fifth of total perfume sales in the United States."
-   },
-   "d": {
-    "fr": "Une opération de fusion-acquisition permet à un acquéreur coté de capter rapidement de nouvelles parts de marché et des marges plus solides. Les traders surveillent ce type de rachat pour repérer les segments les plus dynamiques et rentables d'une industrie.",
-    "en": "A merger and acquisition deal lets a listed company swiftly secure market share and capture stronger profit margins. Traders track these takeovers to identify the most lucrative and rapidly expanding niches within an industry."
-   },
-   "v": [
-    [
-     "fusion-acquisition",
-     "mergers and acquisitions"
-    ],
-    [
-     "prise de participation majoritaire",
-     "majority stake"
-    ],
-    [
-     "part de marché",
-     "market share"
-    ],
-    [
-     "marge bénéficiaire",
-     "profit margin"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi un géant industriel privilégie-t-il souvent le rachat d'une marque de niche plutôt que de créer un nouveau label en interne ?",
-    "en": "Why does an industry giant often prefer acquiring an existing niche label over building one from scratch?"
-   },
-   "r": {
-    "fr": "Racheter une marque déjà établie évite des années de développement commercial et garantit immédiatement une clientèle fidèle prête à payer des prix élevés.",
-    "en": "Buying an established brand skips years of brand development and instantly delivers loyal buyers willing to pay premium prices."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
-  "date": "2026-12-11",
-  "q": "À combien le gouvernement a-t-il révisé sa prévision de croissance économique pour l'année 2027 ?",
+  "date": "2026-12-16",
+  "q": "Dans le secteur immobilier, quel facteur financier aggrave la baisse du prix des passoires thermiques ?",
   "choices": [
-   "De 2 % à 1 %",
-   "De 1,5 % à 1 %",
-   "De 1 % à 0,5 %",
-   "De 0,5 % à 0 %"
+   "Des taux de crédit sur 20 ans qui dépassent les 4 %",
+   "Une baisse généralisée des taux d'emprunt en dessous de 1 %",
+   "Une suppression totale des intérêts pour les acheteurs",
+   "Un blocage strict des transactions par la banque centrale"
   ],
-  "a": 2,
-  "expl": "Bercy a ajusté sa prévision de croissance pour 2027 en la ramenant à 0,5 %, contre 1 % initialement prévu. Cette révision à la baisse a été communiquée par les services de l'État.",
+  "a": 0,
+  "expl": "Les emprunts immobiliers sur 20 ans affichent des taux supérieurs à 4 %, réduisant l'accès au crédit pour les acheteurs. Cette contrainte financière amplifie la dévaluation des biens immobiliers mal isolés sur le marché.",
   "src": "Le Figaro",
-  "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211"
+  "url": "https://www.lefigaro.fr/economie/les-francais-n-en-veulent-plus-declassees-les-passoires-thermiques-voient-leur-prix-plonger-20261215"
  }
 }
