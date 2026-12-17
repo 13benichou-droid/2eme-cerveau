@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-16T16:18:37.931Z",
+ "updated": "2026-12-17T11:54:21.881Z",
  "snap": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 014",
-    "c": "−1,36 %"
+    "v": "8 035",
+    "c": "+0,28 %"
    },
    {
     "n": "S&P 500",
-    "v": "6 899",
-    "c": "+0,08 %"
+    "v": "6 974",
+    "c": "+1,17 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 090",
-    "c": "−0,07 %"
+    "v": "23 449",
+    "c": "+1,48 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "25,01",
-    "c": "−1,54 %"
+    "v": "22,15",
+    "c": "−6,82 %"
    },
    {
     "n": "Brent",
-    "v": "83,8 $",
-    "c": "+0,79 %"
+    "v": "86,6 $",
+    "c": "+0,44 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "77,8 $",
-    "c": "+2,27 %"
+    "v": "79,9 $",
+    "c": "+2,03 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 644 $",
-    "c": "−2,51 %"
+    "v": "3 696 $",
+    "c": "+1,58 %"
    },
    {
     "n": "Bitcoin",
-    "v": "42 694 $",
-    "c": "−3,48 %"
+    "v": "45 654 $",
+    "c": "+3,79 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,86 %",
-    "c": "+0,02 pt"
+    "v": "4,89 %",
+    "c": "+0,06 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,069",
-    "c": "−0,48 %"
+    "v": "1,071",
+    "c": "−0,50 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-17-amende-infligee-a-lcl-par-le-gendarme-fi",
+   "src": "Le Monde",
+   "date": "2026-12-17",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
+   "t": {
+    "fr": "Amende infligée à LCL par le gendarme financier",
+    "en": "Financial regulator fines LCL bank"
+   },
+   "s": {
+    "fr": "L'Autorité des marchés financiers a imposé une pénalité de 7 millions d'euros à la banque LCL. Cette décision découle de manquements identifiés dans la gestion sous mandat, où l'établissement a favorisé des placements inutilement coûteux et conservé des commissions.",
+    "en": "The French financial markets authority fined LCL 7 million euros due to shortcomings in discretionary asset management. The bank directed clients towards higher-cost funds and failed to pass along certain retrocessions."
+   },
+   "d": {
+    "fr": "En trading et en gestion d'actifs, la transparence sur les frais retenus par un intermédiaire est primordiale pour préserver les gains de l'investisseur. Si des intermédiaires privilégient leurs propres commissions au détriment des intérêts des clients, les autorités de régulation interviennent pour sanctionner ces pratiques.",
+    "en": "Transparency regarding fees charged by intermediaries is critical for investors to maximize their returns. When institutions prioritize their own commissions over client interests, regulatory bodies step in to issue sanctions."
+   },
+   "v": [
+    [
+     "gestion sous mandat",
+     "discretionary management"
+    ],
+    [
+     "amende",
+     "fine"
+    ],
+    [
+     "régulateur",
+     "regulator"
+    ],
+    [
+     "rétrocession",
+     "kickback"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi la transparence des frais est-elle cruciale pour un investisseur ?",
+    "en": "Why is fee transparency crucial for an investor?"
+   },
+   "r": {
+    "fr": "Des frais dissimulés ou trop élevés réduisent directement le rendement net d'un portefeuille au fil du temps.",
+    "en": "Hidden or excessive fees directly erode a portfolio's net performance over time."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-17-patrick-drahi-cede-optimum-pour-effacer-",
+   "src": "Le Figaro",
+   "date": "2026-12-17",
+   "url": "https://www.lefigaro.fr/flash-eco/optimum-communications-ex-altice-usa-trouve-un-accord-pour-reduire-sa-dette-de-pres-de-18-milliards-de-dollars-20261217",
+   "t": {
+    "fr": "Patrick Drahi cède Optimum pour effacer une partie de ses dettes",
+    "en": "Patrick Drahi cedes Optimum to reduce corporate debt"
+   },
+   "s": {
+    "fr": "L'homme d'affaires Patrick Drahi abandonne son opérateur télécom Optimum aux mains de ses créanciers. Ce transfert s'effectue en contrepartie d'un allègement de dette s'élevant à 17,9 milliards de dollars.",
+    "en": "Businessman Patrick Drahi handed over his telecom provider Optimum to his creditors. This transfer was executed to secure a debt reduction amounting to 17.9 billion dollars."
+   },
+   "d": {
+    "fr": "Lorsqu'une entreprise accumule trop d'emprunts sans pouvoir les rembourser, elle doit parfois négocier avec ses créanciers et leur donner des filiales pour éponger son passif. En bourse, un fort endettement augmente considérablement le risque pour les actionnaires d'origine.",
+    "en": "When a company over-leverages, it may be forced to relinquish major assets to lenders to settle unpaid liabilities. For stock traders, high corporate debt significantly elevates risk for initial equity holders."
+   },
+   "v": [
+    [
+     "créancier",
+     "creditor"
+    ],
+    [
+     "endettement",
+     "indebtedness"
+    ],
+    [
+     "réduction de dette",
+     "debt reduction"
+    ],
+    [
+     "actif",
+     "asset"
+    ]
+   ],
+   "q": {
+    "fr": "Que se passe-t-il quand une entreprise ne peut plus rembourser ses prêts ?",
+    "en": "What happens when a company can no longer repay its loans?"
+   },
+   "r": {
+    "fr": "Ses prêts peuvent être restructurés, ce qui amène parfois les créanciers à prendre le contrôle d'actifs essentiels.",
+    "en": "Its loans may be restructured, which can result in creditors taking control of key corporate assets."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-17-renault-depasse-stellantis-en-valorisati",
+   "src": "franceinfo",
+   "date": "2026-12-17",
+   "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/pour-la-premiere-fois-le-petit-poucet-renault-passe-devant-le-geant-stellantis_8311944.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Renault dépasse Stellantis en valorisation boursière",
+    "en": "Renault overtakes Stellantis in market valuation"
+   },
+   "s": {
+    "fr": "Le constructeur automobile Renault franchit une étape symbolique en dépassant Stellantis en termes de capitalisation boursière. Cet événement constitue une évolution inédite du rapport de force entre ces deux groupes français.",
+    "en": "Car manufacturer Renault reached a major benchmark by surpassing Stellantis in stock market valuation. This shift marks a novel balance of power between the two French automotive giants."
+   },
+   "d": {
+    "fr": "La capitalisation boursière reflète le prix total de toutes les actions d'une société en bourse. Le fait qu'un rival dépasse un leader historique montre que la confiance ou les perspectives des investisseurs ont changé.",
+    "en": "Market capitalization represents the total market value of all outstanding shares of a company. A competitor overtaking a major rival reflects a shift in investor confidence and expectations."
+   },
+   "v": [
+    [
+     "valeur boursière",
+     "market valuation"
+    ],
+    [
+     "constructeur automobile",
+     "car maker"
+    ],
+    [
+     "action",
+     "share"
+    ],
+    [
+     "capitalisation",
+     "market cap"
+    ]
+   ],
+   "q": {
+    "fr": "Qu'indique le dépassement de la valeur boursière d'un concurrent ?",
+    "en": "What does a company overtaking a rival's market value indicate?"
+   },
+   "r": {
+    "fr": "Cela montre que le marché financièrement valorise davantage les perspectives d'avenir de cette entreprise face à sa rivale.",
+    "en": "It shows that financial markets assign a higher combined valuation to that company's future prospects relative to its competitor."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-16-matieres-premieres-l-envolee-prevue-de-l",
    "src": "Le Figaro",
@@ -1270,155 +1405,20 @@
     "en": "Retail inflation measured in India reached 6.09% in October."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-03-les-fonds-obligataires-s-orientent-vers-",
-   "src": "Financial Times",
-   "date": "2026-12-03",
-   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
-   "t": {
-    "fr": "Les fonds obligataires s'orientent vers l'intelligence artificielle",
-    "en": "Bond funds shift focus towards artificial intelligence"
-   },
-   "s": {
-    "fr": "Les obligations liées à la technologie et aux données représentent désormais une part plus importante des indices obligataires américains. Cette hausse montre comment un placement traditionnellement jugé stable intègre les tendances technologiques. Les investisseurs cherchent ainsi à s'exposer à la croissance de ce secteur à travers la dette.",
-    "en": "Tech and data-related bonds now account for a larger share of US broad bond indices. This increase shows how a traditionally stable investment integrates tech trends. Investors are thus seeking exposure to this sector's growth through debt."
-   },
-   "d": {
-    "fr": "En trading, analyser l'évolution des indices obligataires permet de comprendre où va l'argent des investisseurs prudents. Quand les obligations se lient à l'intelligence artificielle, cela signale que même les actifs dits de père de famille parient sur cette innovation.",
-    "en": "In trading, analyzing bond index trends helps understand where cautious investors' money is going. When bonds link to artificial intelligence, it signals that even defensive assets are betting on this innovation."
-   },
-   "v": [
-    [
-     "obligation",
-     "bond"
-    ],
-    [
-     "indice",
-     "index"
-    ],
-    [
-     "actif",
-     "asset"
-    ],
-    [
-     "dette",
-     "debt"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi un investisseur en obligations s'intéresserait-il à l'intelligence artificielle ?",
-    "en": "Why would a bond investor be interested in artificial intelligence?"
-   },
-   "r": {
-    "fr": "Pour profiter de la croissance de ce secteur tout en investissant dans des titres de créance technologiques.",
-    "en": "To benefit from the sector's growth while investing in tech debt securities."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-03-stellantis-envisage-de-partager-une-usin",
-   "src": "Le Monde",
-   "date": "2026-12-03",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/03/stellantis-pret-a-partager-une-usine-allemande-en-difficulte-avec-un-constructeur-chinois_6817825_3234.html",
-   "t": {
-    "fr": "Stellantis envisage de partager une usine en Allemagne avec un constructeur chinois",
-    "en": "Stellantis considers sharing a German plant with a Chinese automaker"
-   },
-   "s": {
-    "fr": "Le groupe automobile cherche des solutions pour une usine en difficulté en Allemagne qui affiche une faible production. Des fabricants venus de Chine ont visité le site pour explorer de possibles synergies. Cette démarche illustre les mutations en cours dans l'industrie automobile mondiale.",
-    "en": "The automotive group is looking for solutions for a struggling plant in Germany with low production. Manufacturers from China have visited the site to explore potential synergies. This move illustrates ongoing shifts in the global auto industry."
-   },
-   "d": {
-    "fr": "Pour un trader, les alliances industrielles influencent directement la valeur boursière et la compétitivité des entreprises concernées. Suivre ces rapprochements aide à anticiper les stratégies d'expansion géographique des acteurs du marché.",
-    "en": "For a trader, industrial alliances directly impact the market value and competitiveness of the companies involved. Monitoring these partnerships helps anticipate market players' geographic expansion strategies."
-   },
-   "v": [
-    [
-     "constructeur",
-     "automaker"
-    ],
-    [
-     "usine",
-     "plant"
-    ],
-    [
-     "production",
-     "output"
-    ],
-    [
-     "action",
-     "stock"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est l'objectif d'une telle collaboration pour une usine en difficulté ?",
-    "en": "What is the goal of such a collaboration for a struggling plant?"
-   },
-   "r": {
-    "fr": "Trouver de nouvelles dynamiques de production et faire face aux défis du marché automobile.",
-    "en": "To find new production dynamics and face the challenges of the automotive market."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-03-baisse-record-des-prix-du-carburant-en-n",
-   "src": "BBC",
-   "date": "2026-12-03",
-   "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-   "t": {
-    "fr": "Baisse record des prix du carburant en novembre",
-    "en": "Record drop in fuel prices in November"
-   },
-   "s": {
-    "fr": "Les tarifs de l'essence ont enregistré leur plus forte baisse mensuelle historique au cours du mois dernier. Malgré ce recul notable, les prix restent plus élevés qu'avant le conflit géopolitique impliquant les États-Unis, Israël et l'Iran. Cette volatilité des matières premières impacte directement le pouvoir d'achat.",
-    "en": "Gasoline prices recorded their largest historical monthly drop over the past month. Despite this notable decline, prices remain higher than before the geopolitical conflict involving the US, Israel, and Iran. This commodity volatility directly impacts purchasing power."
-   },
-   "d": {
-    "fr": "Sur les marchés des matières premières, le pétrole et ses produits raffinés connaissent de fortes variations influencées par l'actualité géopolitique. Un trader surveille ces fluctuations car elles modifient les coûts de transport et l'inflation globale.",
-    "en": "In commodity markets, oil and refined products experience sharp variations driven by geopolitical news. A trader monitors these fluctuations because they alter transport costs and overall inflation."
-   },
-   "v": [
-    [
-     "matière première",
-     "commodity"
-    ],
-    [
-     "pétrole",
-     "oil"
-    ],
-    [
-     "inflation",
-     "inflation"
-    ],
-    [
-     "volatilité",
-     "volatility"
-    ]
-   ],
-   "q": {
-    "fr": "Les prix du carburant sont-ils revenus à leur niveau d'avant conflit ?",
-    "en": "Have fuel prices returned to their pre-conflict level?"
-   },
-   "r": {
-    "fr": "Non, ils demeurent nettement plus chers qu'auparavant malgré la baisse mensuelle.",
-    "en": "No, they remain significantly more expensive than before despite the monthly drop."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
-  "date": "2026-12-16",
-  "q": "Dans le secteur immobilier, quel facteur financier aggrave la baisse du prix des passoires thermiques ?",
+  "date": "2026-12-17",
+  "q": "Quel montant de dette Patrick Drahi annule-t-il en cédant l'opérateur Optimum à ses créanciers ?",
   "choices": [
-   "Des taux de crédit sur 20 ans qui dépassent les 4 %",
-   "Une baisse généralisée des taux d'emprunt en dessous de 1 %",
-   "Une suppression totale des intérêts pour les acheteurs",
-   "Un blocage strict des transactions par la banque centrale"
+   "7 millions d'euros",
+   "1,9 milliard d'euros",
+   "17,9 milliards de dollars",
+   "20 000 euros"
   ],
-  "a": 0,
-  "expl": "Les emprunts immobiliers sur 20 ans affichent des taux supérieurs à 4 %, réduisant l'accès au crédit pour les acheteurs. Cette contrainte financière amplifie la dévaluation des biens immobiliers mal isolés sur le marché.",
+  "a": 2,
+  "expl": "L'abandon d'Optimum s'effectue en échange d'une suppression de dette de 17,9 milliards de dollars. Ce choix financier modifie le périmètre du groupe de télécommunications.",
   "src": "Le Figaro",
-  "url": "https://www.lefigaro.fr/economie/les-francais-n-en-veulent-plus-declassees-les-passoires-thermiques-voient-leur-prix-plonger-20261215"
+  "url": "https://www.lefigaro.fr/flash-eco/optimum-communications-ex-altice-usa-trouve-un-accord-pour-reduire-sa-dette-de-pres-de-18-milliards-de-dollars-20261217"
  }
 }
