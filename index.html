@@ -3375,7 +3375,7 @@ function jTasks(d){
   /* 2.48.1 : matières facultatives : jamais placées automatiquement, seulement si tu les glisses dans ta journée */
   const pinD=(S.jours[dk]||{}).pin||{};
   [...planOf(d),...satLeft].filter(h=>!done[h]&&!rp["hab|"+h]&&!weSkip(h)&&(!OPT_HAB.has(h)||pinD["hab|"+h])).forEach(h=>out.push(h==="sport"?{k:"hab",ref:h,l:"Sport (trajets compris)",min:jDur("sport",P.sportTrajet+P.sportDur),p:0.5,tag:`${P.sportDur} min + ${P.sportTrajet} min de trajets`}
-    :{k:"hab",ref:h,l:habL(h),min:od[h]||jDur(h,jBase(h)),p:1+(JORD[h]||5)/10,tag:od[h]?"juste aujourd'hui":(jLearn()[h]||[]).length>=2?"ton temps réel":""}));
+    :{k:"hab",ref:h,l:habL(h),min:od[h]||jVacMul(dkey(d),h,jDur(h,jBase(h))),p:1+(JORD[h]||5)/10,tag:od[h]?"juste aujourd'hui":(jLearn()[h]||[]).length>=2?"ton temps réel":""}));
   /* devoirs des 2 jours suivants : à avancer s'il reste du temps */
   for(let i=1;i<=2;i++)pnTasks(add(d,i)).filter(x=>!jHwDone(x)&&!rpA["pn|"+x.id]&&!hc.has(pnCat(x.m))).forEach(x=>out.push({k:"pn",ref:x.id,dk:dkey(add(d,i)),l:`Avancer ${x.m||"un devoir"} : ${String(x.txt||"").split("\n")[0].slice(0,60)}`,min:jDur("devoir",P.devoir),p:3+i,tag:"À avancer"}));
   const pr=(S.jours[dk]||{}).prio||[];if(pr.length)out.forEach(x=>{const i=pr.indexOf(jKey(x));if(i>=0)x.p=-1+i*0.01});
@@ -4783,12 +4783,15 @@ const VAC_OFF=[["2026-10-17","2026-11-01","Vacances de la Toussaint"],["2026-12-
 const VAC_RY={
  repos:{n:"Repos",d:"Juste l'essentiel pour garder le rythme : environ 1 h par jour, le reste pour souffler.",p:{1:["ang","piano","sport"],2:["mspe","piano"],3:["ang","piano","sport"],4:["mexp","piano"],5:["ang","piano","sport"],6:["piano"],0:["piano"]}},
  equi:{n:"Équilibré",d:"Environ 3 h de travail par jour (matin ou après-midi), le reste libre. Le dimanche, tu souffles.",p:{1:["mspe","fses","ang","piano","sport"],2:["mexp","fphi","ang","piano"],3:["mspe","fsci","ang","piano","sport"],4:["maths","fhis","fses","ang","piano"],5:["mspe","esp","ang","piano","sport"],6:["mexp","ang","piano"],0:["piano"]}},
- fort:{n:"Intensif",d:"Pour rattraper ou préparer un bac blanc : environ 5 h par jour, dimanche léger.",p:{1:["mspe","mexp","fses","fphi","ang","piano","sport"],2:["mspe","maths","fsci","fhis","ang","esp","piano"],3:["mspe","mexp","fses","ang","piano","sport"],4:["maths","mexp","fphi","fsci","ang","esp","piano"],5:["mspe","mexp","fses","fhis","ang","piano","sport"],6:["mspe","fses","ang","piano"],0:["ang","piano"]}}};
+ fort:{n:"Intensif",d:"Pour rattraper ou préparer un bac blanc : environ 5 h par jour, dimanche léger.",p:{1:["mspe","mexp","fses","fphi","ang","piano","sport"],2:["mspe","maths","fsci","fhis","ang","esp","piano"],3:["mspe","mexp","fses","ang","piano","sport"],4:["maths","mexp","fphi","fsci","ang","esp","piano"],5:["mspe","mexp","fses","fhis","ang","piano","sport"],6:["mspe","mexp","fses","ang","piano"],0:["ang","piano"]}}};
 const jVacs=()=>(edtP().vac||[]).filter(v=>v&&v.a&&v.b).sort((x,y)=>x.a<y.a?-1:1);
 const jVacOf=dk=>jVacs().find(v=>v.a<=dk&&dk<=v.b)||null;
 const jVacR=()=>VAC_RY[edtP().vacR]?edtP().vacR:"equi";
 const jNoSchool=dk=>!!(((S.jours||{})[dk]||{}).noschool)||!!jVacOf(dk);
 /* le planning d'un jour sans cours : celui des vacances, au rythme choisi */
+/* 2.57.2 : en vacances « Intensif », les blocs de travail durent 1,5 fois plus (maths 1 h → 1 h 30, fiches 25 → 40 min) : environ 5 h par jour, comme promis */
+const VAC_STUDY=new Set(["mspe","mexp","maths","fses","fphi","fsci","fhis"]);
+function jVacMul(k,h,m){try{if(!jVacOf(k)||jVacR()!=="fort"||!VAC_STUDY.has(h))return m;return Math.round(m*1.5/5)*5}catch(e){return m}}
 function jVacPlan(k,wd){if(!jNoSchool(k))return null;return(VAC_RY[jVacR()].p[wd]||[]).slice()}
 function jVacAdd(a,b,n){if(!a||!b)return;if(b<a)[a,b]=[b,a];const L=(edtP().vac||[]).filter(v=>v&&!(v.a<=b&&a<=v.b));L.push({a,b,n:n||"Vacances"});
   put("params","edt",{...edtP(),vac:L},true);V.jvacOpen=true;jVacRefresh();render(true)}
@@ -9703,7 +9706,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.57.1";
+const APP_VERSION = "2.57.2";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
