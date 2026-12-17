@@ -4625,7 +4625,7 @@ function jPalette(d,pl){const items=jPalList(d,pl),G={todo:["À placer","glisse-
   return items.map((it,i)=>{const h=it.g!==g?`<p class="jpg ${it.g}">${G[it.g][0]}${it.g==="todo"?` · ${n}`:""}</p>`:"";g=it.g;
     if(it.g==="miss")return h+`<div class="jpi miss" title="${esc(it.l)}"><span>✗</span><b>${esc(it.l)}</b><small>ratée</small><button class="jundo" data-junmiss="${esc(it.key)}" aria-label="Remettre « ${esc(it.l)} » dans la journée">↺</button></div>`;
     if(it.g==="done")return h+`<div class="jpi done" data-jpal="${i}" style="--b:var(--up)" title="${esc(it.l)}"><span>✓</span><b>${esc(it.l)}</b><small>${it.at?`${fmin(it.at.a)}–${jEnd(it.at.b)}`:"fait"}</small><button class="jundo" data-jundo="${esc(it.key)}" aria-label="Marquer « ${esc(it.l)} » comme pas fait">↺</button></div>`;
-    return h+`<div class="jpi" data-jpal="${i}" style="--b:${jCol(it)}" title="${esc(it.l)}"><span>${jIcon(it.k,it.ref,it.l)}</span><b>${esc(it.l)}</b><small>${fdur(it.min)}${it.k==="hab"?(n=>n?` · 📝 ${n} devoir${n>1?"s":""}`:"")(jHwAll(d,it.ref).length):""}</small></div>`}).join("")
+    return h+`<div class="jpi" data-jpal="${i}" style="--b:${jCol(it)}" title="${esc(it.l)}"><span>${jIcon(it.k,it.ref,it.l)}</span><b>${esc(it.l)}</b><small>${fdur(it.min)}${it.k==="hab"?(n=>n?` · 📝 ${n} devoir${n>1?"s":""}`:"")(jHwAll(d,it.ref).length):""}</small>${it.g==="todo"&&it.key?`<button class="jundo jpx" data-jpx="${esc(it.key)}" aria-label="Retirer « ${esc(it.l)} » de la journée">✕</button>`:""}</div>`}).join("")
     +(items.some(x=>x.g==="done")?"":`<p class="jpg done">✓ Fini</p><p class="jpe">Ce que tu termines s'affiche ici.</p>`)+`<p class="jpg jdrop">⬅ Glisse un bloc ici : il passe en « pas fait aujourd'hui »</p>`}
 function jTimeline(d,pl,isT){
   const dk=dkey(d),nowM=nowMin();let items=[...pl.steps0,...pl.plan].filter(s=>s.b>s.a&&!(s.k==="libre"&&s.b-s.a<15));
@@ -4745,6 +4745,8 @@ document.addEventListener("keydown",e=>{if(e.key!=="Enter"||V.page!=="jour")retu
 /* boutons du réglage d'un bloc */
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("button");if(!b||V.page!=="jour")return;const d=b.dataset,dk=V.jdk,key=V.jsel;
   if(d.jundo){V.jsel=null;return jDoneSet(dk,d.jundo,false)}
+  /* 2.57.0 : ✕ sur un bloc « À placer » : retiré de la journée, il repart dans « Ajouter », sans confirmation */
+  if(d.jpx){V.jsel=null;try{jOut(dk,d.jpx)}catch(e){}return render(true)}
   if(d.junmiss){V.jsel=null;return jUnmiss(dk,d.junmiss)}
   if(d.jlate){const j=jDayDoc(dk);j.par={...(j.par||{}),stop:"23:59"};V.jsel=null;return put("jours",dk,j)}
   if(d.jclose){V.jsel=null;return render(true)}
@@ -9695,7 +9697,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.56.2";
+const APP_VERSION = "2.57.0";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
