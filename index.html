@@ -4791,7 +4791,7 @@ const jNoSchool=dk=>!!(((S.jours||{})[dk]||{}).noschool)||!!jVacOf(dk);
 /* le planning d'un jour sans cours : celui des vacances, au rythme choisi */
 function jVacPlan(k,wd){if(!jNoSchool(k))return null;return(VAC_RY[jVacR()].p[wd]||[]).slice()}
 function jVacAdd(a,b,n){if(!a||!b)return;if(b<a)[a,b]=[b,a];const L=(edtP().vac||[]).filter(v=>v&&!(v.a<=b&&a<=v.b));L.push({a,b,n:n||"Vacances"});
-  put("params","edt",{...edtP(),vac:L},true);V.jvacOpen=true;render(true)}
+  put("params","edt",{...edtP(),vac:L},true);V.jvacOpen=true;jVacRefresh();render(true)}
 function jVacCard(dk){const v=jVacOf(dk),j=(S.jours||{})[dk]||{},isT=dk===dkey(today()),tk=todayK(),L=jVacs().filter(x=>x.b>=tk),R=VAC_RY[jVacR()];
   const nx=VAC_OFF.find(x=>x[1]>=tk&&!jVacs().some(y=>y.a<=x[0]&&y.b>=x[1]));
   const quick=nx?`${tk<nx[0]&&srsDays(tk,nx[0])<=14?`<button class="ghost on" data-jvacq="${tk}|${nx[1]}|${esc(nx[2])}">🏖️ Vacances dès aujourd'hui, jusqu'au ${fdate(nx[1])}</button>`:""}<button class="ghost on" data-jvacq="${nx[0]}|${nx[1]}|${esc(nx[2])}">+ ${esc(nx[2])} : ${fdate(nx[0])} → ${fdate(nx[1])}</button>`:"";
@@ -4807,13 +4807,19 @@ function jVacCard(dk){const v=jVacOf(dk),j=(S.jours||{})[dk]||{},isT=dk===dkey(t
       <p class="label" style="margin:6px 0 0">Ton rythme pendant les vacances</p>
       <div class="seg" role="group" aria-label="Rythme des vacances">${Object.entries(VAC_RY).map(([k,r])=>`<button data-jvacr="${k}" aria-pressed="${jVacR()===k}">${r.n}</button>`).join("")}</div>
       <p class="muted small" style="margin:0">${R.d}</p>
+      ${(()=>{const nv=jVacs().find(x=>x.b>=tk);return nv&&!jVacOf(dk)?`<p class="small" style="margin:0">👉 Le rythme <b>${R.n}</b> s'applique à partir du <b>${fdate(nv.a>tk?nv.a:tk)}</b>. Les jours de cours d'ici là ne changent pas.</p>`:""})()}
       <ul class="list jvacplan">${[1,2,3,4,5,6,0].map(wd=>`<li><b>${JOURS[wd]}</b> : ${R.p[wd].map(h=>esc(habN(h))).join(", ")}</li>`).join("")}</ul>
       <p class="muted small" style="margin:0">Chaque jour reste modifiable dans l'emploi du temps : glisse, enlève ou ajoute ce que tu veux.</p></div></details></div>`}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-jnoschool],[data-jvacq],[data-jvacdel],[data-jvacr]");if(!b)return;const d=b.dataset;
   if(d.jnoschool){const dk=d.jnoschool,j=jDayDoc(dk);if(j.noschool)delete j.noschool;else j.noschool=1;delete j.plan;V.jsel=null;return put("jours",dk,j)}
   if(d.jvacq){const[a,bb,n]=d.jvacq.split("|");return jVacAdd(a,bb,n)}
   if(d.jvacdel){put("params","edt",{...edtP(),vac:(edtP().vac||[]).filter(v=>v&&v.a!==d.jvacdel)},true);V.jvacOpen=true;return render(true)}
-  if(d.jvacr){put("params","edt",{...edtP(),vacR:d.jvacr},true);V.jvacOpen=true;return render(true)}});
+  if(d.jvacr){put("params","edt",{...edtP(),vacR:d.jvacr},true);V.jvacOpen=true;jVacRefresh();return render(true)}});
+/* 2.57.1 : quand tu changes de rythme, les jours de vacances à venir reprennent le nouveau planning
+   (un jour déjà retouché gardait l'ancien), et l'appli t'affiche le premier jour de vacances pour que tu voies le changement */
+function jVacRefresh(){const tk=todayK();Object.keys(S.jours||{}).filter(k=>k>=tk&&jVacOf(k)).forEach(k=>{const j=jDayDoc(k),dn=j.done||{};if(!Array.isArray(j.plan)||Object.values(dn).some(Boolean))return;delete j.plan;
+    const pin={...(j.pin||{})};Object.keys(pin).forEach(p=>{if(p.startsWith("hab|")&&!(pin[p]&&pin[p].done))delete pin[p]});j.pin=pin;put("jours",k,j)});
+  if(!jVacOf(V.jdk||tk)){const v=jVacs().find(x=>x.b>=tk);if(v){const first=v.a>tk?v.a:tk;if(srsDays(tk,first)<=2){V.jdk=first;V.jsel=null}}}}
 document.addEventListener("submit",e=>{const f=e.target;if(!f||!f.dataset||f.dataset.f!=="jvac")return;e.preventDefault();e.stopImmediatePropagation();jVacAdd(f.a.value,f.b.value,"Vacances")},true);
 document.addEventListener("toggle",e=>{const t=e.target;if(t&&t.dataset&&t.dataset.jvacdet)V.jvacOpen=t.open},true);
 /* « Plus d'options » reste ouvert d'un affichage à l'autre */
@@ -9697,7 +9703,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.57.0";
+const APP_VERSION = "2.57.1";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
