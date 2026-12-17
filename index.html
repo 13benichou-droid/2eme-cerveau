@@ -1652,7 +1652,7 @@ body.pbdrag .pbc[data-pbok] .pbo{border-color:var(--c);border-style:solid}
 :root[data-skin="journal"] .axqbar i{background:#111}
 :root[data-skin="journal"] .gear{filter:grayscale(1)}
 :root:root:root[data-skin="journal"] .axq{border-width:1.5px}
-.srspzb{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:8px;background:#eee;color:#555;margin-left:4px}.pblv{display:inline-block;font-style:normal;font-size:10px;font-weight:700;padding:1px 5px;border-radius:6px;margin-left:3px;vertical-align:middle}.pblv-sur{background:#dcefe3;color:#1d6b3a}.pblv-real{background:#e3ecf7;color:#1f4f8a}.pblv-amb{background:#f7e6d8;color:#8a4a1f}</style>
+.srspzb{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:8px;background:#eee;color:#555;margin-left:4px}.pblv{display:inline-block;font-style:normal;font-size:10px;font-weight:700;padding:1px 5px;border-radius:6px;margin-left:3px;vertical-align:middle}.pblv-sur{background:#dcefe3;color:#1d6b3a}.pblv-real{background:#e3ecf7;color:#1f4f8a}.pblv-amb{background:#f7e6d8;color:#8a4a1f}.seg[aria-label="Jour"]{flex-wrap:wrap;max-width:100%}.seg[aria-label="Jour"] button{white-space:nowrap;flex:0 0 auto;padding-left:10px;padding-right:10px}.jvoff{font-size:12px;font-weight:700;padding:1px 6px;border-radius:6px;background:#eee;margin-left:4px}</style>
 <script src="config.js"></script>
 </head>
 <body>
@@ -3430,7 +3430,7 @@ function jStep(s,i,isT){
 function pageJourOld(){
   const d=V.jdk?(([y,m,dd])=>new Date(y,m-1,dd))(V.jdk.split("-").map(Number)):today();V.jdk=dkey(d);
   const isT=V.jdk===dkey(today()),P=jParams(),pl=planDay(d),{cur,next}=isT?jCurrent(pl):{};
-  const head=`<div class="seg" role="group" aria-label="Jour">${[0,1,2].map(i=>{const x=add(today(),i);return`<button data-jday="${dkey(x)}" aria-pressed="${dkey(x)===V.jdk}">${i===2?JOURS[x.getDay()]:i?"Demain":"Aujourd'hui"}</button>`}).join("")}</div>`;
+  const head=`<div class="seg" role="group" aria-label="Jour">${[0,1,2,3,4,5,6].map(i=>{const x=add(today(),i);return`<button data-jday="${dkey(x)}" aria-pressed="${dkey(x)===V.jdk}">${i>1?JOURS[x.getDay()].slice(0,3)+" "+x.getDate():i?"Demain":"Auj."}</button>`}).join("")}</div>`;
   const R=pl.plan.find(s=>s.run),isWork=s=>s&&(s.k==="hab"||s.k==="pn"||s.k==="x"),todo=isWork(cur)?cur:isWork(next)?next:null;
   const now=!isT?"":R?`<div class="card jnow ${R.over?"over":""}"><p class="label" style="margin:0">${R.over?`⏱️ Tu dépasses de ${fdur(Math.max(1,R.overBy))}`:"▶ En cours"}</p>
       <b>${jIcon(R.k,R.ref)} ${esc(R.l)}</b><span class="muted">commencé à ${fmin(R.a)} · ${fdur(Math.max(0,R.el))} passées${R.over?"":` · fin prévue ${fmin(R.b)}`}</span>
@@ -4656,7 +4656,7 @@ function pageJour(){
   const isT=V.jdk===dkey(today()),pl=planDay(d),{cur,next}=isT?jCurrent(pl):{};
   const pal=jPalList(d,pl),nTodo=pal.filter(x=>x.g==="todo").length,nDone=pal.filter(x=>x.g==="done").length,nPlan=pl.plan.filter(s=>jWork(s)&&!s.done).length,nAll=nDone+nPlan+nTodo;
   const late=((S.jours[V.jdk]||{}).par||{}).stop==="23:59";
-  const head=`<div class="jtop"><div class="seg" role="group" aria-label="Jour">${[0,1,2].map(i=>{const x=add(today(),i);return`<button data-jday="${dkey(x)}" aria-pressed="${dkey(x)===V.jdk}">${i===2?JOURS[x.getDay()]:i?"Demain":"Aujourd'hui"}</button>`}).join("")}</div>
+  const head=`<div class="jtop"><div class="seg" role="group" aria-label="Jour">${[0,1,2,3,4,5,6].map(i=>{const x=add(today(),i);return`<button data-jday="${dkey(x)}" aria-pressed="${dkey(x)===V.jdk}">${i>1?JOURS[x.getDay()].slice(0,3)+" "+x.getDate():i?"Demain":"Auj."}</button>`}).join("")}</div>
     <span class="jprog" title="Blocs finis sur l'ensemble de la journée">✓ <b class="num">${nDone}</b> / ${nAll}</span></div>`;
   const R=pl.plan.find(s=>s.run),RP=pl.plan.find(s=>s.pz&&s.live),todo=jWork(cur)&&!cur.done?cur:jWork(next)&&!next.done?next:null;
   const now=!isT?"":RP?`<div class="card jnow"><p class="label" style="margin:0">⏸ En pause depuis ${fmin(RP.a)}</p><b>${esc(RP.task||"")}</b><span class="muted small">il te reste ${fdur(Math.max(0,RP.left))} · tu reprendras où tu t'es arrêté</span>
@@ -4785,28 +4785,33 @@ const VAC_RY={
  equi:{n:"Équilibré",d:"Environ 3 h de travail par jour (matin ou après-midi), le reste libre. Le dimanche, tu souffles.",p:{1:["mspe","fses","ang","piano","sport"],2:["mexp","fphi","ang","piano"],3:["mspe","fsci","ang","piano","sport"],4:["maths","fhis","fses","ang","piano"],5:["mspe","esp","ang","piano","sport"],6:["mexp","ang","piano"],0:["piano"]}},
  fort:{n:"Intensif",d:"Pour rattraper ou préparer un bac blanc : environ 5 h par jour, dimanche léger.",p:{1:["mspe","mexp","fses","fphi","ang","piano","sport"],2:["mspe","maths","fsci","fhis","ang","esp","piano"],3:["mspe","mexp","fses","ang","piano","sport"],4:["maths","mexp","fphi","fsci","ang","esp","piano"],5:["mspe","mexp","fses","fhis","ang","piano","sport"],6:["mspe","mexp","fses","ang","piano"],0:["ang","piano"]}}};
 const jVacs=()=>(edtP().vac||[]).filter(v=>v&&v.a&&v.b).sort((x,y)=>x.a<y.a?-1:1);
-const jVacOf=dk=>jVacs().find(v=>v.a<=dk&&dk<=v.b)||null;
+const jVacOf=dk=>{const L=jVacs().filter(v=>v.a<=dk&&dk<=v.b);return L.find(v=>v.off)||L[0]||null};
+/* 2.58.0 : période « pas de travail » (BAFA, colo, voyage) : rien de prévu, la journée ne compte pas et ne casse pas ta série, pas de nouvelles cartes */
+const jOff=dk=>{const v=jVacOf(dk);return!!(v&&v.off)};
 const jVacR=()=>VAC_RY[edtP().vacR]?edtP().vacR:"equi";
 const jNoSchool=dk=>!!(((S.jours||{})[dk]||{}).noschool)||!!jVacOf(dk);
 /* le planning d'un jour sans cours : celui des vacances, au rythme choisi */
 /* 2.57.2 : en vacances « Intensif », les blocs de travail durent 1,5 fois plus (maths 1 h → 1 h 30, fiches 25 → 40 min) : environ 5 h par jour, comme promis */
 const VAC_STUDY=new Set(["mspe","mexp","maths","fses","fphi","fsci","fhis"]);
 function jVacMul(k,h,m){try{if(!jVacOf(k)||jVacR()!=="fort"||!VAC_STUDY.has(h))return m;return Math.round(m*1.5/5)*5}catch(e){return m}}
-function jVacPlan(k,wd){if(!jNoSchool(k))return null;return(VAC_RY[jVacR()].p[wd]||[]).slice()}
-function jVacAdd(a,b,n){if(!a||!b)return;if(b<a)[a,b]=[b,a];const L=(edtP().vac||[]).filter(v=>v&&!(v.a<=b&&a<=v.b));L.push({a,b,n:n||"Vacances"});
+function jVacPlan(k,wd){if(!jNoSchool(k))return null;if(jOff(k))return[];return(VAC_RY[jVacR()].p[wd]||[]).slice()}
+function jVacAdd(a,b,n,off){if(!a||!b)return;if(b<a)[a,b]=[b,a];const L=(edtP().vac||[]).filter(v=>v&&(!!v.off!==!!off||!(v.a<=b&&a<=v.b)));L.push(off?{a,b,n:n||"Pas de travail",off:1}:{a,b,n:n||"Vacances"});
   put("params","edt",{...edtP(),vac:L},true);V.jvacOpen=true;jVacRefresh();render(true)}
 function jVacCard(dk){const v=jVacOf(dk),j=(S.jours||{})[dk]||{},isT=dk===dkey(today()),tk=todayK(),L=jVacs().filter(x=>x.b>=tk),R=VAC_RY[jVacR()];
   const nx=VAC_OFF.find(x=>x[1]>=tk&&!jVacs().some(y=>y.a<=x[0]&&y.b>=x[1]));
   const quick=nx?`${tk<nx[0]&&srsDays(tk,nx[0])<=14?`<button class="ghost on" data-jvacq="${tk}|${nx[1]}|${esc(nx[2])}">🏖️ Vacances dès aujourd'hui, jusqu'au ${fdate(nx[1])}</button>`:""}<button class="ghost on" data-jvacq="${nx[0]}|${nx[1]}|${esc(nx[2])}">+ ${esc(nx[2])} : ${fdate(nx[0])} → ${fdate(nx[1])}</button>`:"";
   const jr=isT?"aujourd'hui":"demain";
   return`<div class="card stack jvac" style="gap:10px"><p class="label" style="margin:0">🏖️ Pas cours, vacances</p>
-    ${v?`<p style="margin:0"><b>${esc(v.n||"Vacances")}</b> jusqu'au ${fdate(v.b)} · rythme <b>${R.n}</b></p><p class="muted small" style="margin:0">Les cours de Pronote ne comptent pas ces jours-là : la journée suit le planning des vacances.</p>`
+    ${v?`<p style="margin:0"><b>${v.off?"🎒 ":""}${esc(v.n||"Vacances")}</b> jusqu'au ${fdate(v.b)} · ${v.off?"<b>pas de travail</b> : rien de prévu, ta série est protégée":`rythme <b>${R.n}</b>`}</p><p class="muted small" style="margin:0">Les cours de Pronote ne comptent pas ces jours-là : la journée suit le planning des vacances.</p>`
       :`<div class="row"><button class="${j.noschool?"btn":"ghost on"}" data-jnoschool="${dk}" aria-pressed="${!!j.noschool}">${j.noschool?`✓ Pas cours ${jr}`:`Pas cours ${jr} ?`}</button></div><p class="muted small" style="margin:0">${j.noschool?"Les cours de Pronote sont ignorés : la journée devient une journée libre, avec le planning des vacances. Touche le bouton pour annuler.":"Grève, blocus, prof absent : touche ce bouton et les cours disparaissent de la journée."}</p>`}
     <details ${V.jvacOpen?"open":""} data-jvacdet="1"><summary class="small"><b>Mes vacances et ce qui est prévu</b></summary>
       <div class="stack" style="gap:10px;margin-top:10px">
-      ${L.length?`<ul class="list">${L.map(x=>`<li class="row" style="justify-content:space-between;flex-wrap:nowrap;padding:6px 0"><span>${esc(x.n||"Vacances")} · ${fdate(x.a)} → ${fdate(x.b)}</span><button class="ghost" data-jvacdel="${x.a}" aria-label="Supprimer ces vacances">✕</button></li>`).join("")}</ul>`:`<p class="muted small" style="margin:0">Aucune période de vacances enregistrée.</p>`}
+      ${L.length?`<ul class="list">${L.map(x=>`<li class="row" style="justify-content:space-between;flex-wrap:nowrap;padding:6px 0"><span>${x.off?"🎒 ":""}${esc(x.n||"Vacances")} · ${fdate(x.a)} → ${fdate(x.b)}${x.off?`<span class="jvoff">pas de travail</span>`:""}</span><button class="ghost" data-jvacdel="${x.a}|${x.b}" aria-label="Supprimer cette période">✕</button></li>`).join("")}</ul>`:`<p class="muted small" style="margin:0">Aucune période de vacances enregistrée.</p>`}
       ${quick?`<div class="row">${quick}</div>`:""}
       <form class="row jvacf" data-f="jvac"><label class="small">Du <input class="field" type="date" name="a" value="${tk}"></label><label class="small">au <input class="field" type="date" name="b" value="${nx?nx[1]:tk}"></label><button class="ghost on">Ajouter</button></form>
+      <p class="label" style="margin:6px 0 0">🎒 Je ne pourrai pas travailler (BAFA, colo, voyage)</p>
+      <form class="row jvacf" data-f="jvacoff"><input class="field" name="n" placeholder="BAFA" value="BAFA" style="max-width:120px" autocomplete="off"><label class="small">Du <input class="field" type="date" name="a" value="${tk<"2026-12-22"?"2026-12-22":tk}"></label><label class="small">au <input class="field" type="date" name="b" value="${tk<"2026-12-22"?"2026-12-29":tk}"></label><button class="ghost on">Ajouter</button></form>
+      <p class="muted small" style="margin:0">Ces jours-là : rien de prévu, pas de nouvelles cartes, et ta série ne se casse pas. Vérifie les dates de ta session.</p>
       <p class="label" style="margin:6px 0 0">Ton rythme pendant les vacances</p>
       <div class="seg" role="group" aria-label="Rythme des vacances">${Object.entries(VAC_RY).map(([k,r])=>`<button data-jvacr="${k}" aria-pressed="${jVacR()===k}">${r.n}</button>`).join("")}</div>
       <p class="muted small" style="margin:0">${R.d}</p>
@@ -4816,14 +4821,14 @@ function jVacCard(dk){const v=jVacOf(dk),j=(S.jours||{})[dk]||{},isT=dk===dkey(t
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-jnoschool],[data-jvacq],[data-jvacdel],[data-jvacr]");if(!b)return;const d=b.dataset;
   if(d.jnoschool){const dk=d.jnoschool,j=jDayDoc(dk);if(j.noschool)delete j.noschool;else j.noschool=1;delete j.plan;V.jsel=null;return put("jours",dk,j)}
   if(d.jvacq){const[a,bb,n]=d.jvacq.split("|");return jVacAdd(a,bb,n)}
-  if(d.jvacdel){put("params","edt",{...edtP(),vac:(edtP().vac||[]).filter(v=>v&&v.a!==d.jvacdel)},true);V.jvacOpen=true;return render(true)}
+  if(d.jvacdel){const[da,db]=d.jvacdel.split("|");put("params","edt",{...edtP(),vac:(edtP().vac||[]).filter(v=>v&&!(v.a===da&&(!db||v.b===db)))},true);V.jvacOpen=true;return render(true)}
   if(d.jvacr){put("params","edt",{...edtP(),vacR:d.jvacr},true);V.jvacOpen=true;jVacRefresh();return render(true)}});
 /* 2.57.1 : quand tu changes de rythme, les jours de vacances à venir reprennent le nouveau planning
    (un jour déjà retouché gardait l'ancien), et l'appli t'affiche le premier jour de vacances pour que tu voies le changement */
 function jVacRefresh(){const tk=todayK();Object.keys(S.jours||{}).filter(k=>k>=tk&&jVacOf(k)).forEach(k=>{const j=jDayDoc(k),dn=j.done||{};if(!Array.isArray(j.plan)||Object.values(dn).some(Boolean))return;delete j.plan;
     const pin={...(j.pin||{})};Object.keys(pin).forEach(p=>{if(p.startsWith("hab|")&&!(pin[p]&&pin[p].done))delete pin[p]});j.pin=pin;put("jours",k,j)});
   if(!jVacOf(V.jdk||tk)){const v=jVacs().find(x=>x.b>=tk);if(v){const first=v.a>tk?v.a:tk;if(srsDays(tk,first)<=2){V.jdk=first;V.jsel=null}}}}
-document.addEventListener("submit",e=>{const f=e.target;if(!f||!f.dataset||f.dataset.f!=="jvac")return;e.preventDefault();e.stopImmediatePropagation();jVacAdd(f.a.value,f.b.value,"Vacances")},true);
+document.addEventListener("submit",e=>{const f=e.target;if(!f||!f.dataset||(f.dataset.f!=="jvac"&&f.dataset.f!=="jvacoff"))return;e.preventDefault();e.stopImmediatePropagation();const off=f.dataset.f==="jvacoff";jVacAdd(f.a.value,f.b.value,off?(f.n.value.trim()||"Pas de travail"):"Vacances",off)},true);
 document.addEventListener("toggle",e=>{const t=e.target;if(t&&t.dataset&&t.dataset.jvacdet)V.jvacOpen=t.open},true);
 /* « Plus d'options » reste ouvert d'un affichage à l'autre */
 document.addEventListener("toggle",e=>{const t=e.target;if(t&&t.classList&&t.classList.contains("jmore"))V.jmore=t.open},true);
@@ -4851,13 +4856,14 @@ function wbonN(d){const o=wbonOf(d);return WBON.filter(b=>o[b.id]).length}
 const OPT_HAB=new Set(["esp"]);
 /* 2.56.2 : un devoir rangé dans le bloc d'une matière compte comme fait quand tu coches ce bloc (comme dans ta journée) */
 function pnInDone(x,k,hab){try{const c=pnCat(x.m);return !!c&&Object.keys(k).some(h=>k[h]&&!h.includes(":")&&pnCat(habL(h))===c)}catch(e){return false}}
-function dayStats(d){const u0=unitItems(d),k=u0.dn,u={...u0,hab:u0.hab.filter(h=>!OPT_HAB.has(h)||k[h])},bn=wbonN(d);return{n:bn+u.hab.filter(h=>k[h]).length+u.pn.filter(x=>pnDoneAny(x)||k["pn:"+x.id]||pnInDone(x,k,u.hab)).length+u.xs.filter(x=>x.ok).length,t:bn+u.hab.length+u.pn.length+u.xs.length}}
+function dayStats(d){if(jOff(dkey(d)))return{n:0,t:0,off:true};const r=dayStats0(d);return r}
+function dayStats0(d){const u0=unitItems(d),k=u0.dn,u={...u0,hab:u0.hab.filter(h=>!OPT_HAB.has(h)||k[h])},bn=wbonN(d);return{n:bn+u.hab.filter(h=>k[h]).length+u.pn.filter(x=>pnDoneAny(x)||k["pn:"+x.id]||pnInDone(x,k,u.hab)).length+u.xs.filter(x=>x.ok).length,t:bn+u.hab.length+u.pn.length+u.xs.length}}
 /* objectif Master Dauphine : le bloc week-end compte une fois (le samedi tant que dimanche n'est pas arrivé, sinon le dimanche) */
 function dayW(d){if(d.getDay()===6&&+today()>+d)return{n:0,t:0};
   const u=unitItems(d),k=u.dn;let n=0,t=0;u.hab.forEach(h=>{if(OPT_HAB.has(h)&&!k[h])return;const w=tW(h);t+=w;if(k[h])n+=w});u.pn.forEach(x=>{const w=tW("devoir");t+=w;if(pnDoneAny(x)||k["pn:"+x.id])n+=w});u.xs.forEach(x=>{t+=1;if(x.ok)n+=1});return{n,t}}
 /* série de jours parfaits : le week-end compte pour un */
 function streak(){const prev=x=>x.getDay()===0?add(x,-2):add(x,-1);let d=today(),s=0;const t=dayStats(d);if(t.n<t.t)d=prev(d);
-  for(let i=0;i<400;i++){const x=dayStats(d);if(x.t&&x.n===x.t){s++;d=prev(d)}else break}return s}
+  for(let i=0;i<400;i++){const x=dayStats(d);if(x.off){d=prev(d);continue}if(x.t&&x.n===x.t){s++;d=prev(d)}else break}return s}
 function weekSeries(nw){const o=[],m0=monday(today());for(let w=nw-1;w>=0;w--){const m=add(m0,-7*w);let n=0,t=0;
   for(let i=0;i<6;i++){const d=add(m,i);if(d>today())break;const s=dayStats(d);n+=s.n;t+=s.t}o.push({m,p:t?n/t:0})}return o}
 /* navigation : lundi ← week-end ← vendredi */
@@ -6119,7 +6125,7 @@ const srsSib=cid=>cid.slice(0,-1)+(cid.endsWith(">0")?"1":"0");
 function srsLog(dk){const r=(srsDoc().rev||{})[todayK()]||{};return r[dk]||{n:0,r:0,a:0,ok:0}}
 function srsScan(deck){const DKS=srsDecks(),D=DKS[deck],learn=[],rev=[],fresh=[];let tot=0,known=0;
   if(!D)return{learn,rev,fresh,tot,known,revLeft:0};
-  const C=srsCards(),t=todayK(),lg=srsLog(deck),PN=srsDoc().pauseNew||{},newLeft=((PN[deck]||"")>=t||(/^ses/.test(deck)&&(PN.ses||"")>=t))?0:Math.max(0,(D.nd??10)-lg.n);
+  const C=srsCards(),t=todayK(),lg=srsLog(deck),PN=srsDoc().pauseNew||{},newLeft=(jOff(t)||(PN[deck]||"")>=t||(/^ses/.test(deck)&&(PN.ses||"")>=t))?0:Math.max(0,(D.nd??10)-lg.n);
   for(const n of srsNotes(deck))for(const cid of srsCids(n,(n.d&&n.d!==deck&&DKS[n.d])||D)){const c=C[cid];tot++;if(c&&c.sus)continue;
     const sc=C[srsSib(cid)],bur=!!(sc&&sc.last===t&&!(c&&(c.s===1||c.s===3)));
     if(srsIsNew(c)){if(!bur&&fresh.length<newLeft&&srsNewOk(cid,C))fresh.push(cid);continue}
@@ -9706,7 +9712,7 @@ async function importData(){
    APPLI AUTONOME : synchronisation (Supabase), IA (Gemini ou Ollama), actu du jour
    Aucune dépendance à Claude.
    ================================================================ */
-const APP_VERSION = "2.57.2";
+const APP_VERSION = "2.58.0";
 let INSTALL_EVT=null;
 const NOSYNC=(col,id)=>col==="presse"||col==="marche"||(col==="jeu"&&id==="actu");
 /* « pronote » est écrit par la fonction serveur : l'appli le lit mais ne le renvoie jamais */
