@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-17T11:54:21.881Z",
+ "updated": "2026-12-18T11:37:03.638Z",
  "snap": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 035",
-    "c": "+0,28 %"
+    "v": "8 115",
+    "c": "+0,51 %"
    },
    {
     "n": "S&P 500",
-    "v": "6 974",
-    "c": "+1,17 %"
+    "v": "7 197",
+    "c": "+3,19 %"
    },
    {
     "n": "Nasdaq",
-    "v": "23 449",
-    "c": "+1,48 %"
+    "v": "24 420",
+    "c": "+4,14 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "22,15",
-    "c": "−6,82 %"
+    "v": "20,83",
+    "c": "+2,21 %"
    },
    {
     "n": "Brent",
-    "v": "86,6 $",
-    "c": "+0,44 %"
+    "v": "87,1 $",
+    "c": "−2,89 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "79,9 $",
-    "c": "+2,03 %"
+    "v": "80,1 $",
+    "c": "−1,71 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 696 $",
-    "c": "+1,58 %"
+    "v": "3 668 $",
+    "c": "−1,78 %"
    },
    {
     "n": "Bitcoin",
-    "v": "45 654 $",
-    "c": "+3,79 %"
+    "v": "44 432 $",
+    "c": "−0,76 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,89 %",
-    "c": "+0,06 pt"
+    "v": "4,97 %",
+    "c": "+0,08 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,071",
-    "c": "−0,50 %"
+    "v": "1,072",
+    "c": "+0,42 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-18-stellantis-suspend-une-grande-partie-de-",
+   "src": "Le Monde",
+   "date": "2026-12-18",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
+   "t": {
+    "fr": "Stellantis suspend une grande partie de ses usines en Europe et aux États-Unis",
+    "en": "Stellantis Pauses Operations Across Europe and US Facilities"
+   },
+   "s": {
+    "fr": "Face à une faible demande, Stellantis interrompt l'activité de 40 % de ses usines en Europe et aux États-Unis. En France, les sites de Sochaux et Mulhouse fermeront pour trois semaines, mettant le personnel au chômage technique.",
+    "en": "Facing weak demand, Stellantis is pausing activities across 40% of its European and US plants. In France, the Sochaux and Mulhouse sites will close for three weeks, placing staff on temporary layoff."
+   },
+   "d": {
+    "fr": "En trading, un ralentissement brutal de l'activité industrielle signale un affaiblissement des ventes futures. Les investisseurs anticipent souvent une baisse des bénéfices, ce qui peut peser négativement sur le cours de l'action.",
+    "en": "In trading, a sudden slowdown in manufacturing activity signals weaker future sales. Investors often anticipate lower earnings, which can put downward pressure on the stock price."
+   },
+   "v": [
+    [
+     "Chômage technique",
+     "Temporary layoff"
+    ],
+    [
+     "Demande anémique",
+     "Weak demand"
+    ],
+    [
+     "Constructeur automobile",
+     "Automaker"
+    ],
+    [
+     "Mise en pause",
+     "Production pause"
+    ]
+   ],
+   "q": {
+    "fr": "Quelle proportion de ses usines le groupe Stellantis met-il en pause ?",
+    "en": "What proportion of its plants is Stellantis pausing?"
+   },
+   "r": {
+    "fr": "Stellantis suspend l'activité de 40 % de ses usines situées en Europe et aux États-Unis.",
+    "en": "Stellantis is pausing operations in 40% of its facilities located in Europe and the US."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-18-record-historique-pour-la-dette-publique",
+   "src": "Le Figaro",
+   "date": "2026-12-18",
+   "url": "https://www.lefigaro.fr/conjoncture/a-3631-milliards-d-euros-la-dette-francaise-continue-d-exploser-tandis-que-le-gouvernement-peine-a-reduire-le-deficit-20261218",
+   "t": {
+    "fr": "Record historique pour la dette publique française à 119,6 % du PIB",
+    "en": "French Public Debt Reaches Record High of 119.6% of GDP"
+   },
+   "s": {
+    "fr": "La dette de la France a atteint 3 631 milliards d'euros à la fin du troisième trimestre, soit 119,6 % du PIB. Le gouvernement éprouve de nombreuses difficultés à réduire son déficit public.",
+    "en": "France's public debt reached 3,631 billion euros at the end of the third quarter, representing 119.6% of GDP. The government continues to struggle with reducing its budget deficit."
+   },
+   "d": {
+    "fr": "Pour les intervenants sur le marché financier, une dette publique très élevée augmente le risque perçu sur un pays. Cela peut inciter les investisseurs à exiger des taux d'intérêt plus élevés pour lui prêter de l'argent.",
+    "en": "For financial market participants, high public debt increases a country's perceived risk. This can lead investors to demand higher interest rates to lend funds to the state."
+   },
+   "v": [
+    [
+     "Dette publique",
+     "Public debt"
+    ],
+    [
+     "Produit Intérieur Brut (PIB)",
+     "Gross Domestic Product (GDP)"
+    ],
+    [
+     "Déficit public",
+     "Government deficit"
+    ],
+    [
+     "Marché obligataire",
+     "Bond market"
+    ]
+   ],
+   "q": {
+    "fr": "Quel pourcentage du PIB la dette publique française représente-t-elle à la fin du troisième trimestre ?",
+    "en": "What percentage of GDP does French public debt represent at the end of the third quarter?"
+   },
+   "r": {
+    "fr": "La dette publique s'élève désormais à 119,6 % du PIB français.",
+    "en": "Public debt now stands at 119.6% of French GDP."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-18-hesitation-sur-les-actions-technologique",
+   "src": "Financial Times",
+   "date": "2026-12-18",
+   "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+   "t": {
+    "fr": "Hésitation sur les actions technologiques américaines liées à l'IA",
+    "en": "Hesitation Around US Tech Stocks Linked to AI"
+   },
+   "s": {
+    "fr": "Les actions technologiques aux États-Unis s'orientent à la baisse après une journée de forte hausse. Les marchés s'interrogent sur les perspectives d'avenir liées au secteur de l'intelligence artificielle.",
+    "en": "US tech stocks are expected to drop after a one-day surge. Markets are weighing uncertainty regarding the future outlook for the artificial intelligence sector."
+   },
+   "d": {
+    "fr": "Les valeurs de la tech sont très sensibles aux anticipations de croissance des investisseurs. Dès que des doutes apparaissent sur les rentabilités futures de l'IA, des ventes rapides d'actions peuvent être déclenchées.",
+    "en": "Tech shares are highly sensitive to investors' growth expectations. As soon as doubts surface regarding future AI profitability, rapid stock sell-offs can be triggered."
+   },
+   "v": [
+    [
+     "Actions technologiques",
+     "Tech stocks"
+    ],
+    [
+     "Haussier / Rebond",
+     "Surge / Rally"
+    ],
+    [
+     "Perspectives",
+     "Outlook"
+    ],
+    [
+     "Prise de bénéfices",
+     "Profit-taking"
+    ]
+   ],
+   "q": {
+    "fr": "Quel sujet suscite l'incertitude des investisseurs sur les actions technologiques américaines ?",
+    "en": "Which topic is creating investor uncertainty in US tech stocks?"
+   },
+   "r": {
+    "fr": "Les investisseurs s'interrogent sur les perspectives et l'évolution de l'intelligence artificielle.",
+    "en": "Investors are questioning the future outlook and developments in artificial intelligence."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-17-amende-infligee-a-lcl-par-le-gendarme-fi",
    "src": "Le Monde",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "Cela diminue les dépenses de main-d'œuvre par produit fabriqué, ce qui rend l'entreprise plus compétitive face à des rivaux pratiquant des coûts plus bas.",
     "en": "It lowers labor expenses per unit produced, making the business more competitive against rivals operating with lower cost structures."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-04-inquietudes-sur-la-rentabilite-de-l-ia-e",
-   "src": "Yahoo Finance",
-   "date": "2026-12-04",
-   "url": "https://finance.yahoo.com/technology/ai/articles/asian-stocks-slide-openai-revenue-044647159.html?.tsrc=rss",
-   "t": {
-    "fr": "Inquiétudes sur la rentabilité de l'IA et baisse des actions technologiques",
-    "en": "Concerns over AI profitability drive tech stock decline"
-   },
-   "s": {
-    "fr": "Les marchés boursiers asiatiques ont enregistré une baisse importante, tirée vers le bas par les titres du secteur technologique. Les investisseurs doutent désormais du retour sur investissement dans l'intelligence artificielle, d'autant plus que des rumeurs font état d'un chiffre d'affaires décevant chez OpenAI.",
-    "en": "Asian stock markets experienced a notable drop, led by technology shares. Investors are questioning the returns on artificial intelligence spending following reports of a revenue shortfall at OpenAI."
-   },
-   "d": {
-    "fr": "Pour un trader débutant, cela montre que les promesses d'innovation ne suffisent pas toujours si les résultats financiers réels ne suivent pas. Quand des doutes apparaissent sur la rentabilité d'un secteur phare, la confiance chute et provoque des ventes massives d'actions.",
-    "en": "For a novice trader, this demonstrates that innovation promises alone are insufficient if actual financial performance lags. When doubts arise regarding a key sector's profitability, investor confidence drops and triggers broad sell-offs."
-   },
-   "v": [
-    [
-     "rentabilité",
-     "profitability"
-    ],
-    [
-     "action technologique",
-     "technology share"
-    ],
-    [
-     "chiffre d'affaires",
-     "revenue"
-    ],
-    [
-     "marché boursier",
-     "stock market"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi les actions des entreprises de technologie ont-elles chuté en Asie ?",
-    "en": "Why did technology company shares drop in Asia?"
-   },
-   "r": {
-    "fr": "Elles ont baissé en raison de craintes liées au manque de rentabilité des investissements dans l'IA et d'un chiffre d'affaires inférieur aux attentes chez OpenAI.",
-    "en": "They fell due to fears over the lack of profitability in AI investments and a lower-than-expected revenue report from OpenAI."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-04-chute-du-bitcoin-face-aux-failles-de-chi",
-   "src": "BBC",
-   "date": "2026-12-04",
-   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "t": {
-    "fr": "Chute du bitcoin face aux failles de chiffrement",
-    "en": "Bitcoin drops to two-year low amid encryption risks"
-   },
-   "s": {
-    "fr": "Le cours du bitcoin est tombé à son niveau le plus bas depuis deux ans. Cette chute s'explique par des inquiétudes concernant la sécurité du chiffrement, incitant les grandes entreprises technologiques à recommander des mises à jour rapides des systèmes de protection.",
-    "en": "Bitcoin's price sank to a two-year low amid concerns regarding encryption security. Major technology companies have urged organisations to upgrade their protective systems as a result."
-   },
-   "d": {
-    "fr": "La valeur d'un actif numérique dépend fortement de la confiance accordée à sa sécurité technologique de base. Si une menace pèse sur son système de protection, la réaction des investisseurs peut être immédiate et entraîner une forte dévaluation.",
-    "en": "The value of a digital asset relies heavily on confidence in its underlying technological security. If a threat compromises its protection systems, investor reaction can be swift and cause steep price declines."
-   },
-   "v": [
-    [
-     "cryptomonnaie",
-     "cryptocurrency"
-    ],
-    [
-     "chiffrement",
-     "encryption"
-    ],
-    [
-     "plus-bas de deux ans",
-     "two-year low"
-    ],
-    [
-     "actif numérique",
-     "digital asset"
-    ]
-   ],
-   "q": {
-    "fr": "Quel événement a provoqué la baisse du bitcoin à son niveau le plus bas depuis deux ans ?",
-    "en": "What event triggered Bitcoin's decline to a two-year low?"
-   },
-   "r": {
-    "fr": "C'est l'émergence de craintes liées au chiffrement et à la sécurité technologique qui a provoqué cette baisse.",
-    "en": "Fears regarding encryption vulnerabilities and technological security triggered the drop."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-04-nette-hausse-des-taux-d-interet-par-la-b",
-   "src": "CNBC",
-   "date": "2026-12-04",
-   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "t": {
-    "fr": "Nette hausse des taux d'intérêt par la banque centrale indienne",
-    "en": "Sharp interest rate hike by India's central bank"
-   },
-   "s": {
-    "fr": "Face à la montée des risques d'inflation, la banque centrale de l'Inde a augmenté son taux directeur de 50 points de base, un relèvement plus fort que prévu. L'inflation au détail a touché 6,09 % en octobre et pourrait se maintenir à ce niveau jusqu'au milieu de l'année 2027.",
-    "en": "Responding to rising inflation risks, India's central bank raised its benchmark interest rate by 50 basis points, a larger increase than anticipated. Retail inflation reached 6.09% in October and is expected to stay elevated until mid-2027."
-   },
-   "d": {
-    "fr": "Les banques centrales augmentent les taux d'intérêt pour renchérir le coût du crédit et freiner l'augmentation des prix dans l'économie. Un relèvement plus fort qu'anticipé constitue souvent une surprise pour les traders et peut modifier rapidement la valeur de la monnaie locale.",
-    "en": "Central banks raise interest rates to make borrowing more expensive and curb rising consumer prices. A larger-than-expected hike comes as a surprise to traders and can rapidly impact the local currency's value."
-   },
-   "v": [
-    [
-     "banque centrale",
-     "central bank"
-    ],
-    [
-     "hausse des taux",
-     "rate hike"
-    ],
-    [
-     "point de base",
-     "basis point"
-    ],
-    [
-     "inflation au détail",
-     "retail inflation"
-    ]
-   ],
-   "q": {
-    "fr": "À combien s'élevait l'inflation au détail en Inde au mois d'octobre ?",
-    "en": "What was the retail inflation rate in India during October?"
-   },
-   "r": {
-    "fr": "L'inflation au détail mesurée en Inde atteignait 6,09 % en octobre.",
-    "en": "Retail inflation measured in India reached 6.09% in October."
    },
    "ia": "Gemini"
   }
