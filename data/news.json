@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-18T11:37:03.638Z",
+ "updated": "2026-12-21T13:29:10.354Z",
  "snap": {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 115",
-    "c": "+0,51 %"
+    "v": "8 222",
+    "c": "+0,83 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 197",
-    "c": "+3,19 %"
+    "v": "7 301",
+    "c": "+1,46 %"
    },
    {
     "n": "Nasdaq",
-    "v": "24 420",
-    "c": "+4,14 %"
+    "v": "24 888",
+    "c": "+1,92 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "20,83",
-    "c": "+2,21 %"
+    "v": "17,33",
+    "c": "−0,35 %"
    },
    {
     "n": "Brent",
-    "v": "87,1 $",
-    "c": "−2,89 %"
+    "v": "88,2 $",
+    "c": "−2,00 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "80,1 $",
-    "c": "−1,71 %"
+    "v": "81,2 $",
+    "c": "−0,10 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 668 $",
-    "c": "−1,78 %"
+    "v": "3 661 $",
+    "c": "−0,46 %"
    },
    {
     "n": "Bitcoin",
-    "v": "44 432 $",
-    "c": "−0,76 %"
+    "v": "44 999 $",
+    "c": "−3,03 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,97 %",
-    "c": "+0,08 pt"
+    "v": "4,98 %",
+    "c": "+0,01 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,072",
-    "c": "+0,42 %"
+    "v": "1,071",
+    "c": "−0,21 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-21-la-dette-francaise-sous-surveillance",
+   "src": "Le Figaro",
+   "date": "2026-12-21",
+   "url": "https://www.lefigaro.fr/conjoncture/dette-apres-l-adoption-du-budget-les-marches-accordent-un-repit-a-la-france-mais-restent-sur-leurs-gardes-20261221",
+   "t": {
+    "fr": "La dette française sous surveillance",
+    "en": "French debt under scrutiny"
+   },
+   "s": {
+    "fr": "Après le vote du budget, les taux d'intérêt à dix ans ont légèrement baissé. Cependant, les investisseurs restent prudents face au coût élevé de l'endettement et exigent des preuves de réduction du déficit.",
+    "en": "Following the budget vote, 10-year interest rates have slightly declined. However, investors remain cautious due to the high cost of debt and are demanding proof of deficit reduction."
+   },
+   "d": {
+    "fr": "En trading, les taux obligataires reflètent la confiance des investisseurs dans la capacité d'un pays à rembourser ses dettes. Une hausse des taux signifie souvent que le marché perçoit un risque plus élevé.",
+    "en": "In trading, bond yields reflect investor confidence in a country's ability to repay its debts. Rising rates often indicate that the market perceives higher risk."
+   },
+   "v": [
+    [
+     "Dette publique",
+     "Public debt"
+    ],
+    [
+     "Taux d'intérêt",
+     "Interest rate"
+    ],
+    [
+     "Déficit",
+     "Deficit"
+    ],
+    [
+     "Investisseur",
+     "Investor"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi le niveau des taux d'intérêt est-il crucial pour les marchés ?",
+    "en": "Why is the level of interest rates crucial for markets?"
+   },
+   "r": {
+    "fr": "Ils déterminent le coût du financement des entreprises et des États, influençant directement l'attractivité des actifs financiers.",
+    "en": "They determine the cost of financing for companies and states, directly influencing the attractiveness of financial assets."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-21-stellantis-face-a-un-ralentissement-indu",
+   "src": "franceinfo",
+   "date": "2026-12-21",
+   "url": "https://www.franceinfo.fr/economie/automobile/on-devait-produire-100-000-vehicules-sur-l-annee-on-n-en-produira-que-70-000-les-salaries-d-usines-stellantis-mis-au-chomage-partiel-jusqu-en-janvier_8338430.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Stellantis face à un ralentissement industriel",
+    "en": "Stellantis faces industrial slowdown"
+   },
+   "s": {
+    "fr": "Le constructeur automobile réduit ses objectifs de production annuelle en raison d'une baisse de la demande. Cette situation entraîne la mise au chômage partiel de salariés dans de nombreuses usines en Europe et aux États-Unis.",
+    "en": "The car manufacturer is cutting its annual production targets due to falling demand. This situation is leading to partial unemployment for employees in many factories across Europe and the United States."
+   },
+   "d": {
+    "fr": "Une baisse de la production est un signal négatif pour les actionnaires, car elle indique une mévente des produits. Cela peut entraîner une chute du cours de l'action en bourse.",
+    "en": "A decrease in production is a negative signal for shareholders, as it indicates poor product sales. This can lead to a drop in the stock price."
+   },
+   "v": [
+    [
+     "Action",
+     "Stock"
+    ],
+    [
+     "Chômage partiel",
+     "Short-time working"
+    ],
+    [
+     "Production",
+     "Output"
+    ],
+    [
+     "Demande",
+     "Demand"
+    ]
+   ],
+   "q": {
+    "fr": "Quel impact une baisse des ventes a-t-elle sur une entreprise cotée ?",
+    "en": "What impact does a drop in sales have on a listed company?"
+   },
+   "r": {
+    "fr": "Elle réduit les revenus et les perspectives de profit, ce qui dégrade généralement la confiance des investisseurs et le prix de l'action.",
+    "en": "It reduces revenue and profit prospects, which generally degrades investor confidence and the share price."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-21-l-effondrement-du-prix-des-diamants-de-s",
+   "src": "franceinfo",
+   "date": "2026-12-21",
+   "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/vendus-jusque-sur-tiktok-les-diamants-de-synthese-bouleversent-le-marche-de-la-joaillerie_8314629.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "L'effondrement du prix des diamants de synthèse",
+    "en": "The collapse of lab-grown diamond prices"
+   },
+   "s": {
+    "fr": "Le marché de la joaillerie est bouleversé par la montée en puissance des diamants de synthèse. Leur prix de gros a chuté drastiquement depuis 2020, rendant ces pierres beaucoup plus accessibles.",
+    "en": "The jewelry market is being disrupted by the rise of lab-grown diamonds. Their wholesale price has dropped drastically since 2020, making these stones much more accessible."
+   },
+   "d": {
+    "fr": "Lorsqu'une technologie permet de produire massivement un bien autrefois rare, l'offre augmente et le prix chute mécaniquement. C'est un exemple classique de loi de l'offre et de la demande.",
+    "en": "When technology allows for the mass production of a once-rare good, supply increases and the price mechanically drops. This is a classic example of the law of supply and demand."
+   },
+   "v": [
+    [
+     "Offre",
+     "Supply"
+    ],
+    [
+     "Prix de gros",
+     "Wholesale price"
+    ],
+    [
+     "Marché",
+     "Market"
+    ],
+    [
+     "Rareté",
+     "Scarcity"
+    ]
+   ],
+   "q": {
+    "fr": "Que se passe-t-il quand l'offre d'un produit devient abondante ?",
+    "en": "What happens when the supply of a product becomes abundant?"
+   },
+   "r": {
+    "fr": "Si la demande ne suit pas, le prix du produit a tendance à baisser pour trouver un nouvel équilibre.",
+    "en": "If demand does not follow, the price of the product tends to fall to find a new equilibrium."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-18-stellantis-suspend-une-grande-partie-de-",
    "src": "Le Monde",
@@ -1270,155 +1405,20 @@
     "en": "This helps avoid fraudulent platforms and ensures funds are deposited with institutions subject to a strict legal framework."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-07-l-ue-assouplit-ses-regles-de-concurrence",
-   "src": "Le Monde",
-   "date": "2026-12-07",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/07/l-ue-assouplit-ses-regles-sur-les-fusions-des-entreprises-pour-faciliter-l-emergence-de-champions-mondiaux_6819098_3234.html",
-   "t": {
-    "fr": "L'UE assouplit ses règles de concurrence pour stimuler les fusions d'entreprises",
-    "en": "EU relaxes competition rules to boost corporate mergers"
-   },
-   "s": {
-    "fr": "La Commission européenne fait évoluer sa politique en matière de fusions et acquisitions à partir du 1er janvier 2027. L'objectif affiché est d'aider la création de grands groupes capables d'affronter la concurrence mondiale, en prenant davantage en compte l'innovation et la compétitivité. L'institution affirme néanmoins qu'elle continuera de veiller au maintien d'une concurrence équitable.",
-    "en": "The European Commission is updating its merger and acquisition policy starting January 1, 2027. The objective is to foster the creation of large corporations capable of competing globally by giving greater weight to innovation and competitiveness. Nevertheless, the institution stresses that fair market competition will remain protected."
-   },
-   "d": {
-    "fr": "Pour un investisseur en bourse, des règles de concentration plus souples augmentent les opportunités de rachat d'entreprises et peuvent faire monter les cours de bourse des cibles potentielles. En revanche, un marché trop concentré risque de réduire la concurrence et d'altérer la dynamique sectorielle sur le long terme.",
-    "en": "For stock market investors, relaxed merger regulations expand corporate acquisition opportunities and can boost stock prices of potential targets. However, excessive market concentration might weaken competition and negatively alter sector dynamics over time."
-   },
-   "v": [
-    [
-     "Fusion-acquisition",
-     "Merger and acquisition"
-    ],
-    [
-     "Droit de la concurrence",
-     "Antitrust law"
-    ],
-    [
-     "Concentration de marché",
-     "Market concentration"
-    ],
-    [
-     "Compétitivité",
-     "Competitiveness"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi l'assouplissement des règles de fusion peut-il aider les entreprises européennes à l'international ?",
-    "en": "Why can relaxing merger rules help European companies internationally?"
-   },
-   "r": {
-    "fr": "Cela permet aux sociétés de se regrouper pour atteindre une taille critique et combiner leurs budgets d'innovation afin d'affronter des géants étrangers.",
-    "en": "It enables companies to combine forces to reach critical mass and pool innovation budgets to compete against foreign giants."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-07-abandon-du-projet-de-fusion-entre-tesla-",
-   "src": "Le Figaro",
-   "date": "2026-12-07",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/tesla-et-spacex-annoncent-mettre-un-terme-a-leur-projet-de-fusion-20261207",
-   "t": {
-    "fr": "Abandon du projet de fusion entre Tesla et SpaceX",
-    "en": "Tesla and SpaceX abandon merger plans"
-   },
-   "s": {
-    "fr": "Tesla et SpaceX ont mis un terme à leurs négociations en vue d'un rapprochement d'entreprises entamé à l'automne. Les deux entités dirigées par Elon Musk ne sont pas parvenues à trouver un terrain d'entente sur l'évaluation financière de leurs structures. Cet arrêt constitue un revers stratégique pour le chef d'entreprise.",
-    "en": "Tesla and SpaceX have terminated merger talks that began in the autumn. The two entities led by Elon Musk failed to reach an agreement regarding corporate valuation. This cancellation represents a strategic setback for the entrepreneur."
-   },
-   "d": {
-    "fr": "La valorisation financière est le point central de toute transaction en bourse car elle fixe le prix relatif de chaque entreprise. Si les parties ne s'accordent pas sur la valeur réelle des actifs, la transaction échoue, ce qui génère souvent de la volatilité sur le cours de l'action publique.",
-    "en": "Corporate valuation is the core component of any stock transaction as it sets the relative worth of each entity. Disagreeing on asset valuation causes deal failure, often triggering stock price volatility for public companies."
-   },
-   "v": [
-    [
-     "Valorisation",
-     "Valuation"
-    ],
-    [
-     "Action publique",
-     "Public share"
-    ],
-    [
-     "Rapprochement d'entreprises",
-     "Corporate merger"
-    ],
-    [
-     "Volatilité",
-     "Volatility"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi la question de la valorisation empêche-t-elle fréquemment la concrétisation des fusions ?",
-    "en": "Why does corporate valuation frequently prevent merger transactions?"
-   },
-   "r": {
-    "fr": "Chaque partie cherche à faire estimer sa propre société au prix le plus élevé possible pour obtenir la meilleure part dans la nouvelle structure.",
-    "en": "Each entity seeks to maximize its own valuation to secure a larger ownership stake in the combined firm."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-07-accord-de-travail-chez-mercedes-benz-pou",
-   "src": "Le Monde",
-   "date": "2026-12-07",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/07/chez-mercedes-benz-le-syndicat-ig-metall-accepte-un-allongement-du-temps-de-travail-pour-garantir-le-maintien-des-usines_6819116_3234.html",
-   "t": {
-    "fr": "Accord de travail chez Mercedes-Benz pour préserver les sites de production",
-    "en": "Labor agreement at Mercedes-Benz to safeguard manufacturing plants"
-   },
-   "s": {
-    "fr": "Le syndicat IG Metall a validé l'ajout de 2,5 heures de travail hebdomadaires non rémunérées pour le personnel de Mercedes-Benz. En contrepartie, la direction promet d'éviter toute fermeture d'usine avant l'année 2032. Cet ajustement découle des tensions créées par la concurrence des constructeurs chinois.",
-    "en": "The IG Metall union accepted 2.5 additional unpaid weekly working hours for Mercedes-Benz employees. In exchange, management guaranteed no plant closures prior to 2032. This compromise follows heightened pressure from Chinese competitors."
-   },
-   "d": {
-    "fr": "En analyse financière, les coûts salariaux influencent directement la marge d'exploitation des industriels. Réduire le coût unitaire de fabrication permet à un constructeur d'améliorer sa productivité et de défendre ses marges sans augmenter ses prix de vente.",
-    "en": "In financial analysis, labor expenses directly impact an industrial company's operating margin. Reducing unit production costs enables a manufacturer to improve productivity and defend margins without raising sale prices."
-   },
-   "v": [
-    [
-     "Marge d'exploitation",
-     "Operating margin"
-    ],
-    [
-     "Productivité",
-     "Productivity"
-    ],
-    [
-     "Coût unitaire",
-     "Unit cost"
-    ],
-    [
-     "Compétitivité prix",
-     "Price competitiveness"
-    ]
-   ],
-   "q": {
-    "fr": "Comment un allongement du temps de travail sans hausse de salaire améliore-t-il la position d'une entreprise ?",
-    "en": "How does increasing work hours without wage increases improve a company's market position?"
-   },
-   "r": {
-    "fr": "Cela diminue les dépenses de main-d'œuvre par produit fabriqué, ce qui rend l'entreprise plus compétitive face à des rivaux pratiquant des coûts plus bas.",
-    "en": "It lowers labor expenses per unit produced, making the business more competitive against rivals operating with lower cost structures."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
-  "date": "2026-12-17",
-  "q": "Quel montant de dette Patrick Drahi annule-t-il en cédant l'opérateur Optimum à ses créanciers ?",
+  "date": "2026-12-21",
+  "q": "Pourquoi Stellantis a-t-il suspendu l'activité de plusieurs usines ?",
   "choices": [
-   "7 millions d'euros",
-   "1,9 milliard d'euros",
-   "17,9 milliards de dollars",
-   "20 000 euros"
+   "Pour moderniser ses outils",
+   "À cause d'une baisse des ventes",
+   "Suite à une grève générale",
+   "Pour changer de stratégie"
   ],
-  "a": 2,
-  "expl": "L'abandon d'Optimum s'effectue en échange d'une suppression de dette de 17,9 milliards de dollars. Ce choix financier modifie le périmètre du groupe de télécommunications.",
-  "src": "Le Figaro",
-  "url": "https://www.lefigaro.fr/flash-eco/optimum-communications-ex-altice-usa-trouve-un-accord-pour-reduire-sa-dette-de-pres-de-18-milliards-de-dollars-20261217"
+  "a": 1,
+  "expl": "Le constructeur fait face à une demande en recul, ce qui l'oblige à ajuster ses volumes de production. Cette baisse de la demande entraîne une réduction de l'activité industrielle.",
+  "src": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/automobile/on-devait-produire-100-000-vehicules-sur-l-annee-on-n-en-produira-que-70-000-les-salaries-d-usines-stellantis-mis-au-chomage-partiel-jusqu-en-janvier_8338430.html#xtor=RSS-3-%5Beconomie%5D"
  }
 }
