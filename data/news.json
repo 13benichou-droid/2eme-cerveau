@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-21T13:29:10.354Z",
+ "updated": "2026-12-22T12:56:35.850Z",
  "snap": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 222",
-    "c": "+0,83 %"
+    "v": "8 271",
+    "c": "+0,60 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 301",
-    "c": "+1,46 %"
+    "v": "7 349",
+    "c": "+0,66 %"
    },
    {
     "n": "Nasdaq",
-    "v": "24 888",
-    "c": "+1,92 %"
+    "v": "25 017",
+    "c": "+0,52 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "17,33",
-    "c": "−0,35 %"
+    "v": "17,69",
+    "c": "+4,06 %"
    },
    {
     "n": "Brent",
-    "v": "88,2 $",
-    "c": "−2,00 %"
-   },
-   {
-    "n": "Pétrole WTI",
-    "v": "81,2 $",
-    "c": "−0,10 %"
-   },
-   {
-    "n": "Or (once)",
-    "v": "3 661 $",
+    "v": "90,2 $",
     "c": "−0,46 %"
    },
    {
+    "n": "Pétrole WTI",
+    "v": "83,1 $",
+    "c": "+1,43 %"
+   },
+   {
+    "n": "Or (once)",
+    "v": "3 597 $",
+    "c": "−1,08 %"
+   },
+   {
     "n": "Bitcoin",
-    "v": "44 999 $",
-    "c": "−3,03 %"
+    "v": "45 197 $",
+    "c": "+0,47 %"
    },
    {
     "n": "US 10 ans",
-    "v": "4,98 %",
-    "c": "+0,01 pt"
+    "v": "5,01 %",
+    "c": "+0,03 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,071",
-    "c": "−0,21 %"
+    "v": "1,069",
+    "c": "+0,12 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-22-tensions-technologiques-les-etats-unis-r",
+   "src": "Le Monde",
+   "date": "2026-12-22",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
+   "t": {
+    "fr": "Tensions technologiques : les États-Unis restreignent les puces",
+    "en": "Tech tensions: US restricts chip exports"
+   },
+   "s": {
+    "fr": "Le Congrès américain a voté une loi limitant l'exportation de semi-conducteurs. Cette mesure vise à freiner les avancées de la Chine dans le domaine de l'intelligence artificielle.",
+    "en": "The US Congress passed a law limiting semiconductor exports. This measure aims to slow China's progress in the field of artificial intelligence."
+   },
+   "d": {
+    "fr": "En trading, les décisions politiques impactent directement le cours des entreprises technologiques. Une restriction commerciale peut faire chuter les actions des fabricants de puces dépendant du marché chinois.",
+    "en": "In trading, political decisions directly impact tech stock prices. Trade restrictions can cause a drop in shares for chip manufacturers dependent on the Chinese market."
+   },
+   "v": [
+    [
+     "semi-conducteurs",
+     "semiconductors"
+    ],
+    [
+     "exportations",
+     "exports"
+    ],
+    [
+     "cours de bourse",
+     "stock price"
+    ],
+    [
+     "restriction commerciale",
+     "trade restriction"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi les restrictions sur les puces affectent-elles les marchés ?",
+    "en": "Why do chip restrictions affect the markets?"
+   },
+   "r": {
+    "fr": "Car elles limitent les revenus des entreprises technologiques et créent des incertitudes géopolitiques.",
+    "en": "Because they limit tech companies' revenues and create geopolitical uncertainty."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-22-bollore-le-revers-financier-des-bus-elec",
+   "src": "Le Monde",
+   "date": "2026-12-22",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html",
+   "t": {
+    "fr": "Bolloré : le revers financier des bus électriques",
+    "en": "Bolloré: the financial setback of electric buses"
+   },
+   "s": {
+    "fr": "Le groupe Bolloré stoppe ses activités Bluebus et lance un plan social. Ces investissements massifs dans les batteries se sont soldés par une perte financière importante.",
+    "en": "The Bolloré group is stopping its Bluebus operations and launching a redundancy plan. These massive investments in batteries resulted in a significant financial loss."
+   },
+   "d": {
+    "fr": "Cela illustre le risque lié aux investissements en capital-risque. Même les grands groupes peuvent subir des pertes colossales si une technologie ne trouve pas son marché.",
+    "en": "This illustrates the risk associated with venture capital investments. Even large groups can suffer massive losses if a technology fails to find its market."
+   },
+   "v": [
+    [
+     "perte",
+     "loss"
+    ],
+    [
+     "investissement",
+     "investment"
+    ],
+    [
+     "plan social",
+     "redundancy plan"
+    ],
+    [
+     "capital-risque",
+     "venture capital"
+    ]
+   ],
+   "q": {
+    "fr": "Que nous apprend l'échec de Bolloré sur le risque ?",
+    "en": "What does the Bolloré failure teach us about risk?"
+   },
+   "r": {
+    "fr": "Qu'aucun investissement n'est garanti, peu importe la taille de l'entreprise.",
+    "en": "That no investment is guaranteed, regardless of the company's size."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-22-cyberattaques-bancaires-la-prudence-est-",
+   "src": "franceinfo",
+   "date": "2026-12-22",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-contre-des-banques-la-bce-conseille-de-conserver-de-l-argent-liquide-chez-soi_8339822.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Cyberattaques bancaires : la prudence est de mise",
+    "en": "Banking cyberattacks: caution is required"
+   },
+   "s": {
+    "fr": "Face à la multiplication des cyberattaques visant les banques, la BCE recommande de garder des liquidités chez soi. Cette mesure vise à protéger les épargnants en cas d'indisponibilité des systèmes.",
+    "en": "Given the rise in cyberattacks targeting banks, the ECB recommends keeping cash at home. This measure aims to protect savers in case of system outages."
+   },
+   "d": {
+    "fr": "La sécurité numérique est un facteur de risque systémique majeur pour le secteur financier. Une panne généralisée peut paralyser les transactions et affecter la confiance des investisseurs.",
+    "en": "Digital security is a major systemic risk factor for the financial sector. A widespread outage can paralyze transactions and affect investor confidence."
+   },
+   "v": [
+    [
+     "liquidités",
+     "cash"
+    ],
+    [
+     "cyberattaque",
+     "cyberattack"
+    ],
+    [
+     "risque systémique",
+     "systemic risk"
+    ],
+    [
+     "épargnants",
+     "savers"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est le risque principal pour les banques aujourd'hui ?",
+    "en": "What is the main risk for banks today?"
+   },
+   "r": {
+    "fr": "La vulnérabilité des systèmes informatiques face aux cyberattaques.",
+    "en": "The vulnerability of IT systems to cyberattacks."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-21-la-dette-francaise-sous-surveillance",
    "src": "Le Figaro",
@@ -1270,155 +1405,20 @@
     "en": "It is a one-time expense that secures permanent long-term payroll savings and improves future profit margins."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-08-transports-aeriens-prevision-d-une-forte",
-   "src": "Le Monde",
-   "date": "2026-12-08",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/08/le-lobby-du-transport-aerien-alerte-sur-la-grande-compression-des-marges-en-cours-dans-le-secteur_6819499_3234.html",
-   "t": {
-    "fr": "Transports aériens : prévision d'une forte baisse des profits face au choc énergétique",
-    "en": "Air Transport: Forecast of Steep Profit Decline Amid Energy Shock"
-   },
-   "s": {
-    "fr": "L'Association internationale du transport aérien anticipe un effondrement de 36 % des profits des compagnies pour l'année 2027. Cette dégradation marquée survient pourtant dans un contexte de croissance du nombre de passagers et des recettes. Le secteur souffre principalement des répercussions liées au choc énergétique.",
-    "en": "The International Air Transport Association projects a 36% collapse in airline profits for 2027. This sharp decline comes despite an increase in passenger numbers and revenues. The industry is primarily suffering from the repercussions of an energy shock."
-   },
-   "d": {
-    "fr": "Pour un apprenti trader, ce cas illustre qu'une hausse des ventes ne garantit pas une augmentation des bénéfices si les coûts d'exploitation explosent. Il est crucial d'étudier l'évolution des marges et l'impact des matières premières avant d'acheter une action.",
-    "en": "For a novice trader, this case illustrates that growing sales do not guarantee higher profits if operating costs explode. It is crucial to examine margin trends and raw material impacts before buying a stock."
-   },
-   "v": [
-    [
-     "Marge bénéficiaire",
-     "Profit margin"
-    ],
-    [
-     "Choc énergétique",
-     "Energy shock"
-    ],
-    [
-     "Chiffre d'affaires",
-     "Revenue"
-    ],
-    [
-     "Avertissement sur résultats",
-     "Profit warning"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi la rentabilité d'une entreprise peut-elle chuter alors que ses ventes augmentent ?",
-    "en": "Why can a company's profitability drop while its sales are increasing?"
-   },
-   "r": {
-    "fr": "Cela arrive quand les dépenses d'exploitation, comme le carburant, progressent beaucoup plus vite que les revenus tirés de la clientèle.",
-    "en": "This happens when operating expenses, such as fuel, rise much faster than customer revenue."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-08-energie-commande-gouvernementale-de-huit",
-   "src": "Le Monde",
-   "date": "2026-12-08",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
-   "t": {
-    "fr": "Énergie : commande gouvernementale de huit nouveaux réacteurs nucléaires EPR2",
-    "en": "Energy: Government Order for Eight New EPR2 Nuclear Reactors"
-   },
-   "s": {
-    "fr": "Le chef de l'État a demandé à l'entreprise EDF de procéder à la construction de huit réacteurs EPR2 supplémentaires, venant s'ajouter aux six réacteurs déjà prévus. Les emplacements retenus pour héberger ces chantiers sont Chinon, Nogent-sur-Seine, Le Blayais et Creys-Malville. Cette initiative entend donner une impulsion décisive à la relance du secteur énergétique national.",
-    "en": "The Head of State has requested EDF to build eight additional EPR2 reactors, on top of the six already planned. The chosen locations for these projects are Chinon, Nogent-sur-Seine, Le Blayais, and Creys-Malville. This initiative aims to give a decisive boost to the national energy sector restart."
-   },
-   "d": {
-    "fr": "Sur les marchés, la commande publique d'infrastructures majeures influence directement la valorisation des géants de l'énergie et du secteur industriel. De tels projets de long terme offrent de la visibilité aux investisseurs sur la santé financière des acteurs impliqués.",
-    "en": "In the markets, public procurement of major infrastructure directly influences the valuation of energy and industrial giants. Such long-term projects offer investors visibility into the financial health of the involved companies."
-   },
-   "v": [
-    [
-     "Dépenses d'investissement",
-     "Capital expenditure"
-    ],
-    [
-     "Secteur énergétique",
-     "Energy sector"
-    ],
-    [
-     "Marché de l'électricité",
-     "Electricity market"
-    ],
-    [
-     "Commande publique",
-     "Public procurement"
-    ]
-   ],
-   "q": {
-    "fr": "De quelle manière les grandes décisions d'investissement de l'État impactent-elles les actions du secteur énergétique ?",
-    "en": "How do major state investment decisions impact energy sector stocks?"
-   },
-   "r": {
-    "fr": "Elles garantissent des contrats d'envergure sur plusieurs décennies, ce qui tend à rassurer les investisseurs sur la solidité du carnet de commandes.",
-    "en": "They guarantee large-scale contracts over several decades, which tends to reassure investors about the strength of the order book."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-08-marches-financiers-nette-progression-des",
-   "src": "Le Figaro",
-   "date": "2026-12-08",
-   "url": "https://www.lefigaro.fr/conjoncture/une-aggravation-inedite-21-des-francais-ont-ete-victimes-d-une-arnaque-sur-un-placement-financier-en-2026-alerte-l-amf-20261208",
-   "t": {
-    "fr": "Marchés financiers : nette progression des escroqueries ciblant les épargnants en 2026",
-    "en": "Financial Markets: Sharp Rise in Scams Targeting Retail Investors in 2026"
-   },
-   "s": {
-    "fr": "Selon l'Autorité des marchés financiers, 21 % des Français affirment avoir été cibles ou victimes d'une arnaque financière au cours de l'année 2026. Cela représente une hausse annuelle de plus de 31 % du nombre de personnes touchées. Le gendarme boursier alerte sur cette détérioration inédite de la sécurité des investissements individuels.",
-    "en": "According to the Financial Markets Authority, 21% of French people report being targeted or victimized by a financial scam in 2026. This represents an annual increase of over 31% in affected individuals. The market regulator warns of an unprecedented deterioration in individual investment security."
-   },
-   "d": {
-    "fr": "Pour pratiquer le trading en toute sécurité, il est impératif de savoir détecter les arnaques et de se méfier des promesses de rendements irréalistes. Un débutant doit systématiquement contrôler le statut réglementaire de son courtier auprès des institutions de tutelle.",
-    "en": "To trade safely, it is essential to know how to spot scams and be wary of promises of unrealistic returns. A beginner must systematically check their broker's regulatory status with oversight bodies."
-   },
-   "v": [
-    [
-     "Régulateur financier",
-     "Financial regulator"
-    ],
-    [
-     "Escroquerie financière",
-     "Financial fraud"
-    ],
-    [
-     "Gestion du risque",
-     "Risk management"
-    ],
-    [
-     "Protection des épargnants",
-     "Investor protection"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi un investisseur doit-il s'assurer qu'un intermédiaire financier est contrôlé par le régulateur ?",
-    "en": "Why must an investor ensure a financial intermediary is regulated?"
-   },
-   "r": {
-    "fr": "Cela permet d'éviter les plateformes frauduleuses et de s'assurer que ses fonds sont déposés auprès d'établissements soumis à un cadre légal strict.",
-    "en": "This helps avoid fraudulent platforms and ensures funds are deposited with institutions subject to a strict legal framework."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
-  "date": "2026-12-21",
-  "q": "Pourquoi Stellantis a-t-il suspendu l'activité de plusieurs usines ?",
+  "date": "2026-12-22",
+  "q": "Quelle est la raison principale des nouvelles restrictions américaines sur les puces ?",
   "choices": [
-   "Pour moderniser ses outils",
-   "À cause d'une baisse des ventes",
-   "Suite à une grève générale",
-   "Pour changer de stratégie"
+   "Réduire les coûts de production",
+   "Freiner la Chine dans l'IA",
+   "Favoriser l'industrie européenne",
+   "Augmenter les taxes douanières"
   ],
   "a": 1,
-  "expl": "Le constructeur fait face à une demande en recul, ce qui l'oblige à ajuster ses volumes de production. Cette baisse de la demande entraîne une réduction de l'activité industrielle.",
-  "src": "franceinfo",
-  "url": "https://www.franceinfo.fr/economie/automobile/on-devait-produire-100-000-vehicules-sur-l-annee-on-n-en-produira-que-70-000-les-salaries-d-usines-stellantis-mis-au-chomage-partiel-jusqu-en-janvier_8338430.html#xtor=RSS-3-%5Beconomie%5D"
+  "expl": "La loi adoptée par le Congrès vise spécifiquement à limiter les capacités de la Chine dans la course mondiale à l'intelligence artificielle. Cela montre comment la géopolitique influence directement les décisions des entreprises technologiques.",
+  "src": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html"
  }
 }
