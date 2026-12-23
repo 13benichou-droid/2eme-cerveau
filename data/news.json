@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T12:56:35.850Z",
+ "updated": "2026-12-23T12:41:12.084Z",
  "snap": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 271",
-    "c": "+0,60 %"
+    "v": "8 354",
+    "c": "+1,62 %"
    },
    {
     "n": "S&P 500",
@@ -20,28 +20,28 @@
    },
    {
     "n": "VIX (peur)",
-    "v": "17,69",
-    "c": "+4,06 %"
+    "v": "17,19",
+    "c": "+1,12 %"
    },
    {
     "n": "Brent",
-    "v": "90,2 $",
-    "c": "−0,46 %"
+    "v": "89,0 $",
+    "c": "−5,26 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "83,1 $",
-    "c": "+1,43 %"
+    "v": "82,0 $",
+    "c": "−2,77 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 597 $",
-    "c": "−1,08 %"
+    "v": "3 617 $",
+    "c": "+0,27 %"
    },
    {
     "n": "Bitcoin",
-    "v": "45 197 $",
-    "c": "+0,47 %"
+    "v": "47 300 $",
+    "c": "−1,42 %"
    },
    {
     "n": "US 10 ans",
@@ -50,12 +50,147 @@
    },
    {
     "n": "EUR/USD",
-    "v": "1,069",
-    "c": "+0,12 %"
+    "v": "1,068",
+    "c": "−0,27 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-23-bilan-boursier-2026-gagnants-et-perdants",
+   "src": "Financial Times",
+   "date": "2026-12-23",
+   "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+   "t": {
+    "fr": "Bilan boursier 2026 : gagnants et perdants sur les marchés",
+    "en": "2026 Stock Market Review: Winners and Losers"
+   },
+   "s": {
+    "fr": "L'année 2026 a révélé de grands écarts de performance entre les secteurs boursiers. Les puces mémoires, les raffineurs américains ainsi que Moderna ont fortement progressé. En revanche, l'automobile et le luxe européen ont essuyé des difficultés importantes.",
+    "en": "The year 2026 highlighted major performance gaps across stock market sectors. Memory chips, US refiners, and Moderna advanced strongly. Conversely, European luxury and carmakers faced severe headwinds."
+   },
+   "d": {
+    "fr": "Ce phénomène illustre la rotation sectorielle, un processus où les investisseurs déplacent leurs capitaux vers les domaines les plus porteurs. En trading, savoir identifier ces mouvements permet de s'aligner sur les tendances majeures du marché.",
+    "en": "This phenomenon illustrates sector rotation, a process where investors shift capital toward the most promising industries. In trading, identifying these shifts helps align with major market trends."
+   },
+   "v": [
+    [
+     "Rotation sectorielle",
+     "Sector rotation"
+    ],
+    [
+     "Marché actions",
+     "Equity market"
+    ],
+    [
+     "Surperformance",
+     "Outperformance"
+    ],
+    [
+     "Action de croissance",
+     "Growth stock"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi un trader doit-il analyser la santé des différents secteurs boursiers ?",
+    "en": "Why should a trader analyze the health of different stock market sectors?"
+   },
+   "r": {
+    "fr": "Cela permet de repérer les secteurs leaders pour acheter les meilleures actions et éviter ou vendre les secteurs en déclin.",
+    "en": "It allows traders to pinpoint leading sectors to buy top stocks and avoid or short declining industries."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-23-petrole-prevision-de-baisse-des-cours-du",
+   "src": "Financial Times",
+   "date": "2026-12-23",
+   "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+   "t": {
+    "fr": "Pétrole : prévision de baisse des cours du brut pour 2027",
+    "en": "Oil Prices Forecasted to Fall in 2027"
+   },
+   "s": {
+    "fr": "Les grandes banques d'investissement anticipent un repli des prix du pétrole brut en 2027 grâce au retour des exportations provenant du Moyen-Orient. Malgré cette hausse de l'offre, les capacités mondiales de raffinage restent limitées.",
+    "en": "Major investment banks expect crude oil prices to drop in 2027 as Middle Eastern exports return to the market. Despite increased crude supply, global refining capacity remains constrained."
+   },
+   "d": {
+    "fr": "Sur le marché des matières premières, l'augmentation de l'offre disponible fait généralement chuter les cours spot. Les traders doivent cependant différencier le prix de la matière brute et les contraintes liées à son traitement.",
+    "en": "In commodity markets, an increase in available supply typically drives spot prices down. Traders must, however, distinguish between raw material prices and processing constraints."
+   },
+   "v": [
+    [
+     "Pétrole brut",
+     "Crude oil"
+    ],
+    [
+     "Capacité de raffinage",
+     "Refining capacity"
+    ],
+    [
+     "Matières premières",
+     "Commodities"
+    ],
+    [
+     "Offre et demande",
+     "Supply and demand"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est l'effet immédiat d'un afflux d'offre sur le prix d'un actif ?",
+    "en": "What is the immediate effect of a supply surge on an asset's price?"
+   },
+   "r": {
+    "fr": "Si la demande ne progresse pas aussi vite que l'offre, le prix de l'actif tend à diminuer sur le marché.",
+    "en": "If demand does not grow as fast as supply, the asset's market price tends to fall."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-23-placements-les-epargnants-delaissent-le-",
+   "src": "franceinfo",
+   "date": "2026-12-23",
+   "url": "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Placements : les épargnants délaissent le Livret A",
+    "en": "Investments: Savers Turn Away from Livret A"
+   },
+   "s": {
+    "fr": "Le Livret A a enregistré de nouvelles sorties de capitaux en novembre en raison d'un rendement jugé insuffisant. Proposant un taux de 1,7%, il subit la concurrence directe de l'assurance-vie qui offre une rémunération souvent plus élevée.",
+    "en": "The Livret A recorded further capital outflows in November due to yields perceived as uncompetitive. Offering a 1.7% rate, it suffers from direct competition with life insurance products yielding higher returns."
+   },
+   "d": {
+    "fr": "Les investisseurs déplacent leurs fonds là où le rendement est le plus avantageux à risque équivalent. Pour un trader, observer ces mouvements de taux permet de comprendre où s'orientent les flux d'argent globaux.",
+    "en": "Investors move capital toward higher returns for comparable risk levels. For a trader, tracking interest rate dynamics helps reveal where global capital flows are moving."
+   },
+   "v": [
+    [
+     "Rendement",
+     "Yield"
+    ],
+    [
+     "Taux d'intérêt",
+     "Interest rate"
+    ],
+    [
+     "Décollecte nette",
+     "Net outflow"
+    ],
+    [
+     "Réallocation d'actifs",
+     "Asset reallocation"
+    ]
+   ],
+   "q": {
+    "fr": "Comment la variation des taux d'intérêt modifie-t-elle le comportement des épargnants ?",
+    "en": "How do interest rate shifts change saver behavior?"
+   },
+   "r": {
+    "fr": "Les épargnants cherchent à maximiser leurs gains en quittant les produits à faible rendement pour des placements plus lucratifs.",
+    "en": "Savers aim to maximize earnings by moving away from low-yielding products toward more lucrative investments."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-22-tensions-technologiques-les-etats-unis-r",
    "src": "Le Monde",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "En regroupant les structures, l'entreprise réduit certains coûts fixes et gagne un pouvoir de négociation plus fort face à ses partenaires commercialaux.",
     "en": "By consolidating operations, the firm reduces fixed costs and gains stronger bargaining power with commercial partners."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-09-tencent-injecte-448-millions-d-euros-dan",
-   "src": "Le Figaro",
-   "date": "2026-12-09",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/jeu-video-ubisoft-annonce-un-investissement-de-448-millions-d-euros-du-groupe-chinois-tencent-20261209",
-   "t": {
-    "fr": "Tencent injecte 448 millions d'euros dans Ubisoft",
-    "en": "Tencent invests 448 million euros in Ubisoft"
-   },
-   "s": {
-    "fr": "Le géant chinois du jeu vidéo Tencent a décidé d'investir 448 millions d'euros dans Ubisoft. Cet apport intervient alors que l'éditeur français accuse une hausse de ses pertes financières sur son premier semestre, en dépit de bonnes ventes pour son dernier titre.",
-    "en": "Chinese video game giant Tencent has decided to invest 448 million euros in Ubisoft. This capital infusion comes as the French publisher reports deepening financial losses in its first half, despite strong sales for its latest game."
-   },
-   "d": {
-    "fr": "En trading, l'arrivée d'un investisseur majeur est un signal fort de soutien stratégique à long terme. Cependant, l'aggravation des pertes rappelle aux marchés que l'entreprise doit rapidement assainir ses finances.",
-    "en": "In trading, the entry of a major investor signals strong long-term strategic support. However, worsening operational losses remind markets that the company must quickly clean up its financials."
-   },
-   "v": [
-    [
-     "Injection de capital",
-     "Capital injection"
-    ],
-    [
-     "Pertes financières",
-     "Financial losses"
-    ],
-    [
-     "Exercice décalé",
-     "Non-calendar fiscal year"
-    ],
-    [
-     "Secteur du jeu vidéo",
-     "Gaming sector"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi un grand groupe investit-il dans une entreprise qui enregistre des pertes ?",
-    "en": "Why would a major corporation invest in a loss-making company?"
-   },
-   "r": {
-    "fr": "L'investisseur vise un partenariat stratégique et s'attend à ce que l'entreprise retrouve sa rentabilité future grâce à ses licences fortes.",
-    "en": "The investor seeks a strategic partnership, expecting the company to regain profitability through its valuable intellectual property."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-09-menace-sur-les-prets-immobiliers-a-taux-",
-   "src": "Le Figaro",
-   "date": "2026-12-09",
-   "url": "https://www.lefigaro.fr/conjoncture/credit-immobilier-les-prets-a-taux-fixe-vont-ils-bientot-disparaitre-en-france-20261209",
-   "t": {
-    "fr": "Menace sur les prêts immobiliers à taux fixe en France",
-    "en": "Threat to fixed-rate mortgages in France"
-   },
-   "s": {
-    "fr": "Le durcissement des réglementations bancaires en Europe augmente les frais supportés par le secteur bancaire. En réaction, les établissements financiers français préviennent qu'ils pourraient réviser leurs conditions d'octroi de crédits à taux fixe.",
-    "en": "Stricter European banking regulations are driving up operating costs for financial institutions. In response, French banks warn they might reconsider offering favorable fixed-rate mortgages."
-   },
-   "d": {
-    "fr": "Les décisions réglementaires impactent directement le coût du crédit et la rentabilité des banques cotées. Un resserrement des conditions de prêt peut freiner l'activité du secteur immobilier et peser sur les valeurs bancaires.",
-    "en": "Regulatory shifts directly impact credit costs and listed banks' profitability. Tightening lending terms can slow real estate activity and put pressure on banking stocks."
-   },
-   "v": [
-    [
-     "Prêt à taux fixe",
-     "Fixed-rate loan"
-    ],
-    [
-     "Réglementation bancaire",
-     "Banking regulation"
-    ],
-    [
-     "Conditions d'octroi",
-     "Lending conditions"
-    ],
-    [
-     "Crédit immobilier",
-     "Mortgage credit"
-    ]
-   ],
-   "q": {
-    "fr": "Quel risque court une banque lorsqu'elle prête à taux fixe pendant plusieurs décennies ?",
-    "en": "What risk does a bank take when lending at a fixed rate over several decades?"
-   },
-   "r": {
-    "fr": "Si les coûts d'emprunt de la banque augmentent plus tard, sa marge d'intérêt diminue car le taux appliqué aux clients ne varie pas.",
-    "en": "If the bank's own funding costs rise later on, its interest margin shrinks because the customer rate remains frozen."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-09-volkswagen-indemnise-les-departs-volonta",
-   "src": "Le Figaro",
-   "date": "2026-12-09",
-   "url": "https://www.lefigaro.fr/societes/automobile-volkswagen-va-verser-jusqu-a-50-000-euros-de-prime-pour-les-salaries-qui-acceptent-un-depart-volontaire-rapide-20261209",
-   "t": {
-    "fr": "Volkswagen indemnise les départs volontaires pour réduire ses coûts",
-    "en": "Volkswagen offers voluntary severance payouts to cut costs"
-   },
-   "s": {
-    "fr": "Volkswagen propose des primes de départ volontaire pouvant atteindre 50 000 euros aux salariés acceptant de quitter rapidement le groupe. Cette initiative vise à alléger la masse salariale pour regagner de la compétitivité face aux constructeurs chinois.",
-    "en": "Volkswagen is offering voluntary severance bonuses up to 50,000 euros for employees agreeing to leave quickly. This initiative aims to reduce payroll costs and regain competitiveness against Chinese rivals."
-   },
-   "d": {
-    "fr": "Pour les traders, les réductions de coûts sont souvent perçues positivement à terme car elles améliorent les marges. Néanmoins, le besoin de verser de grosses indemnités immédiates reflète de réelles difficultés face à la concurrence.",
-    "en": "Traders often view cost-cutting measures positively long-term as they boost margins. However, paying high upfront severance packages highlights serious underlying pressure from competitors."
-   },
-   "v": [
-    [
-     "Départ volontaire",
-     "Voluntary departure"
-    ],
-    [
-     "Masse salariale",
-     "Payroll expenses"
-    ],
-    [
-     "Compétitivité",
-     "Competitiveness"
-    ],
-    [
-     "Restructuration",
-     "Restructuring"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi dépenser de gros montants pour licencier si le but est de faire des économies ?",
-    "en": "Why spend large sums on severance payouts if the goal is saving money?"
-   },
-   "r": {
-    "fr": "C'est une dépense ponctuelle qui permet d'économiser durablement sur les salaires futurs et d'améliorer la rentabilité sur le long terme.",
-    "en": "It is a one-time expense that secures permanent long-term payroll savings and improves future profit margins."
    },
    "ia": "Gemini"
   }
