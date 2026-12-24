@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-23T12:41:12.084Z",
+ "updated": "2026-12-24T12:46:04.938Z",
  "snap": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 354",
-    "c": "+1,62 %"
+    "v": "8 386",
+    "c": "+0,36 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 349",
-    "c": "+0,66 %"
+    "v": "7 378",
+    "c": "+0,82 %"
    },
    {
     "n": "Nasdaq",
-    "v": "25 017",
-    "c": "+0,52 %"
+    "v": "25 029",
+    "c": "+1,14 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "17,19",
-    "c": "+1,12 %"
+    "v": "15,56",
+    "c": "−0,77 %"
    },
    {
     "n": "Brent",
-    "v": "89,0 $",
-    "c": "−5,26 %"
+    "v": "87,8 $",
+    "c": "−3,10 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "82,0 $",
-    "c": "−2,77 %"
+    "v": "80,6 $",
+    "c": "−0,85 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 617 $",
-    "c": "+0,27 %"
+    "v": "3 655 $",
+    "c": "+0,99 %"
    },
    {
     "n": "Bitcoin",
-    "v": "47 300 $",
-    "c": "−1,42 %"
+    "v": "48 415 $",
+    "c": "+3,01 %"
    },
    {
     "n": "US 10 ans",
-    "v": "5,01 %",
-    "c": "+0,03 pt"
+    "v": "5,03 %",
+    "c": "+0,02 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,068",
-    "c": "−0,27 %"
+    "v": "1,070",
+    "c": "−0,06 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-24-introduction-en-bourse-reussie-pour-carl",
+   "src": "Financial Times",
+   "date": "2026-12-24",
+   "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+   "t": {
+    "fr": "Introduction en bourse réussie pour Carlsberg en Inde",
+    "en": "Successful Stock Market Debut for Carlsberg in India"
+   },
+   "s": {
+    "fr": "La filiale indienne du brasseur Carlsberg a réalisé des débuts très remarqués à la bourse de Bombay suite à une levée de fonds proche de 400 millions de dollars. Le titre a fortement progressé dès sa première journée de cotation. Pernod ambitionne également de se développer en Inde par une cotation sur les marchés.",
+    "en": "The Indian subsidiary of brewer Carlsberg made a strong stock market debut in Mumbai after raising nearly $400 million. The stock rose sharply on its first trading day. Pernod also aims to grow in India through a market listing."
+   },
+   "d": {
+    "fr": "Une introduction en bourse permet à une entreprise de lever des capitaux pour financer sa croissance sur des marchés dynamiques. Pour un trader, l'envolée du cours lors du premier jour montre un fort engouement des investisseurs pour l'action.",
+    "en": "An initial public offering enables a company to raise capital to fund growth in dynamic markets. For a trader, a first-day price surge indicates strong investor enthusiasm for the stock."
+   },
+   "v": [
+    [
+     "Introduction en bourse",
+     "Initial Public Offering"
+    ],
+    [
+     "Action",
+     "Share"
+    ],
+    [
+     "Marché boursier",
+     "Stock market"
+    ],
+    [
+     "Levée de fonds",
+     "Capital raising"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est l'intérêt pour un groupe de coter une filiale locale sur un marché étranger ?",
+    "en": "What is the benefit for a group to list a local subsidiary on a foreign exchange?"
+   },
+   "r": {
+    "fr": "Cela permet d'attirer directement des investisseurs régionaux et de financer l'expansion locale.",
+    "en": "It helps attract regional investors directly and finance local expansion."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-24-proposition-majeure-de-rachat-pour-imper",
+   "src": "Le Figaro",
+   "date": "2026-12-24",
+   "url": "https://www.lefigaro.fr/societes/tabac-imperial-brands-derriere-les-gauloises-ouvre-la-porte-a-un-rachat-a-30-2-milliards-de-livres-par-altria-et-japan-tobacco-20261224",
+   "t": {
+    "fr": "Proposition majeure de rachat pour Imperial Brands",
+    "en": "Major Takeover Proposal for Imperial Brands"
+   },
+   "s": {
+    "fr": "Le conseil d'administration d'Imperial Brands est prêt à recommander une offre d'achat de 30,2 milliards de livres sterling si celle-ci devient ferme. Cette proposition de rachat est portée conjointement par Altria et Japan Tobacco.",
+    "en": "Imperial Brands' board of directors is ready to recommend a 30.2 billion pound takeover offer if it becomes binding. This acquisition proposal is jointly brought by Altria and Japan Tobacco."
+   },
+   "d": {
+    "fr": "L'annonce d'une offre d'achat fait souvent grimper le cours de l'entreprise visée vers le prix de rachat proposé. Les traders surveillent ces opérations de fusion-acquisition car elles créent une forte volatilité sur le titre.",
+    "en": "The announcement of a takeover bid often pushes the target company's share price up toward the offered buy-out price. Traders watch M&A deals closely as they generate high volatility on the stock."
+   },
+   "v": [
+    [
+     "Fusion-acquisition",
+     "Mergers and Acquisitions (M&A)"
+    ],
+    [
+     "Offre de rachat",
+     "Takeover bid"
+    ],
+    [
+     "Conseil d'administration",
+     "Board of directors"
+    ],
+    [
+     "Actionnaire",
+     "Shareholder"
+    ]
+   ],
+   "q": {
+    "fr": "Comment réagit habituellement le cours d'une société ciblée par une offre de rachat ?",
+    "en": "How does the stock price of a company targeted by a takeover bid usually react?"
+   },
+   "r": {
+    "fr": "Le cours monte généralement pour s'aligner sur la valeur proposée par les acheteurs.",
+    "en": "The stock price generally rises to align with the value proposed by the buyers."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-24-attaque-d-un-petrolier-au-large-des-cote",
+   "src": "Le Figaro",
+   "date": "2026-12-24",
+   "url": "https://www.lefigaro.fr/international/un-petrolier-frappe-par-un-projectile-d-origine-inconnue-pres-d-oman-de-multiples-victimes-signalees-20261224",
+   "t": {
+    "fr": "Attaque d'un pétrolier au large des côtes d'Oman",
+    "en": "Oil Tanker Attacked Off the Coast of Oman"
+   },
+   "s": {
+    "fr": "Un navire pétrolier au mouillage à 40 kilomètres des côtes d'Oman a été touché par un projectile d'origine inconnue. L'attaque du 24 décembre a provoqué plusieurs victimes selon l'agence maritime britannique UKMTO.",
+    "en": "An oil tanker anchored 40 kilometers off the coast of Oman was hit by an unidentified projectile. The December 24 attack caused multiple casualties according to the British maritime agency UKMTO."
+   },
+   "d": {
+    "fr": "Les tensions géopolitiques perturbant le transport de pétrole font craindre des ruptures d'approvisionnement en énergie. Ces événements entraînent souvent une hausse rapide des cours du pétrole brut sur les marchés des matières premières.",
+    "en": "Geopolitical tensions disrupting oil shipping fuel fears of energy supply disruptions. Such events frequently trigger a rapid surge in crude oil prices across commodity markets."
+   },
+   "v": [
+    [
+     "Pétrole brut",
+     "Crude oil"
+    ],
+    [
+     "Matières premières",
+     "Commodities"
+    ],
+    [
+     "Risque géopolitique",
+     "Geopolitical risk"
+    ],
+    [
+     "Offre et demande",
+     "Supply and demand"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi un incident maritime près des côtes pétrolières fait-il réagir les marchés de l'énergie ?",
+    "en": "Why does a maritime incident near oil coasts trigger reactions in energy markets?"
+   },
+   "r": {
+    "fr": "Parce qu'il menace les routes maritimes de livraison et risque d'avoir un impact sur la disponibilité du pétrole.",
+    "en": "Because it threatens shipping delivery routes and risks impacting global oil availability."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-23-bilan-boursier-2026-gagnants-et-perdants",
    "src": "Financial Times",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "Il signale une consommation et des investissements potentiellement plus faibles, ce qui pèse sur les profits des sociétés.",
     "en": "It signals potentially weaker consumption and investment, weighing on corporate profits."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-10-rebond-du-dollar-et-chute-des-marches-ap",
-   "src": "Financial Times",
-   "date": "2026-12-10",
-   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-   "t": {
-    "fr": "Rebond du dollar et chute des marchés après les annonces de la Fed",
-    "en": "Dollar Surges and Stocks Slide Following Fed Signals"
-   },
-   "s": {
-    "fr": "La Réserve fédérale américaine a laissé entendre que de nouvelles hausses des taux d'intérêt seraient nécessaires pour contrer une inflation élevée. Cette annonce a fait baisser les indices boursiers à Wall Street tout en renforçant la valeur du dollar.",
-    "en": "The US Federal Reserve indicated that further interest rate hikes will be required to fight persistent inflation. This statement pushed Wall Street equity indices down while driving up the value of the dollar."
-   },
-   "d": {
-    "fr": "Lorsque la banque centrale augmente ses taux, le coût de l'emprunt augmente pour les entreprises, ce qui réduit leurs perspectives de bénéfices et pèse sur les actions. En parallèle, des taux d'intérêt plus élevés rendent les placements en dollars plus attractifs pour les investisseurs internationaux.",
-    "en": "When the central bank raises rates, borrowing costs increase for companies, dampening profit expectations and hurting stock prices. At the same time, higher interest rates make dollar-denominated investments more appealing to global investors."
-   },
-   "v": [
-    [
-     "taux directeur",
-     "benchmark rate"
-    ],
-    [
-     "inflation",
-     "inflation"
-    ],
-    [
-     "indice boursier",
-     "stock index"
-    ],
-    [
-     "devise",
-     "currency"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi des taux d'intérêt plus élevés font-ils généralement baisser les cours de la bourse ?",
-    "en": "Why do higher interest rates generally cause stock prices to fall?"
-   },
-   "r": {
-    "fr": "Des taux élevés renchérissent le coût du crédit pour les entreprises et incitent les investisseurs à privilégier des placements moins risqués qui offrent désormais de meilleurs rendements.",
-    "en": "Higher rates increase borrowing costs for businesses and encourage investors to favor lower-risk assets that now offer better yields."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-10-alstom-decroche-un-contrat-majeur-a-l-ae",
-   "src": "Le Monde",
-   "date": "2026-12-10",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/alstom-en-remportant-le-contrat-des-liaisons-automatiques-de-l-aeroport-roissy-charles-de-gaulle-devient-operateur-de-transport-en-france_6820367_3234.html",
-   "t": {
-    "fr": "Alstom décroche un contrat majeur à l'aéroport de Roissy",
-    "en": "Alstom Secures Major Contract at Roissy Airport"
-   },
-   "s": {
-    "fr": "Le groupe ferroviaire Alstom a remporté un marché de 1,2 milliard d'euros pour fournir le matériel roulant et gérer les navettes automatiques à Roissy - Charles-de-Gaulle. Prévue de 2028 à 2032, cette mission marque l'entrée du groupe en tant qu'opérateur de transport sur le marché français.",
-    "en": "Rail company Alstom won a 1.2 billion euro contract to supply rolling stock and manage automated shuttles at Roissy - Charles-de-Gaulle. Running from 2028 to 2032, this deal marks the firm's debut as a transport operator in the French market."
-   },
-   "d": {
-    "fr": "Décrocher un contrat de grande ampleur offre une excellente visibilité financière sur le long terme, ce qui rassure souvent les marchés financiers. En devenant exploitant de réseau, l'entreprise se dote également de revenus réguliers en plus de ses ventes d'équipements.",
-    "en": "Winning a large-scale contract provides strong long-term financial visibility, which often reassures financial markets. By becoming an operator, the company also secures steady recurring revenue alongside its equipment sales."
-   },
-   "v": [
-    [
-     "matériel roulant",
-     "rolling stock"
-    ],
-    [
-     "opérateur de transport",
-     "transport operator"
-    ],
-    [
-     "contrat",
-     "contract"
-    ],
-    [
-     "marché financier",
-     "financial market"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est le bénéfice pour un constructeur ferroviaire d'assurer aussi l'exploitation des lignes ?",
-    "en": "What is the benefit for a train manufacturer to also operate transport lines?"
-   },
-   "r": {
-    "fr": "Cela lui permet de générer des flux de trésorerie prévisibles et continus sur plusieurs années, réduisant ainsi sa dépendance aux seules ventes de trains.",
-    "en": "It allows the firm to generate predictable and ongoing cash flows over multiple years, reducing reliance solely on train sales."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-10-le-groupe-belge-rossel-finalise-l-acquis",
-   "src": "Le Monde",
-   "date": "2026-12-10",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-belge-rossel-finalise-le-rachat-du-groupe-francais-sud-ouest_6820357_3234.html",
-   "t": {
-    "fr": "Le groupe belge Rossel finalise l'acquisition de Sud Ouest",
-    "en": "Belgian Group Rossel Finalizes Acquisition of Sud Ouest"
-   },
-   "s": {
-    "fr": "L'entreprise belge de médias Rossel a conclu le rachat du groupe français Sud Ouest. Le nouvel ensemble affiche un chiffre d'affaires de 400 millions d'euros et devient le troisième acteur de la presse régionale en France.",
-    "en": "Belgian media company Rossel has completed the acquisition of French group Sud Ouest. The newly formed entity reports revenue of 400 million euros, becoming the third-largest regional press publisher in France."
-   },
-   "d": {
-    "fr": "Les opérations de fusion-acquisition permettent aux entreprises de renforcer leur position concurrentielle et de réaliser des économies d'échelle. Pour les traders, le suivi de ces rachats permet d'identifier les consolidations sectorielles et leur impact sur le marché.",
-    "en": "Mergers and acquisitions enable companies to strengthen their competitive position and realize economies of scale. For traders, tracking acquisitions helps identify sector consolidation and its impact on the market."
-   },
-   "v": [
-    [
-     "fusion-acquisition",
-     "mergers and acquisitions"
-    ],
-    [
-     "chiffre d'affaires",
-     "revenue"
-    ],
-    [
-     "consolidation",
-     "consolidation"
-    ],
-    [
-     "économie d'échelle",
-     "economy of scale"
-    ]
-   ],
-   "q": {
-    "fr": "Comment la création d'un groupe plus grand peut-elle améliorer sa rentabilité ?",
-    "en": "How can creating a larger group improve profitability?"
-   },
-   "r": {
-    "fr": "En regroupant les structures, l'entreprise réduit certains coûts fixes et gagne un pouvoir de négociation plus fort face à ses partenaires commercialaux.",
-    "en": "By consolidating operations, the firm reduces fixed costs and gains stronger bargaining power with commercial partners."
    },
    "ia": "Gemini"
   }
