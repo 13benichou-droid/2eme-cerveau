@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-24T12:46:04.938Z",
+ "updated": "2026-12-25T12:34:36.546Z",
  "snap": {
   "date": "2026-12-24",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 386",
-    "c": "+0,36 %"
+    "v": "8 382",
+    "c": "+0,32 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 378",
-    "c": "+0,82 %"
+    "v": "7 431",
+    "c": "+0,71 %"
    },
    {
     "n": "Nasdaq",
-    "v": "25 029",
-    "c": "+1,14 %"
+    "v": "25 187",
+    "c": "+0,63 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "15,56",
-    "c": "−0,77 %"
+    "v": "14,82",
+    "c": "−5,48 %"
    },
    {
     "n": "Brent",
-    "v": "87,8 $",
-    "c": "−3,10 %"
+    "v": "90,8 $",
+    "c": "+0,17 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "80,6 $",
-    "c": "−0,85 %"
+    "v": "80,9 $",
+    "c": "−0,44 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 655 $",
-    "c": "+0,99 %"
+    "v": "3 647 $",
+    "c": "+0,78 %"
    },
    {
     "n": "Bitcoin",
-    "v": "48 415 $",
-    "c": "+3,01 %"
+    "v": "50 365 $",
+    "c": "+2,39 %"
    },
    {
     "n": "US 10 ans",
     "v": "5,03 %",
-    "c": "+0,02 pt"
+    "c": "+0,00 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,070",
-    "c": "−0,06 %"
+    "v": "1,072",
+    "c": "+0,39 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-25-petrole-benefices-historiques-pour-le-ne",
+   "src": "Le Monde",
+   "date": "2026-12-25",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+   "t": {
+    "fr": "Pétrole : bénéfices historiques pour le négoce face aux tensions géopolitiques",
+    "en": "Oil: Record Trading Profits Driven by Geopolitical Tensions"
+   },
+   "s": {
+    "fr": "Le blocus du détroit d'Ormuz et les conflits au Moyen-Orient ont fait s'envoler les prix du pétrole. Les grandes maisons de trading ont réalisé des profits exceptionnels, également portés par des opérations ciblées au Venezuela. Pendant ce temps, les automobilistes ont subi une hausse marquée des tarifs des carburants.",
+    "en": "The blockade of the Strait of Hormuz and Middle Eastern conflicts caused oil prices to surge. Major trading houses achieved record profits, further boosted by targeted deals in Venezuela. Meanwhile, drivers faced significantly higher fuel costs."
+   },
+   "d": {
+    "fr": "En période de crise géopolitique, les craintes de rupture d'approvisionnement créent de fortes variations sur le cours du brut. Les traders professionnels tirent parti de cette volatilité extrême pour enregistrer des gains importants via des opérations d'arbitrage.",
+    "en": "During geopolitical crises, fears of supply disruption cause sharp swings in crude oil prices. Professional traders capitalize on this extreme volatility to generate substantial gains through arbitrage operations."
+   },
+   "v": [
+    [
+     "Matières premières",
+     "Commodities"
+    ],
+    [
+     "Négoce de pétrole",
+     "Oil trading"
+    ],
+    [
+     "Choc d'offre",
+     "Supply shock"
+    ],
+    [
+     "Cours du brut",
+     "Crude oil prices"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi une crise géopolitique fait-elle souvent grimper les profits des négociants de pétrole ?",
+    "en": "Why does a geopolitical crisis often boost oil trading profits?"
+   },
+   "r": {
+    "fr": "Elle provoque une forte volatilité et des tensions sur les prix, offrant aux traders des opportunités de gains sur les écarts de cours.",
+    "en": "It triggers high volatility and price tensions, giving traders opportunities to profit from price spreads."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-25-obligations-americaines-l-inflation-pers",
+   "src": "Yahoo Finance",
+   "date": "2026-12-25",
+   "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+   "t": {
+    "fr": "Obligations américaines : l'inflation persistante bloque les rendements",
+    "en": "US Bonds: Sticky Inflation Keeps Yields Boxed In"
+   },
+   "s": {
+    "fr": "Les obligations souveraines américaines sont restées bloquées dans une fourchette étroite à la fin du mois de décembre 2026. Des données d'inflation PCE plus fortes que prévu renforcent la perspective de nouvelles hausses de taux par la Réserve fédérale en 2027. Cela maintient la pression sur le marché obligataire.",
+    "en": "US government bonds traded within a narrow range in late December 2026. Higher-than-expected PCE inflation data supported expectations of further Federal Reserve rate increases in 2027. This keeps constant pressure on the bond market."
+   },
+   "d": {
+    "fr": "Lorsque l'inflation ne baisse pas, la banque centrale maintient des taux d'intérêt élevés pour ralentir l'économie. Pour un trader, des taux directeurs plus élevés font baisser la valeur de marché des obligations existantes à taux fixe.",
+    "en": "When inflation stays high, the central bank maintains elevated interest rates to cool the economy. For a trader, higher policy rates drive down the market value of existing fixed-rate bonds."
+   },
+   "v": [
+    [
+     "Obligations d'État",
+     "Government bonds"
+    ],
+    [
+     "Banque centrale",
+     "Central bank"
+    ],
+    [
+     "Taux d'intérêt",
+     "Interest rates"
+    ],
+    [
+     "Inflation sous-jacente",
+     "Sticky inflation"
+    ]
+   ],
+   "q": {
+    "fr": "Comment réagit le prix des obligations existantes lorsque la banque centrale monte ses taux ?",
+    "en": "How do existing bond prices react when the central bank raises rates?"
+   },
+   "r": {
+    "fr": "Le prix des obligations existantes diminue afin d'aligner leur rendement sur les nouvelles obligations émanant du marché.",
+    "en": "Existing bond prices drop to align their overall yield with newly issued market bonds."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-24-lugano-et-le-bitcoin-virage-blockchain-m",
+   "src": "Le Monde",
+   "date": "2026-12-24",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
+   "t": {
+    "fr": "Lugano et le bitcoin : virage blockchain malgré les secousses du secteur",
+    "en": "Lugano and Bitcoin: Moving Toward Blockchain Amid Crypto Turmoil"
+   },
+   "s": {
+    "fr": "La ville de Lugano n'a pas réussi à généraliser l'utilisation quotidienne du bitcoin pour les paiements de tous les jours. Néanmoins, la municipalité a attiré plusieurs entreprises de la blockchain et créé une cryptomonnaie locale pour aider les commerçants. D'autres collectivités observent cette démarche avec intérêt.",
+    "en": "The city of Lugano struggled to make daily bitcoin payments mainstream among its population. However, the municipality attracted several blockchain companies and launched a local cryptocurrency to aid local shops. Other cities are watching this initiative closely."
+   },
+   "d": {
+    "fr": "Il faut bien séparer la spéculation sur une crypto-devise de l'usage réel de la technologie blockchain sous-jacente. Les investisseurs doivent analyser si un projet offre une véritable utilité économique ou s'il repose uniquement sur un phénomène de mode.",
+    "en": "Traders must distinguish speculation on a cryptocurrency from the actual utility of the underlying blockchain technology. Investors need to evaluate whether a project delivers real economic value or relies purely on market hype."
+   },
+   "v": [
+    [
+     "Actifs numériques",
+     "Digital assets"
+    ],
+    [
+     "Chaîne de blocs",
+     "Blockchain"
+    ],
+    [
+     "Cryptomonnaie",
+     "Cryptocurrency"
+    ],
+    [
+     "Adoption de masse",
+     "Mainstream adoption"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi l'adoption de la technologie blockchain peut-elle réussir même si l'usage du bitcoin stagne ?",
+    "en": "Why can blockchain adoption succeed even if bitcoin usage stalls?"
+   },
+   "r": {
+    "fr": "La blockchain permet de développer des applications concrètes et des jetons locaux indépendants de la volatilité spéculative du bitcoin.",
+    "en": "Blockchain enables real-world applications and local tokens independently of bitcoin's speculative volatility."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-24-introduction-en-bourse-reussie-pour-carl",
    "src": "Financial Times",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "La baisse de la demande diminue leur chiffre d'affaires, les obligeant à restructurer leurs équipes et à cibler des projets moins risqués.",
     "en": "Lower demand reduces their revenue, forcing them to restructure workforce numbers and target lower-risk projects."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-11-forex-recul-du-peso-argentin-par-rapport",
-   "src": "Le Figaro",
-   "date": "2026-12-11",
-   "url": "https://www.lefigaro.fr/conjoncture/milei-a-mis-son-pays-a-genoux-ce-que-revele-vraiment-la-depreciation-du-peso-argentin-brandie-par-clemence-guette-20261211",
-   "t": {
-    "fr": "Forex : Recul du peso argentin par rapport au dollar",
-    "en": "Forex: Decline of the Argentine peso against the dollar"
-   },
-   "s": {
-    "fr": "En l'espace de six mois, la valeur de la devise argentine a chuté d'environ 12 % face au dollar américain. Ce mouvement monétaire suscite des débats politiques intenses en France autour de l'efficacité des réformes économiques libérales. Les données financières permettent de mesurer concrètement l'évolution de la monnaie.",
-    "en": "Over a six-month period, the value of the Argentine currency dropped by nearly 12% against the US dollar. This monetary shift triggers intense political debates in France regarding the effectiveness of liberal economic reforms. Financial data allows for a concrete measurement of the currency's evolution."
-   },
-   "d": {
-    "fr": "Sur le marché des devises (Forex), un décrochage rapide d'une monnaie traduit souvent des incertitudes économiques ou une perte de confiance des investisseurs. Pour un trader débutant, ces variations brutales génèrent de la volatilité mais accroissent aussi fortement les risques d'exécution.",
-    "en": "In the foreign exchange market (Forex), a rapid currency drop often reflects economic uncertainty or a loss of investor confidence. For a novice trader, these sharp fluctuations create volatility while significantly increasing execution risk."
-   },
-   "v": [
-    [
-     "Taux de change",
-     "Exchange rate"
-    ],
-    [
-     "Dépréciation",
-     "Depreciation"
-    ],
-    [
-     "Marché des devises",
-     "Foreign exchange market"
-    ],
-    [
-     "Volatilité",
-     "Volatility"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi la baisse d'une monnaie nationale importe-t-elle aux investisseurs ?",
-    "en": "Why does the decline of a national currency matter to investors?"
-   },
-   "r": {
-    "fr": "Elle impacte le pouvoir d'achat international du pays concerné et crée des opportunités de spéculation sur la paire de devises.",
-    "en": "It impacts the country's international purchasing power and creates trading opportunities on the currency pair."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-11-medias-expansion-du-groupe-belge-rossel-",
-   "src": "Le Figaro",
-   "date": "2026-12-11",
-   "url": "https://www.lefigaro.fr/medias/avec-le-rachat-du-groupe-sud-ouest-le-belge-rossel-change-de-dimension-sur-le-marche-de-la-presse-20261211",
-   "t": {
-    "fr": "Médias : Expansion du groupe belge Rossel avec le rachat de Sud Ouest",
-    "en": "Media: Expansion of Belgian group Rossel with the takeover of Sud Ouest"
-   },
-   "s": {
-    "fr": "L'éditeur belge Rossel prend une nouvelle dimension en absorbant le groupe français Sud Ouest, juste après avoir acquis son concurrent IPM en Belgique. Ces opérations successives transforment la structure du marché de la presse régionale. Les acteurs historiques français se retrouvent ainsi directement bousculés.",
-    "en": "Belgian publisher Rossel reaches a new scale by absorbing the French group Sud Ouest, right after acquiring its competitor IPM in Belgium. These successive transactions transform the regional press market structure, directly disrupting established French players."
-   },
-   "d": {
-    "fr": "Les opérations de fusions-acquisitions permettent à une entreprise de consolider sa position ou de pénétrer de nouveaux marchés. Pour un investisseur en Bourse, l'annonce d'un rachat entraîne souvent une hausse rapide du cours de l'entreprise cible.",
-    "en": "Mergers and acquisitions allow a company to consolidate its market position or enter new geographies. For a stock market investor, a takeover announcement often drives a swift surge in the target company's share price."
-   },
-   "v": [
-    [
-     "Fusion-acquisition",
-     "Merger and acquisition"
-    ],
-    [
-     "Part de marché",
-     "Market share"
-    ],
-    [
-     "Consolidation",
-     "Consolidation"
-    ],
-    [
-     "Prime de contrôle",
-     "Control premium"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est l'objectif principal d'un rachat d'entreprise pour un groupe ?",
-    "en": "What is the main goal of a company acquisition for a group?"
-   },
-   "r": {
-    "fr": "Gagner des parts de marché rapidement et réaliser des économies d'échelle.",
-    "en": "Quickly gain market share and achieve economies of scale."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-11-macroeconomie-revision-a-la-baisse-de-la",
-   "src": "Le Figaro",
-   "date": "2026-12-11",
-   "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211",
-   "t": {
-    "fr": "Macroéconomie : Révision à la baisse de la croissance française pour 2027",
-    "en": "Macroeconomics: Downward revision of French growth forecasts for 2027"
-   },
-   "s": {
-    "fr": "Le ministère de l'Économie precise ses estimations relatives aux taux d'intérêt, à l'énergie et à l'inflation pour l'année 2027. Les autorités ont abaissé leur perspective de progression du produit intérieur brut de 1 % à 0,5 %. Ces données chiffrées traduisent un ralentissement anticipé de l'activité.",
-    "en": "The Ministry of Economy has detailed its estimates regarding interest rates, energy, and inflation for 2027. Authorities cut their gross domestic product growth outlook from 1% down to 0.5%. These figures reflect an anticipated slowdown in economic activity."
-   },
-   "d": {
-    "fr": "Les perspectives de croissance macroéconomique sont décisives car elles orientent les décisions de politique monétaire et l'humeur générale des marchés. Si la croissance faiblit, les anticipations de bénéfices des entreprises cotées risquent d'être révisées à la baisse.",
-    "en": "Macroeconomic growth outlooks are crucial because they drive monetary policy decisions and overall market sentiment. If growth slows, earnings expectations for listed companies may be revised downward."
-   },
-   "v": [
-    [
-     "Produit intérieur brut",
-     "Gross domestic product"
-    ],
-    [
-     "Prévision économique",
-     "Economic forecast"
-    ],
-    [
-     "Taux d'intérêt",
-     "Interest rate"
-    ],
-    [
-     "Inflation",
-     "Inflation"
-    ]
-   ],
-   "q": {
-    "fr": "Comment un chiffre de croissance plus faible peut-il impacter les actions ?",
-    "en": "How can a lower growth figure impact stocks?"
-   },
-   "r": {
-    "fr": "Il signale une consommation et des investissements potentiellement plus faibles, ce qui pèse sur les profits des sociétés.",
-    "en": "It signals potentially weaker consumption and investment, weighing on corporate profits."
    },
    "ia": "Gemini"
   }
