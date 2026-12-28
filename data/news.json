@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-25T12:34:36.546Z",
+ "updated": "2026-12-28T14:48:15.567Z",
  "snap": {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 382",
-    "c": "+0,32 %"
+    "v": "8 396",
+    "c": "+0,16 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 431",
-    "c": "+0,71 %"
+    "v": "7 386",
+    "c": "−0,60 %"
    },
    {
     "n": "Nasdaq",
-    "v": "25 187",
-    "c": "+0,63 %"
+    "v": "24 922",
+    "c": "−1,05 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "14,82",
-    "c": "−5,48 %"
+    "v": "16,76",
+    "c": "+13,09 %"
    },
    {
     "n": "Brent",
-    "v": "90,8 $",
-    "c": "+0,17 %"
+    "v": "88,3 $",
+    "c": "−2,81 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "80,9 $",
-    "c": "−0,44 %"
+    "v": "80,5 $",
+    "c": "−0,52 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 647 $",
-    "c": "+0,78 %"
+    "v": "3 599 $",
+    "c": "−1,30 %"
    },
    {
     "n": "Bitcoin",
-    "v": "50 365 $",
-    "c": "+2,39 %"
+    "v": "48 387 $",
+    "c": "−1,73 %"
    },
    {
     "n": "US 10 ans",
-    "v": "5,03 %",
-    "c": "+0,00 pt"
+    "v": "5,02 %",
+    "c": "−0,01 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,072",
-    "c": "+0,39 %"
+    "v": "1,067",
+    "c": "+0,00 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-28-prudence-des-marches-boursiers-apres-les",
+   "src": "Le Figaro",
+   "date": "2026-12-28",
+   "url": "https://www.lefigaro.fr/conjoncture/les-bourses-mondiales-prudentes-ce-lundi-apres-les-frappes-americaines-a-cuba-20261228",
+   "t": {
+    "fr": "Prudence des marchés boursiers après les frappes à Cuba",
+    "en": "Stock Market Caution Following Military Strikes in Cuba"
+   },
+   "s": {
+    "fr": "Les bourses mondiales font preuve d'une grande prudence suite aux frappes américaines menées à Cuba. À Wall Street, les contrats à terme indiquent une ouverture en repli, affectant le Nasdaq, le S&P 500 ainsi que le Dow Jones.",
+    "en": "Global stock markets are displaying significant caution after US strikes in Cuba. On Wall Street, futures contracts point to a lower opening, impacting the Nasdaq, S&P 500, and Dow Jones."
+   },
+   "d": {
+    "fr": "Lorsque des tensions géopolitiques apparaissent, les investisseurs cherchent à limiter leurs risques, ce qui fait reculer la valeur des actions. Suivre les contrats à terme permet aux traders d'anticiper l'orientation du marché avant la séance officielle.",
+    "en": "When geopolitical tensions arise, investors seek to limit their exposure to risk, driving stock prices down. Monitoring futures contracts allows traders to anticipate market direction before the official trading session begins."
+   },
+   "v": [
+    [
+     "Contrats à terme",
+     "Futures contracts"
+    ],
+    [
+     "Indice boursier",
+     "Stock index"
+    ],
+    [
+     "Ouverture en baisse",
+     "Lower opening"
+    ],
+    [
+     "Aversion au risque",
+     "Risk aversion"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi les traders surveillent-ils les contrats à terme avant l'ouverture de la Bourse ?",
+    "en": "Why do traders monitor futures contracts before the market opens?"
+   },
+   "r": {
+    "fr": "Ils permettent d'avoir une indication précise du sentiment des investisseurs et de la tendance probable des prix avant le début officiel des échanges.",
+    "en": "They provide a clear indication of investor sentiment and the likely price trend before official trading begins."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-28-toyota-et-nissan-envisagent-un-rapproche",
+   "src": "franceinfo",
+   "date": "2026-12-28",
+   "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Toyota et Nissan envisagent un rapprochement face à la Chine",
+    "en": "Toyota and Nissan Consider Partnership to Counter Chinese Competition"
+   },
+   "s": {
+    "fr": "Afin d'améliorer leur compétitivité face aux constructeurs chinois, Toyota et Nissan étudient la possibilité de nouer un partenariat industriel. Bien que cette alliance ne soit pas officiellement confirmée, elle attire l'attention des investisseurs.",
+    "en": "To boost their competitiveness against Chinese automakers, Toyota and Nissan are exploring an industrial partnership. Although the alliance has not been officially confirmed, it has caught investors' attention."
+   },
+   "d": {
+    "fr": "Pour résister à une concurrence agressive, des entreprises rivales peuvent unir leurs forces afin de réduire leurs coûts globaux. Ce genre d'annonce est surveillé de près par les traders car une meilleure rentabilité peut faire grimper le cours de leurs actions.",
+    "en": "To withstand aggressive competition, rival companies may join forces to reduce overall costs. Traders closely monitor such announcements because improved profitability can drive up stock prices."
+   },
+   "v": [
+    [
+     "Partenariat industriel",
+     "Industrial partnership"
+    ],
+    [
+     "Compétitivité",
+     "Competitiveness"
+    ],
+    [
+     "Constructeurs automobiles",
+     "Automakers"
+    ],
+    [
+     "Rapprochement d'entreprises",
+     "Corporate merger/alliance"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est l'intérêt économique pour deux concurrents de réaliser un partenariat industriel ?",
+    "en": "What is the economic advantage for two competitors to enter an industrial partnership?"
+   },
+   "r": {
+    "fr": "Cela leur permet de partager des ressources et de réduire leurs coûts de production afin d'être plus performants face à la concurrence.",
+    "en": "It enables them to share resources and cut production costs in order to perform better against market competition."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-28-l-union-europeenne-s-apprete-a-interdire",
+   "src": "Le Monde",
+   "date": "2026-12-28",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+   "t": {
+    "fr": "L'Union européenne s'apprête à interdire le GNL russe",
+    "en": "European Union Prepares to Ban Russian LNG"
+   },
+   "s": {
+    "fr": "Dès le 1er janvier, l'Union européenne stoppera l'importation de gaz naturel liquéfié venant de Russie. Cet embargo va réorienter les livraisons de gaz russe vers le marché asiatique et risque de créer des tensions sur le marché mondial.",
+    "en": "Starting January 1st, the European Union will halt imports of liquefied natural gas from Russia. This embargo will redirect Russian gas shipments to Asia and risks creating tensions in the global market."
+   },
+   "d": {
+    "fr": "Une interdiction commerciale modifie brutalement l'équilibre entre l'offre et la demande sur les matières premières. Pour un trader, ces mouvements entraînent une forte volatilité des prix de l'énergie à l'échelle internationale.",
+    "en": "A trade ban abruptly alters the balance of supply and demand for commodities. For a trader, these shifts generate high volatility in energy prices worldwide."
+   },
+   "v": [
+    [
+     "Gaz naturel liquéfié (GNL)",
+     "Liquefied natural gas (LNG)"
+    ],
+    [
+     "Embargo",
+     "Embargo"
+    ],
+    [
+     "Marché énergétique",
+     "Energy market"
+    ],
+    [
+     "Matières premières",
+     "Commodities"
+    ]
+   ],
+   "q": {
+    "fr": "Quelle est la conséquence directe de l'embargo européen sur le parcours des navires de gaz russe ?",
+    "en": "What is the direct consequence of the European embargo on the route of Russian gas shipments?"
+   },
+   "r": {
+    "fr": "Les cargaisons de gaz russe ne pouvant plus aller en Europe sont réacheminées vers les pays d'Asie.",
+    "en": "Russian gas cargoes that can no longer enter Europe are being redirected to Asian countries."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-25-petrole-benefices-historiques-pour-le-ne",
    "src": "Le Monde",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "Des crédits chers réduisent le pouvoir d'achat des acheteurs, qui refusent de payer cher des biens nécessitant d'importants travaux de rénovation.",
     "en": "Expensive mortgages reduce buyer purchasing power, making them unwilling to pay high prices for properties requiring costly renovations."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-14-la-banque-centrale-europeenne-devoile-le",
-   "src": "Le Figaro",
-   "date": "2026-12-14",
-   "url": "https://www.lefigaro.fr/conjoncture/des-fleuves-et-des-oiseaux-decouvrez-les-visages-des-prochains-billets-en-euros-devoiles-ce-lundi-par-la-bce-20261214",
-   "t": {
-    "fr": "La Banque centrale européenne dévoile le thème des prochains billets en euros",
-    "en": "The European Central Bank unveils the theme for upcoming euro banknotes"
-   },
-   "s": {
-    "fr": "La Banque centrale européenne a sélectionné le thème des fleuves et des oiseaux pour la nouvelle série de billets en euros. Ce choix fait suite à une large consultation citoyenne menée à travers l'Europe. La mise en circulation de ces nouvelles coupures est prévue pour le début des années 2030.",
-    "en": "The European Central Bank has chosen the theme of rivers and birds for the new series of euro banknotes. This decision follows a broad public consultation conducted across Europe. The issuance of these new notes is scheduled for the early 2030s."
-   },
-   "d": {
-    "fr": "Pour un trader sur le marché des devises, le design des billets ne modifie pas directement les cours du change. Cependant, ces évolutions illustrent la cohésion institutionnelle et la continuité de la zone euro à long terme.",
-    "en": "For a forex trader, banknote design does not directly affect exchange rates. However, these updates illustrate the long-term institutional cohesion and continuity of the eurozone."
-   },
-   "v": [
-    [
-     "Banque centrale",
-     "Central bank"
-    ],
-    [
-     "Devise",
-     "Currency"
-    ],
-    [
-     "Masse monétaire",
-     "Money supply"
-    ],
-    [
-     "Zone euro",
-     "Eurozone"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi les décisions de la Banque centrale européenne influencent-elles la valeur de l'euro ?",
-    "en": "Why do European Central Bank decisions influence the value of the euro?"
-   },
-   "r": {
-    "fr": "Elles fixent les règles de la politique monétaire qui orientent la confiance des investisseurs et l'attractivité de la monnaie unique.",
-    "en": "They establish monetary policy rules that guide investor confidence and the attractiveness of the single currency."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-14-engie-cede-une-part-de-sa-filiale-de-sto",
-   "src": "Le Figaro",
-   "date": "2026-12-14",
-   "url": "https://www.lefigaro.fr/societes/moins-de-gaz-plus-d-electricite-engie-poursuit-sa-strategie-de-cessions-pour-se-desendetter-et-reequilibrer-son-portefeuille-20261214",
-   "t": {
-    "fr": "Engie cède une part de sa filiale de stockage de gaz pour se désendetter",
-    "en": "Engie sells a stake in its gas storage subsidiary to lower debt"
-   },
-   "s": {
-    "fr": "Le groupe Engie vend 30 % des actions de sa filiale Storengy à la Caisse des dépôts. L'opération repose sur une valorisation globale d'entreprise de 4,9 milliards d'euros. Cette démarche vise à réduire la dette du groupe tout en réorientant ses activités vers l'électricité.",
-    "en": "The Engie group is selling a 30% stake in its subsidiary Storengy to the Caisse des dépôts. The deal is based on a total enterprise value of 4.9 billion euros. This move aims to reduce group debt while shifting focus toward electricity."
-   },
-   "d": {
-    "fr": "Vendre des actifs permet à une entreprise de lever des capitaux frais sans émettre de nouvelles actions. En bourse, le désendettement est souvent perçu comme un signe de consolidation du bilan d'un groupe.",
-    "en": "Selling assets allows a company to raise fresh capital without issuing new shares. On stock markets, debt reduction is often seen as a strengthening of a group's balance sheet."
-   },
-   "v": [
-    [
-     "Cession d'actifs",
-     "Asset divestment"
-    ],
-    [
-     "Désendettement",
-     "Deleveraging"
-    ],
-    [
-     "Valeur d'entreprise",
-     "Enterprise value"
-    ],
-    [
-     "Portefeuille d'actifs",
-     "Asset portfolio"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est l'objectif principal d'une entreprise qui cède une partie de ses activités ?",
-    "en": "What is the primary goal of a company divesting part of its operations?"
-   },
-   "r": {
-    "fr": "Cela lui permet de récupérer des fonds pour rembourser ses dettes ou financer des projets stratégiques plus rentables.",
-    "en": "It allows the firm to generate funds to pay down debt or finance more profitable strategic projects."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-14-crise-de-la-construction-nexity-annonce-",
-   "src": "franceinfo",
-   "date": "2026-12-14",
-   "url": "https://www.franceinfo.fr/economie/immobilier/le-promoteur-immobilier-nexity-va-supprimer-475-postes-face-a-la-crise-de-la-construction_8329320.html#xtor=RSS-3-%5Beconomie%5D",
-   "t": {
-    "fr": "Crise de la construction : Nexity annonce des suppressions d'emplois",
-    "en": "Construction crisis: Nexity announces job cuts"
-   },
-   "s": {
-    "fr": "Le groupe immobilier Nexity prévoit la suppression de 475 postes pour faire face aux difficultés du secteur de la construction. L'entreprise souhaite se recentrer sur sa marque principale et privilégier des opérations moins gourmandes en fonds propres.",
-    "en": "Real estate group Nexity plans to cut 475 jobs to address ongoing difficulties in the construction sector. The company intends to refocus on its core brand and prioritize projects requiring less equity capital."
-   },
-   "d": {
-    "fr": "Lorsqu'un secteur traverse une crise, les entreprises cherchent à réduire leurs coûts fixes pour préserver leurs marges. Les investisseurs étudient ces restructurations pour mesurer la capacité de résistance financière de la firme.",
-    "en": "When a sector faces a downturn, companies seek to reduce fixed costs to protect their margins. Investors evaluate these restructurings to gauge the firm's financial resilience."
-   },
-   "v": [
-    [
-     "Promoteur immobilier",
-     "Real estate developer"
-    ],
-    [
-     "Restructuration",
-     "Restructuring"
-    ],
-    [
-     "Fonds propres",
-     "Equity capital"
-    ],
-    [
-     "Réduction de coûts",
-     "Cost reduction"
-    ]
-   ],
-   "q": {
-    "fr": "Comment un ralentissement du secteur immobilier impacte-t-il les entreprises de construction ?",
-    "en": "How does a real estate slowdown impact construction companies?"
-   },
-   "r": {
-    "fr": "La baisse de la demande diminue leur chiffre d'affaires, les obligeant à restructurer leurs équipes et à cibler des projets moins risqués.",
-    "en": "Lower demand reduces their revenue, forcing them to restructure workforce numbers and target lower-risk projects."
    },
    "ia": "Gemini"
   }
