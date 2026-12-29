@@ -1,61 +1,196 @@
 {
- "updated": "2026-12-28T14:48:15.567Z",
+ "updated": "2026-12-29T13:58:41.404Z",
  "snap": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 396",
-    "c": "+0,16 %"
+    "v": "8 389",
+    "c": "−0,14 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 386",
-    "c": "−0,60 %"
+    "v": "7 419",
+    "c": "−0,16 %"
    },
    {
     "n": "Nasdaq",
-    "v": "24 922",
-    "c": "−1,05 %"
+    "v": "25 091",
+    "c": "−0,38 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "16,76",
-    "c": "+13,09 %"
+    "v": "15,79",
+    "c": "+2,33 %"
    },
    {
     "n": "Brent",
-    "v": "88,3 $",
-    "c": "−2,81 %"
+    "v": "87,9 $",
+    "c": "−2,51 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "80,5 $",
-    "c": "−0,52 %"
+    "v": "79,8 $",
+    "c": "−0,09 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 599 $",
-    "c": "−1,30 %"
+    "v": "3 605 $",
+    "c": "+0,05 %"
    },
    {
     "n": "Bitcoin",
-    "v": "48 387 $",
-    "c": "−1,73 %"
+    "v": "48 281 $",
+    "c": "−1,40 %"
    },
    {
     "n": "US 10 ans",
-    "v": "5,02 %",
-    "c": "−0,01 pt"
+    "v": "5,06 %",
+    "c": "+0,03 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,067",
-    "c": "+0,00 %"
+    "v": "1,068",
+    "c": "−0,20 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-29-fonds-indiciels-cotes-attention-aux-frai",
+   "src": "Le Monde",
+   "date": "2026-12-29",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/29/etf-comment-investir-sans-frais-de-courtage_6826191_1657007.html",
+   "t": {
+    "fr": "Fonds indiciels cotés : attention aux frais cachés",
+    "en": "Exchange-Traded Funds: Watch Out for Hidden Costs"
+   },
+   "s": {
+    "fr": "Des courtiers numériques mettent en avant des transactions d'ETF sans commission d'achat pour attirer de nouveaux épargnants. Néanmoins, les conditions d'application varient grandement d'un intermédiaire à l'autre et la gratuité n'est pas absolue.",
+    "en": "Digital brokers promote commission-free index fund purchases to attract new investors. However, terms and conditions differ significantly between platforms, and investing is not always completely free."
+   },
+   "d": {
+    "fr": "En trading, les frais de transaction peuvent grignoter vos gains à long terme si vous ne les anticipez pas. Un débutant doit toujours éplucher la grille tarifaire pour repérer d'éventuels coûts annexes dissimulés derrière un argument commercial.",
+    "en": "In trading, transaction fees can eat into your long-term profits if you ignore them. Beginners should always review the fee schedule to spot extra costs hidden behind promotional zero-fee offers."
+   },
+   "v": [
+    [
+     "frais de courtage",
+     "brokerage fees"
+    ],
+    [
+     "courtier en ligne",
+     "online broker"
+    ],
+    [
+     "fonds indiciel coté",
+     "exchange-traded fund"
+    ],
+    [
+     "ordre d'achat",
+     "buy order"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi un courtier met-il en place des opérations sans commission d'achat ?",
+    "en": "Why would a broker introduce zero-commission buying orders?"
+   },
+   "r": {
+    "fr": "Il utilise cet argument publicitaire pour séduire de la clientèle, tout en appliquant des conditions qui limitent la gratuité totale.",
+    "en": "It uses this marketing hook to bring in customers, while maintaining rules that limit full zero-fee trading."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-29-energie-bond-de-4-des-prix-du-gaz-en-jan",
+   "src": "franceinfo",
+   "date": "2026-12-29",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/prix-du-gaz-une-hausse-de-4-attendue-au-1er-janvier-avant-un-possible-repit_8348318.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Énergie : bond de 4% des prix du gaz en janvier",
+    "en": "Energy: 4% Spike in Natural Gas Prices Ahead in January"
+   },
+   "s": {
+    "fr": "Une hausse tarifaire de 4% sur le gaz est prévue dès le début du mois de janvier 2027. Cependant, des températures hivernales relativement clémentes pourraient bientôt permettre aux prix de repartir vers le bas.",
+    "en": "A 4% rise in gas tariffs is projected for the start of January 2027. However, relatively mild winter temperatures could soon allow prices to reverse and decline."
+   },
+   "d": {
+    "fr": "Le marché des matières premières énergétiques réagit très vite à la météo qui modifie directement la demande en chauffage. Quand le climat s'adoucit, la baisse de consommation crée une pression baissière sur les cours du combustible.",
+    "en": "The energy commodity market responds immediately to weather changes that dictate heating fuel demand. Mild weather lowers consumption, creating downward pressure on energy market prices."
+   },
+   "v": [
+    [
+     "matière première",
+     "commodity"
+    ],
+    [
+     "offre et demande",
+     "supply and demand"
+    ],
+    [
+     "tendance baissière",
+     "downtrend"
+    ],
+    [
+     "prix de marché",
+     "market price"
+    ]
+   ],
+   "q": {
+    "fr": "Quel élément naturel pourrait provoquer une décrue du tarif du gaz ?",
+    "en": "Which environmental factor could prompt a drop in natural gas prices?"
+   },
+   "r": {
+    "fr": "Un hiver clément réduit la demande de chauffage et favorise un repli des cours.",
+    "en": "A mild winter limits heating demand and encourages prices to retreat."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-29-l-industrie-allemande-bousculee-par-peki",
+   "src": "Le Monde",
+   "date": "2026-12-29",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+   "t": {
+    "fr": "L'industrie allemande bousculée par Pékin en 2026",
+    "en": "German Industry Shaken by Chinese Competition in 2026"
+   },
+   "s": {
+    "fr": "Sous les assauts industriels des groupes chinois, l'Allemagne a dû repenser ses principes fondateurs en matière de libre-échange et de finances publiques au cours de l'année 2026. Cette rivalité accrue a poussé le pays à engager quatre virages décisifs pour restructurer son économie.",
+    "en": "Facing industrial pressure from Chinese rivals, Germany had to rethink its core beliefs on free trade and public debt throughout 2026. This growing rivalry prompted the nation to undertake four decisive strategic shifts to overhaul its economy."
+   },
+   "d": {
+    "fr": "Suivre la macroéconomie aide un trader à comprendre comment les grandes puissances industrielles défendent leurs marchés clés. Lorsqu'un leader exportateur perd sa suprématie, cela modifie les perspectives des actions manufacturières et la politique budgétaire du pays.",
+    "en": "Tracking macroeconomics helps a trader understand how major industrial powers protect their key sectors. When an export leader loses dominance, it alters outlooks for manufacturing stocks and national fiscal policy."
+   },
+   "v": [
+    [
+     "libre-échange",
+     "free trade"
+    ],
+    [
+     "dette publique",
+     "public debt"
+    ],
+    [
+     "exportations",
+     "exports"
+    ],
+    [
+     "intervention étatique",
+     "state intervention"
+    ]
+   ],
+   "q": {
+    "fr": "Quelle menace extérieure a bouleversé la politique économique allemande en 2026 ?",
+    "en": "Which external threat disrupted German economic policy in 2026?"
+   },
+   "r": {
+    "fr": "La pression concurrentielle de la Chine visant directement les bastions industriels de l'Allemagne.",
+    "en": "Competitive pressure from China targeting Germany's traditional industrial sectors."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-28-prudence-des-marches-boursiers-apres-les",
    "src": "Le Figaro",
@@ -1270,155 +1405,20 @@
     "en": "It slows down construction activity and lowers loan distribution by financial institutions."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-16-politique-monetaire-de-nouvelles-hausses",
-   "src": "Yahoo Finance",
-   "date": "2026-12-16",
-   "url": "https://www.fool.com/investing/2026/12/15/the-federal-reserve-keeps-hiking-interest-rates-will-it-crash-the-stock-market/?.tsrc=rss",
-   "t": {
-    "fr": "Politique monétaire : de nouvelles hausses de taux envisagées par la Fed",
-    "en": "Monetary Policy: Further Rate Hikes Considered by the Fed"
-   },
-   "s": {
-    "fr": "La Réserve fédérale américaine pourrait décider de deux augmentations supplémentaires de ses taux d'intérêt au cours de l'année 2027. Cette trajectoire soulève des inquiétudes quant aux risques de décrochage pour les marchés boursiers. Les investisseurs suivent de près ces arbitrages de la banque centrale.",
-    "en": "The US Federal Reserve could decide on two additional interest rate increases during 2027. This trajectory raises concerns regarding potential pullbacks in the stock markets. Investors are closely monitoring these central bank decisions."
-   },
-   "d": {
-    "fr": "Pour un débutant en trading, il faut retenir que des taux d'intérêt élevés renchérissent le coût des emprunts pour les entreprises et diminuent leurs bénéfices futurs. Cela pousse souvent les investisseurs à vendre leurs actions pour privilégier des placements moins risqués.",
-    "en": "For a beginner trader, remember that high interest rates increase borrowing costs for companies and reduce future profits. This often leads investors to sell stocks in favor of less risky investments."
-   },
-   "v": [
-    [
-     "Taux d'intérêt",
-     "Interest rate"
-    ],
-    [
-     "Réserve fédérale",
-     "Federal Reserve"
-    ],
-    [
-     "Marché boursier",
-     "Stock market"
-    ],
-    [
-     "Banque centrale",
-     "Central bank"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi une hausse des taux par la banque centrale handicape-t-elle les actions ?",
-    "en": "Why does a central bank rate hike harm stocks?"
-   },
-   "r": {
-    "fr": "Des taux plus élevés alourdissent la dette des entreprises et réduisent les dépenses des ménages, ce qui pèse sur la rentabilité des sociétés cotées.",
-    "en": "Higher rates increase corporate debt costs and reduce consumer spending, which weighs on listed companies' profitability."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-15-automobile-accord-reglementaire-pour-le-",
-   "src": "Le Monde",
-   "date": "2026-12-15",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html",
-   "t": {
-    "fr": "Automobile : accord réglementaire pour le système de conduite de Tesla",
-    "en": "Automotive: Regulatory Approval for Tesla's Driving System"
-   },
-   "s": {
-    "fr": "Le comité technique des véhicules à moteur a validé le dispositif de conduite assistée développé par le constructeur Tesla. La mesure sera officiellement publiée en janvier 2027 pour permettre son activation dans plusieurs pays dont la France. L'utilisation reste toutefois conditionnée à l'attention constante du conducteur.",
-    "en": "The motor vehicle technical committee approved the driver assistance system developed by manufacturer Tesla. The decision will be officially published in January 2027, allowing its activation in several countries including France. Use remains conditional on constant driver alertness."
-   },
-   "d": {
-    "fr": "L'accès à de nouveaux marchés réglementés constitue un catalyseur potentiel de croissance pour la valeur des actions d'un groupe technologique. Un trader analyse ces autorisations légales pour anticiper les ventes futures d'options ou d'équipements innovants.",
-    "en": "Access to newly regulated markets serves as a potential growth catalyst for a tech company's stock price. A trader analyzes these legal authorizations to anticipate future sales of innovative options or equipment."
-   },
-   "v": [
-    [
-     "Homologation",
-     "Regulatory approval"
-    ],
-    [
-     "Secteur automobile",
-     "Automotive sector"
-    ],
-    [
-     "Perspectives de croissance",
-     "Growth prospects"
-    ],
-    [
-     "Valorisation boursière",
-     "Market valuation"
-    ]
-   ],
-   "q": {
-    "fr": "Quel impact l'autorisation d'une technologie a-t-elle sur la perception des investisseurs ?",
-    "en": "What impact does technology authorization have on investor perception?"
-   },
-   "r": {
-    "fr": "Elle lève des incertitudes juridiques et permet de commercialiser de nouvelles fonctions payantes, renforçant le potentiel financier de l'entreprise.",
-    "en": "It removes legal uncertainty and enables the monetization of new features, boosting the company's financial potential."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-15-immobilier-fort-repli-des-prix-pour-les-",
-   "src": "Le Figaro",
-   "date": "2026-12-15",
-   "url": "https://www.lefigaro.fr/economie/les-francais-n-en-veulent-plus-declassees-les-passoires-thermiques-voient-leur-prix-plonger-20261215",
-   "t": {
-    "fr": "Immobilier : fort repli des prix pour les logements à faible efficacité énergétique",
-    "en": "Real Estate: Steep Price Drop for Energy-Inefficient Homes"
-   },
-   "s": {
-    "fr": "Dans un marché immobilier ralenti par des taux de crédit sur 20 ans supérieurs à 4 %, les habitations très énergivores subissent une baisse marquée de leur valeur. Les acquéreurs boudent ces biens mal notés sur le plan environnemental. La décote appliquée à ces passoires thermiques s'accentue au fil des mois.",
-    "en": "In a real estate market slowed down by 20-year mortgage rates above 4%, energy-inefficient properties face a sharp decline in value. Buyers are shunning poorly rated properties. The price discount on these inefficient homes deepens over time."
-   },
-   "d": {
-    "fr": "En trading, l'analyse des tendances sectorielles permet de repérer quels actifs souffrent d'un changement de dynamique environnementale ou financière. La hausse des taux combinée aux contraintes écologiques modifie directement la rentabilité des investissements immobiliers.",
-    "en": "In trading, analyzing sector trends helps identify which assets suffer from shifts in environmental or financial dynamics. Rising interest rates combined with green standards directly alter real estate investment returns."
-   },
-   "v": [
-    [
-     "Taux de crédit",
-     "Mortgage rate"
-    ],
-    [
-     "Marché immobilier",
-     "Real estate market"
-    ],
-    [
-     "Dépréciation d'actif",
-     "Asset impairment"
-    ],
-    [
-     "Décote",
-     "Price discount"
-    ]
-   ],
-   "q": {
-    "fr": "Comment la combinaison de taux élevés et d'exigences écologiques affecte-t-elle le marché ?",
-    "en": "How does the combination of high interest rates and green standards affect the market?"
-   },
-   "r": {
-    "fr": "Des crédits chers réduisent le pouvoir d'achat des acheteurs, qui refusent de payer cher des biens nécessitant d'importants travaux de rénovation.",
-    "en": "Expensive mortgages reduce buyer purchasing power, making them unwilling to pay high prices for properties requiring costly renovations."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
-  "date": "2026-12-22",
-  "q": "Quelle est la raison principale des nouvelles restrictions américaines sur les puces ?",
+  "date": "2026-12-29",
+  "q": "Quelle progression des tarifs du gaz est anticipée pour le 1er janvier 2027 ?",
   "choices": [
-   "Réduire les coûts de production",
-   "Freiner la Chine dans l'IA",
-   "Favoriser l'industrie européenne",
-   "Augmenter les taxes douanières"
+   "1,9%",
+   "2,5%",
+   "4%",
+   "8%"
   ],
-  "a": 1,
-  "expl": "La loi adoptée par le Congrès vise spécifiquement à limiter les capacités de la Chine dans la course mondiale à l'intelligence artificielle. Cela montre comment la géopolitique influence directement les décisions des entreprises technologiques.",
-  "src": "Le Monde",
-  "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html"
+  "a": 2,
+  "expl": "Les prévisions annoncent un renchérissement du gaz de 4% au premier jour de l'année 2027. La météo tempérée de l'hiver pourrait toutefois calmer cette poussée dans un second temps.",
+  "src": "franceinfo",
+  "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/prix-du-gaz-une-hausse-de-4-attendue-au-1er-janvier-avant-un-possible-repit_8348318.html#xtor=RSS-3-%5Beconomie%5D"
  }
 }
