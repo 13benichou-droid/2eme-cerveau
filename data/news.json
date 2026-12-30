@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-29T13:58:41.404Z",
+ "updated": "2026-12-30T13:07:58.484Z",
  "snap": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 389",
-    "c": "−0,14 %"
+    "v": "8 397",
+    "c": "+0,01 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 419",
-    "c": "−0,16 %"
+    "v": "7 393",
+    "c": "−0,34 %"
    },
    {
     "n": "Nasdaq",
-    "v": "25 091",
-    "c": "−0,38 %"
+    "v": "24 936",
+    "c": "−0,61 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "15,79",
-    "c": "+2,33 %"
+    "v": "15,53",
+    "c": "−0,13 %"
    },
    {
     "n": "Brent",
-    "v": "87,9 $",
-    "c": "−2,51 %"
+    "v": "85,2 $",
+    "c": "−4,72 %"
    },
    {
     "n": "Pétrole WTI",
-    "v": "79,8 $",
-    "c": "−0,09 %"
+    "v": "76,8 $",
+    "c": "−2,71 %"
    },
    {
     "n": "Or (once)",
-    "v": "3 605 $",
-    "c": "+0,05 %"
+    "v": "3 539 $",
+    "c": "−0,70 %"
    },
    {
     "n": "Bitcoin",
-    "v": "48 281 $",
-    "c": "−1,40 %"
+    "v": "48 578 $",
+    "c": "+1,14 %"
    },
    {
     "n": "US 10 ans",
@@ -50,12 +50,147 @@
    },
    {
     "n": "EUR/USD",
-    "v": "1,068",
-    "c": "−0,20 %"
+    "v": "1,060",
+    "c": "−0,71 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-30-kering-la-bourde-du-dirigeant-fait-chute",
+   "src": "Le Figaro",
+   "date": "2026-12-30",
+   "url": "https://www.lefigaro.fr/societes/on-traite-comme-des-vaches-kering-dans-la-tourmente-apres-les-propos-de-son-directeur-general-sur-ses-clients-20261230",
+   "t": {
+    "fr": "Kering : la bourde du dirigeant fait chuter le titre",
+    "en": "Kering: Executive blunder sends stock sliding"
+   },
+   "s": {
+    "fr": "Une vidéo diffusée sur les réseaux sociaux montre le directeur général de Kering se moquer de ses clients les plus importants. Cet incident a immédiatement provoqué un recul de la valeur de l'action en bourse, bien que le groupe affirme que les propos ont été extraits de leur contexte.",
+    "en": "A video leaked on social media shows Kering's chief executive poking fun at the group's biggest clients. This incident immediately triggered a drop in the company's share price, despite management claiming the comments were taken out of context."
+   },
+   "d": {
+    "fr": "En trading, les réactions des investisseurs ne dépendent pas seulement des chiffres financiers, mais aussi de la réputation de l'entreprise. Un dérapage public touchant les dirigeants peut entraîner une vente rapide d'actions à court terme.",
+    "en": "In trading, investor reactions depend not only on financial metrics but also on corporate reputation. A public relations misstep by executives can trigger swift short-term stock sell-offs."
+   },
+   "v": [
+    [
+     "Cours de l'action",
+     "Share price"
+    ],
+    [
+     "Assemblée générale",
+     "Shareholders' meeting"
+    ],
+    [
+     "Risque de réputation",
+     "Reputational risk"
+    ],
+    [
+     "Volatilité",
+     "Volatility"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi une simple vidéo peut-elle impacter le prix d'une action ?",
+    "en": "Why can a simple video impact a stock price?"
+   },
+   "r": {
+    "fr": "Parce qu'elle nuit à la confiance des investisseurs et des clients, ce qui fait craindre une baisse des ventes futures.",
+    "en": "Because it damages investor and customer trust, raising fears of lower future sales."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-30-bitcoin-inquietudes-technologiques-et-ba",
+   "src": "Financial Times",
+   "date": "2026-12-30",
+   "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
+   "t": {
+    "fr": "Bitcoin : inquiétudes technologiques et baisse des cours",
+    "en": "Bitcoin: Technological fears drive price decline"
+   },
+   "s": {
+    "fr": "Le Bitcoin connaît sa pire année depuis la chute de la plateforme FTX. Les investisseurs redoutent que les avancées dans le calcul quantique et l'intelligence artificielle puissent fragiliser le système de sécurité des portefeuilles.",
+    "en": "Bitcoin is heading for its worst year since the collapse of the FTX platform. Investors fear that breakthroughs in quantum computing and artificial intelligence could compromise wallet security."
+   },
+   "d": {
+    "fr": "La valeur d'une cryptomonnaie repose grandement sur la confiance des utilisateurs dans son protocole de sécurité. Si des craintes émergent quant au piratage potentiel des clés cryptographiques, la pression vendeuse s'intensifie.",
+    "en": "A cryptocurrency's value relies heavily on user confidence in its security protocol. If fears arise regarding potential cryptographic key hacks, selling pressure builds up rapidly."
+   },
+   "v": [
+    [
+     "Cryptomonnaie",
+     "Cryptocurrency"
+    ],
+    [
+     "Chiffrement",
+     "Encryption"
+    ],
+    [
+     "Portefeuille virtuel",
+     "Crypto wallet"
+    ],
+    [
+     "Informatique quantique",
+     "Quantum computing"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est le lien entre l'évolution technologique et la valeur du Bitcoin ?",
+    "en": "What is the link between technological advances and Bitcoin's value?"
+   },
+   "r": {
+    "fr": "Si la technologie menace le chiffrement du réseau, la sécurité perçue diminue, poussant les détenteurs à vendre leurs actifs.",
+    "en": "If technology threatens network encryption, perceived security declines, prompting holders to sell their assets."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-30-reglementation-ue-entree-en-vigueur-de-l",
+   "src": "Le Figaro",
+   "date": "2026-12-30",
+   "url": "https://www.lefigaro.fr/sciences/cafe-cacao-palme-la-loi-anti-deforestation-de-l-union-europeenne-entre-en-vigueur-20261230",
+   "t": {
+    "fr": "Réglementation UE : entrée en vigueur de la loi anti-déforestation",
+    "en": "EU Regulation: Anti-deforestation law comes into force"
+   },
+   "s": {
+    "fr": "La loi européenne interdisant la vente de matières premières issues de zones déboisées s'applique désormais aux grandes sociétés. Elle concerne notamment le café, le cacao et l'huile de palme provenant de terrains défrichés après 2020.",
+    "en": "European legislation banning the sale of commodities sourced from deforested land is now active for large companies. It targets items such as coffee, cocoa, and palm oil harvested on land cleared after 2020."
+   },
+   "d": {
+    "fr": "Les réglementations environnementales modifient directement les coûts d'approvisionnement des entreprises et les flux d'échange des matières premières. Un trader doit surveiller ces règles car elles peuvent créer des tensions sur l'offre de certains produits.",
+    "en": "Environmental regulations directly alter corporate supply costs and commodity trade flows. Traders must monitor these rules as they can induce supply bottlenecks for specific goods."
+   },
+   "v": [
+    [
+     "Matières premières",
+     "Commodities"
+    ],
+    [
+     "Chaîne d'approvisionnement",
+     "Supply chain"
+    ],
+    [
+     "Réglementation",
+     "Regulation"
+    ],
+    [
+     "Choc d'offre",
+     "Supply shock"
+    ]
+   ],
+   "q": {
+    "fr": "Comment cette loi peut-elle affecter le cours des matières premières ?",
+    "en": "How can this law affect commodity prices?"
+   },
+   "r": {
+    "fr": "En restreignant l'accès aux marchés pour certains producteurs, la quantité disponible diminue, ce qui peut pousser les prix à la hausse.",
+    "en": "By restricting market access for certain producers, the available supply drops, which can push prices up."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-29-fonds-indiciels-cotes-attention-aux-frai",
    "src": "Le Monde",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "Cela montre que le marché financièrement valorise davantage les perspectives d'avenir de cette entreprise face à sa rivale.",
     "en": "It shows that financial markets assign a higher combined valuation to that company's future prospects relative to its competitor."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-16-matieres-premieres-l-envolee-prevue-de-l",
-   "src": "Le Figaro",
-   "date": "2026-12-16",
-   "url": "https://www.lefigaro.fr/societes/nucleaire-le-plan-d-orano-pour-securiser-ses-approvisionnements-en-uranium-20261216",
-   "t": {
-    "fr": "Matières premières : l'envolée prévue de la demande mondiale d'uranium",
-    "en": "Commodities: Projected Surge in Global Uranium Demand"
-   },
-   "s": {
-    "fr": "Avec le renouveau du secteur nucléaire au niveau mondial, la consommation d'uranium s'apprête à augmenter fortement d'ici 2040. Les besoins annuels devraient ainsi passer de 60 000 tonnes actuellement à une fourchette comprise entre 100 000 et 150 000 tonnes.",
-    "en": "With the global resurgence of the nuclear sector, uranium consumption is set to increase sharply by 2040. Annual requirements are expected to grow from the current 60,000 tonnes to between 100,000 and 150,000 tonnes."
-   },
-   "d": {
-    "fr": "Pour un investisseur, anticiper une hausse durable de la demande sur une matière première permet d'identifier des tensions potentielles sur l'offre. Cela remet en avant l'importance stratégique de la sécurisation des approvisionnements pour les acteurs de l'énergie.",
-    "en": "For an investor, anticipating a lasting demand surge in a commodity helps identify potential supply pressures. This highlights the strategic importance of securing supply lines for energy players."
-   },
-   "v": [
-    [
-     "Matière première",
-     "Commodity"
-    ],
-    [
-     "Offre et demande",
-     "Supply and demand"
-    ],
-    [
-     "Approvisionnement",
-     "Supply chain"
-    ],
-    [
-     "Secteur énergétique",
-     "Energy sector"
-    ]
-   ],
-   "q": {
-    "fr": "Quel est l'effet d'une hausse de la demande de matière première sur les entreprises qui la produisent ?",
-    "en": "How does an increase in demand for a commodity affect the companies producing it?"
-   },
-   "r": {
-    "fr": "Cela peut stimuler leurs revenus et valoriser leurs actions si elles parviennent à produire suffisamment.",
-    "en": "It can boost their revenues and increase their stock value if they can supply enough volume."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-16-aviation-spicejet-en-detresse-financiere",
-   "src": "Le Monde",
-   "date": "2026-12-16",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/16/en-inde-les-deboires-de-la-compagnie-low-cost-spicejet-revelent-la-vulnerabilite-du-secteur-aerien_6822195_3234.html",
-   "t": {
-    "fr": "Aviation : SpiceJet en détresse financière malgré la croissance du secteur indien",
-    "en": "Aviation: SpiceJet in Financial Distress Despite Indian Market Growth"
-   },
-   "s": {
-    "fr": "En Inde, la compagnie aérienne à bas coût SpiceJet souffre d'un manque de trésorerie et d'un endettement lourd qui menacent son avenir. Cette situation est un paradoxe alors même que le trafic aérien de passagers a plus que doublé dans le pays en dix ans.",
-    "en": "In India, low-cost airline SpiceJet suffers from cash shortages and heavy debt threatening its future. This creates a paradox given that domestic passenger traffic has more than doubled over the past decade."
-   },
-   "d": {
-    "fr": "Un marché globalement en forte expansion ne garantit pas le succès de chaque entreprise qui y opère. En trading, il faut toujours examiner la santé financière et la dette d'une société, au-delà du potentiel de son secteur.",
-    "en": "A rapidly growing overall market does not guarantee the success of every company operating within it. In trading, one must always analyze a firm's cash position and debt load beyond just its industry trends."
-   },
-   "v": [
-    [
-     "Trésorerie",
-     "Cash flow"
-    ],
-    [
-     "Endettement",
-     "Indebtedness"
-    ],
-    [
-     "Compagnie à bas coût",
-     "Low-cost carrier"
-    ],
-    [
-     "Faillite",
-     "Bankruptcy"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi la hausse du nombre de passagers n'a-t-elle pas sauvé la compagnie SpiceJet ?",
-    "en": "Why didn't the increase in passenger numbers save SpiceJet?"
-   },
-   "r": {
-    "fr": "Parce qu'une mauvaise gestion de la dette et des liquidités peut annuler les profits générés par l'augmentation de la clientèle.",
-    "en": "Because poor debt and cash management can erase profits generated by a growing customer base."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-16-immobilier-nette-chute-des-ventes-dans-l",
-   "src": "franceinfo",
-   "date": "2026-12-16",
-   "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D",
-   "t": {
-    "fr": "Immobilier : nette chute des ventes dans le secteur du logement neuf",
-    "en": "Real Estate: Sharp Drop in New Housing Sales"
-   },
-   "s": {
-    "fr": "Bien que la France connaisse un manque de logements, les transactions portant sur des appartements neufs connaissent un net repli de plus de 20 % en trois mois. Les acteurs de la promotion immobilière s'inquiètent d'un blocage important des acheteurs.",
-    "en": "Although France faces a housing shortage, new apartment transactions have dropped by over 20% in three months. Real estate developers are concerned about a severe pullback from buyers."
-   },
-   "d": {
-    "fr": "La baisse des ventes immobilières impacte directement les promoteurs ainsi que les banques qui accordent des crédits. Ce type de contraction signale souvent un durcissement de l'accès au financement ou un ralentissement économique.",
-    "en": "A fall in property sales directly hits developers as well as banks issuing mortgages. Such a contraction often signals tighter credit conditions or a broader economic slowdown."
-   },
-   "v": [
-    [
-     "Promoteur immobilier",
-     "Property developer"
-    ],
-    [
-     "Transaction",
-     "Transaction"
-    ],
-    [
-     "Crédit immobilier",
-     "Mortgage"
-    ],
-    [
-     "Marché immobilier",
-     "Real estate market"
-    ]
-   ],
-   "q": {
-    "fr": "En quoi l'effondrement des ventes de logements neufs affecte-t-il l'économie globale ?",
-    "en": "How does a slump in new housing sales affect the broader economy?"
-   },
-   "r": {
-    "fr": "Il ralentit l'activité du bâtiment et fait baisser la distribution de prêts par les institutions financières.",
-    "en": "It slows down construction activity and lowers loan distribution by financial institutions."
    },
    "ia": "Gemini"
   }
