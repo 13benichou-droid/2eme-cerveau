@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-30T13:07:58.484Z",
+ "updated": "2026-12-31T13:27:34.131Z",
  "snap": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
    {
     "n": "CAC 40",
-    "v": "8 397",
-    "c": "+0,01 %"
+    "v": "8 378",
+    "c": "−0,32 %"
    },
    {
     "n": "S&P 500",
-    "v": "7 393",
-    "c": "−0,34 %"
+    "v": "7 331",
+    "c": "−0,84 %"
    },
    {
     "n": "Nasdaq",
-    "v": "24 936",
-    "c": "−0,61 %"
+    "v": "24 730",
+    "c": "−0,83 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "15,53",
-    "c": "−0,13 %"
+    "v": "18,03",
+    "c": "+7,19 %"
    },
    {
     "n": "Brent",
@@ -40,22 +40,157 @@
    },
    {
     "n": "Bitcoin",
-    "v": "48 578 $",
-    "c": "+1,14 %"
+    "v": "50 842 $",
+    "c": "+1,81 %"
    },
    {
     "n": "US 10 ans",
     "v": "5,06 %",
-    "c": "+0,03 pt"
+    "c": "−0,01 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,060",
-    "c": "−0,71 %"
+    "v": "1,058",
+    "c": "−0,47 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2026-12-31-flambee-du-petrole-face-aux-tensions-geo",
+   "src": "Le Figaro",
+   "date": "2026-12-31",
+   "url": "https://www.lefigaro.fr/conjoncture/marches-le-petrole-bondit-avec-le-risque-de-nouvelles-frappes-en-iran-20261231",
+   "t": {
+    "fr": "Flambée du pétrole face aux tensions géopolitiques en Iran",
+    "en": "Oil Prices Surge Amid Geopolitical Tensions in Iran"
+   },
+   "s": {
+    "fr": "En raison de la menace de nouvelles attaques américaines contre l'Iran, le cours du pétrole brut s'est apprécié de plus de 5 %. Le baril de Brent a dépassé le niveau des 88 dollars pour les contrats livrables en mars. Cette vive augmentation reflète la crainte d'instabilités sur l'approvisionnement énergétique mondial.",
+    "en": "Due to the threat of new American military strikes against Iran, crude oil prices surged by over 5%. Brent crude crossed the $88 mark for March delivery contracts. This sharp increase reflects growing fears of disruption to global energy supplies."
+   },
+   "d": {
+    "fr": "Les tensions géopolitiques dans les zones de production créent souvent une forte volatilité sur les marchés de matières premières. Les traders anticipent une baisse de l'offre disponible, ce qui pousse immédiatement les acheteurs à payer plus cher pour sécuriser leurs stocks.",
+    "en": "Geopolitical friction in oil-producing regions frequently creates high volatility in commodity markets. Traders anticipate potential supply shortages, which immediately drives buyers to pay higher prices to secure reserves."
+   },
+   "v": [
+    [
+     "Pétrole brut",
+     "Crude oil"
+    ],
+    [
+     "Matières premières",
+     "Commodities"
+    ],
+    [
+     "Volatilité",
+     "Volatility"
+    ],
+    [
+     "Offre et demande",
+     "Supply and demand"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi une menace de conflit au Moyen-Orient fait-elle monter le prix du pétrole ?",
+    "en": "Why does the threat of conflict in the Middle East cause oil prices to rise?"
+   },
+   "r": {
+    "fr": "Elle fait craindre une interruption des livraisons, ce qui réduit l'offre théorique et fait grimper les prix.",
+    "en": "It creates fears of supply disruptions, which reduces available volume and drives up prices."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-31-nouveaux-droits-de-douane-americains-sur",
+   "src": "Le Figaro",
+   "date": "2026-12-31",
+   "url": "https://www.lefigaro.fr/conjoncture/donald-trump-annonce-des-nouveaux-droits-de-douane-de-15-sur-l-importation-de-cuivre-raffine-20261231",
+   "t": {
+    "fr": "Nouveaux droits de douane américains sur le cuivre raffiné",
+    "en": "New US Tariffs Imposed on Refined Copper"
+   },
+   "s": {
+    "fr": "Le président des États-Unis a officialisé l'imposition de taxes douanières de 15 % sur le cuivre raffiné importé. Cette mesure met fin à plusieurs mois d'attente et de spéculation sur les intentions de l'administration américaine. L'annonce provoque des ajustements importants sur les marchés internationaux des métaux.",
+    "en": "The US president has formalized a 15% tariff on imported refined copper. This measure puts an end to several months of speculation regarding the administration's policy intentions. The announcement is causing significant shifts in international metal markets."
+   },
+   "d": {
+    "fr": "Les décisions politiques d'imposer des barrières douanières modifient directement le coût des ressources pour les industries. Pour un trader, suivre ces politiques permet d'anticiper la variation des coûts de production et la baisse des marges des entreprises impactées.",
+    "en": "Political decisions to enforce trade barriers directly alter resource costs for industrial players. For a trader, tracking these policy shifts helps forecast rising production costs and shrinking profit margins for affected firms."
+   },
+   "v": [
+    [
+     "Droits de douane",
+     "Customs tariffs"
+    ],
+    [
+     "Cuivre raffiné",
+     "Refined copper"
+    ],
+    [
+     "Marché des métaux",
+     "Metals market"
+    ],
+    [
+     "Importation",
+     "Importation"
+    ]
+   ],
+   "q": {
+    "fr": "Quel est l'impact direct d'une taxe à l'importation sur une matière première ?",
+    "en": "What is the direct impact of an import tax on a commodity?"
+   },
+   "r": {
+    "fr": "Elle rend la matière plus chère à l'achat pour les entreprises du pays qui applique la taxe.",
+    "en": "It makes the raw material more expensive to purchase for domestic companies in the taxing nation."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2026-12-31-litige-d-ia-anthropic-coupe-l-acces-a-sp",
+   "src": "Le Figaro",
+   "date": "2026-12-31",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/spacex-et-tesla-prives-d-acces-aux-ia-d-anthropic-apres-leur-utilisation-clandestine-par-des-ingenieurs-20261230",
+   "t": {
+    "fr": "Litige d'IA : Anthropic coupe l'accès à SpaceX et Tesla",
+    "en": "AI Dispute: Anthropic Cuts Off SpaceX and Tesla Access"
+   },
+   "s": {
+    "fr": "La société spécialisée en intelligence artificielle Anthropic a fermé l'accès à ses systèmes pour Tesla et SpaceX. Il est reproché aux équipes d'Elon Musk d'avoir exploité l'outil Claude sans autorisation pour entraîner leur propre modèle d'IA. Cet incident montre la sévérité des tensions commerciales au sein du secteur technologique.",
+    "en": "AI firm Anthropic has revoked access to its models for Tesla and SpaceX. Elon Musk's engineers stand accused of secretly using the Claude tool to train their own competing model. This incident highlights growing commercial friction in the technology sector."
+   },
+   "d": {
+    "fr": "Le respect des règles d'utilisation et de la propriété intellectuelle constitue un enjeu économique capital dans le secteur de la tech. Un conflit contractuel majeur peut priver des entreprises de technologies clés et impacter leur valorisation en bourse.",
+    "en": "Compliance with usage terms and intellectual property is a critical economic issue in the tech industry. A major breach of contract can strip companies of vital tools and hurt their market value."
+   },
+   "v": [
+    [
+     "Propriété intellectuelle",
+     "Intellectual property"
+    ],
+    [
+     "Secteur technologique",
+     "Tech sector"
+    ],
+    [
+     "Conditions d'utilisation",
+     "Terms of service"
+    ],
+    [
+     "Valorisation",
+     "Valuation"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi la perte d'un accès technologique peut-elle inquiéter les investisseurs ?",
+    "en": "Why might losing tech access concern investors?"
+   },
+   "r": {
+    "fr": "Parce que cela peut retarder le développement de nouveaux produits et pénaliser l'avantage concurrentiel de la firme.",
+    "en": "Because it can delay product development and undermine the firm's competitive edge."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-30-kering-la-bourde-du-dirigeant-fait-chute",
    "src": "Le Figaro",
@@ -1270,155 +1405,20 @@
     "en": "Investors are questioning the future outlook and developments in artificial intelligence."
    },
    "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-17-amende-infligee-a-lcl-par-le-gendarme-fi",
-   "src": "Le Monde",
-   "date": "2026-12-17",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
-   "t": {
-    "fr": "Amende infligée à LCL par le gendarme financier",
-    "en": "Financial regulator fines LCL bank"
-   },
-   "s": {
-    "fr": "L'Autorité des marchés financiers a imposé une pénalité de 7 millions d'euros à la banque LCL. Cette décision découle de manquements identifiés dans la gestion sous mandat, où l'établissement a favorisé des placements inutilement coûteux et conservé des commissions.",
-    "en": "The French financial markets authority fined LCL 7 million euros due to shortcomings in discretionary asset management. The bank directed clients towards higher-cost funds and failed to pass along certain retrocessions."
-   },
-   "d": {
-    "fr": "En trading et en gestion d'actifs, la transparence sur les frais retenus par un intermédiaire est primordiale pour préserver les gains de l'investisseur. Si des intermédiaires privilégient leurs propres commissions au détriment des intérêts des clients, les autorités de régulation interviennent pour sanctionner ces pratiques.",
-    "en": "Transparency regarding fees charged by intermediaries is critical for investors to maximize their returns. When institutions prioritize their own commissions over client interests, regulatory bodies step in to issue sanctions."
-   },
-   "v": [
-    [
-     "gestion sous mandat",
-     "discretionary management"
-    ],
-    [
-     "amende",
-     "fine"
-    ],
-    [
-     "régulateur",
-     "regulator"
-    ],
-    [
-     "rétrocession",
-     "kickback"
-    ]
-   ],
-   "q": {
-    "fr": "Pourquoi la transparence des frais est-elle cruciale pour un investisseur ?",
-    "en": "Why is fee transparency crucial for an investor?"
-   },
-   "r": {
-    "fr": "Des frais dissimulés ou trop élevés réduisent directement le rendement net d'un portefeuille au fil du temps.",
-    "en": "Hidden or excessive fees directly erode a portfolio's net performance over time."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-17-patrick-drahi-cede-optimum-pour-effacer-",
-   "src": "Le Figaro",
-   "date": "2026-12-17",
-   "url": "https://www.lefigaro.fr/flash-eco/optimum-communications-ex-altice-usa-trouve-un-accord-pour-reduire-sa-dette-de-pres-de-18-milliards-de-dollars-20261217",
-   "t": {
-    "fr": "Patrick Drahi cède Optimum pour effacer une partie de ses dettes",
-    "en": "Patrick Drahi cedes Optimum to reduce corporate debt"
-   },
-   "s": {
-    "fr": "L'homme d'affaires Patrick Drahi abandonne son opérateur télécom Optimum aux mains de ses créanciers. Ce transfert s'effectue en contrepartie d'un allègement de dette s'élevant à 17,9 milliards de dollars.",
-    "en": "Businessman Patrick Drahi handed over his telecom provider Optimum to his creditors. This transfer was executed to secure a debt reduction amounting to 17.9 billion dollars."
-   },
-   "d": {
-    "fr": "Lorsqu'une entreprise accumule trop d'emprunts sans pouvoir les rembourser, elle doit parfois négocier avec ses créanciers et leur donner des filiales pour éponger son passif. En bourse, un fort endettement augmente considérablement le risque pour les actionnaires d'origine.",
-    "en": "When a company over-leverages, it may be forced to relinquish major assets to lenders to settle unpaid liabilities. For stock traders, high corporate debt significantly elevates risk for initial equity holders."
-   },
-   "v": [
-    [
-     "créancier",
-     "creditor"
-    ],
-    [
-     "endettement",
-     "indebtedness"
-    ],
-    [
-     "réduction de dette",
-     "debt reduction"
-    ],
-    [
-     "actif",
-     "asset"
-    ]
-   ],
-   "q": {
-    "fr": "Que se passe-t-il quand une entreprise ne peut plus rembourser ses prêts ?",
-    "en": "What happens when a company can no longer repay its loans?"
-   },
-   "r": {
-    "fr": "Ses prêts peuvent être restructurés, ce qui amène parfois les créanciers à prendre le contrôle d'actifs essentiels.",
-    "en": "Its loans may be restructured, which can result in creditors taking control of key corporate assets."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-17-renault-depasse-stellantis-en-valorisati",
-   "src": "franceinfo",
-   "date": "2026-12-17",
-   "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/pour-la-premiere-fois-le-petit-poucet-renault-passe-devant-le-geant-stellantis_8311944.html#xtor=RSS-3-%5Beconomie%5D",
-   "t": {
-    "fr": "Renault dépasse Stellantis en valorisation boursière",
-    "en": "Renault overtakes Stellantis in market valuation"
-   },
-   "s": {
-    "fr": "Le constructeur automobile Renault franchit une étape symbolique en dépassant Stellantis en termes de capitalisation boursière. Cet événement constitue une évolution inédite du rapport de force entre ces deux groupes français.",
-    "en": "Car manufacturer Renault reached a major benchmark by surpassing Stellantis in stock market valuation. This shift marks a novel balance of power between the two French automotive giants."
-   },
-   "d": {
-    "fr": "La capitalisation boursière reflète le prix total de toutes les actions d'une société en bourse. Le fait qu'un rival dépasse un leader historique montre que la confiance ou les perspectives des investisseurs ont changé.",
-    "en": "Market capitalization represents the total market value of all outstanding shares of a company. A competitor overtaking a major rival reflects a shift in investor confidence and expectations."
-   },
-   "v": [
-    [
-     "valeur boursière",
-     "market valuation"
-    ],
-    [
-     "constructeur automobile",
-     "car maker"
-    ],
-    [
-     "action",
-     "share"
-    ],
-    [
-     "capitalisation",
-     "market cap"
-    ]
-   ],
-   "q": {
-    "fr": "Qu'indique le dépassement de la valeur boursière d'un concurrent ?",
-    "en": "What does a company overtaking a rival's market value indicate?"
-   },
-   "r": {
-    "fr": "Cela montre que le marché financièrement valorise davantage les perspectives d'avenir de cette entreprise face à sa rivale.",
-    "en": "It shows that financial markets assign a higher combined valuation to that company's future prospects relative to its competitor."
-   },
-   "ia": "Gemini"
   }
  ],
  "actu": {
-  "date": "2026-12-29",
-  "q": "Quelle progression des tarifs du gaz est anticipée pour le 1er janvier 2027 ?",
+  "date": "2026-12-31",
+  "q": "Quel taux de droits de douane a été annoncé par la présidence américaine sur les importations de cuivre raffiné ?",
   "choices": [
-   "1,9%",
-   "2,5%",
-   "4%",
-   "8%"
+   "5 %",
+   "10 %",
+   "15 %",
+   "20 %"
   ],
   "a": 2,
-  "expl": "Les prévisions annoncent un renchérissement du gaz de 4% au premier jour de l'année 2027. La météo tempérée de l'hiver pourrait toutefois calmer cette poussée dans un second temps.",
-  "src": "franceinfo",
-  "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/prix-du-gaz-une-hausse-de-4-attendue-au-1er-janvier-avant-un-possible-repit_8348318.html#xtor=RSS-3-%5Beconomie%5D"
+  "expl": "Donald Trump a annoncé la mise en place de droits de douane fixés à 15 % sur le cuivre raffiné. Cela concrétise une mesure redoutée depuis plusieurs mois par les acteurs des marchés financiers.",
+  "src": "Le Figaro",
+  "url": "https://www.lefigaro.fr/conjoncture/donald-trump-annonce-des-nouveaux-droits-de-douane-de-15-sur-l-importation-de-cuivre-raffine-20261231"
  }
 }
