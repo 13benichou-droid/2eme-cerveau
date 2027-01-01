@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:27:34.131Z",
+ "updated": "2027-01-01T13:56:29.477Z",
  "snap": {
   "date": "2026-12-31",
   "items": [
@@ -10,18 +10,18 @@
    },
    {
     "n": "S&P 500",
-    "v": "7 331",
-    "c": "−0,84 %"
+    "v": "7 266",
+    "c": "−0,90 %"
    },
    {
     "n": "Nasdaq",
-    "v": "24 730",
-    "c": "−0,83 %"
+    "v": "24 493",
+    "c": "−0,96 %"
    },
    {
     "n": "VIX (peur)",
-    "v": "18,03",
-    "c": "+7,19 %"
+    "v": "17,69",
+    "c": "+5,17 %"
    },
    {
     "n": "Brent",
@@ -40,22 +40,157 @@
    },
    {
     "n": "Bitcoin",
-    "v": "50 842 $",
-    "c": "+1,81 %"
+    "v": "49 486 $",
+    "c": "+0,33 %"
    },
    {
     "n": "US 10 ans",
-    "v": "5,06 %",
-    "c": "−0,01 pt"
+    "v": "5,20 %",
+    "c": "+0,14 pt"
    },
    {
     "n": "EUR/USD",
-    "v": "1,058",
-    "c": "−0,47 %"
+    "v": "1,055",
+    "c": "−0,43 %"
    }
   ]
  },
  "articles": [
+  {
+   "id": "2027-01-01-tensions-geopolitiques-et-envolee-du-bru",
+   "src": "franceinfo",
+   "date": "2027-01-01",
+   "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-%5Beconomie%5D",
+   "t": {
+    "fr": "Tensions géopolitiques et envolée du brut",
+    "en": "Geopolitical Tensions and Crude Oil Surge"
+   },
+   "s": {
+    "fr": "Les cours du pétrole ont entamé l'année 2027 par une nouvelle poussée sur les marchés internationaux. Cette progression s'explique par la crainte d'opérations militaires américaines imminentes sur le territoire iranien.",
+    "en": "Oil prices began 2027 with a fresh surge on international markets. This uptick stems from fears of potential US military strikes targeting Iran."
+   },
+   "d": {
+    "fr": "Pour un trader, les conflits au Moyen-Orient représentent un facteur majeur de volatilité sur le marché de l'énergie. L'anticipation d'une perturbation des approvisionnements entraîne immédiatement une hausse des primes de risque sur le brut.",
+    "en": "For a trader, Middle Eastern conflicts serve as a primary catalyst for volatility in energy markets. Anticipation of supply disruptions immediately drives up risk premiums on crude oil."
+   },
+   "v": [
+    [
+     "Pétrole brut",
+     "Crude oil"
+    ],
+    [
+     "Matières premières",
+     "Commodities"
+    ],
+    [
+     "Prime de risque",
+     "Risk premium"
+    ],
+    [
+     "Volatilité",
+     "Volatility"
+    ]
+   ],
+   "q": {
+    "fr": "Quel facteur politique fait grimper le cours des matières premières énergétiques en ce début d'année ?",
+    "en": "Which political factor is pushing energy commodity prices higher at the start of the year?"
+   },
+   "r": {
+    "fr": "Ce sont les spéculations concernant de futures frappes de l'armée américaine contre l'Iran.",
+    "en": "It is speculation regarding potential upcoming US military strikes against Iran."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2027-01-01-revolution-electrique-et-riposte-des-con",
+   "src": "Le Monde",
+   "date": "2027-01-01",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+   "t": {
+    "fr": "Révolution électrique et riposte des constructeurs chinois",
+    "en": "Electric Revolution and Chinese Automakers' Countermove"
+   },
+   "s": {
+    "fr": "En France, les ventes de véhicules électriques ont atteint quasiment 50 % du marché total sur l'année 2026. Afin de surmonter les quotas d'importation frappant leurs modèles hybrides, les marques chinoises préparent la construction de plusieurs usines sur le sol européen en 2027.",
+    "en": "In France, electric vehicle sales reached nearly 50% of the total market during 2026. To bypass import quotas on hybrid models, Chinese brands plan to open factories within Europe in 2027."
+   },
+   "d": {
+    "fr": "Suivre la réglementation commerciale permet d'identifier les réorganisations stratégiques et industrielles des grandes entreprises. Les restrictions douanières poussent souvent les acteurs étrangers à investir directement dans la région ciblée.",
+    "en": "Tracking trade regulations helps traders identify strategic supply chain shifts by major companies. Trade barriers frequently force foreign market players to invest directly in the targeted region."
+   },
+   "v": [
+    [
+     "Part de marché",
+     "Market share"
+    ],
+    [
+     "Quota d'importation",
+     "Import quota"
+    ],
+    [
+     "Véhicule hybride",
+     "Hybrid vehicle"
+    ],
+    [
+     "Investissement direct",
+     "Direct investment"
+    ]
+   ],
+   "q": {
+    "fr": "Pourquoi les marques automobiles chinoises s'implantent-elles industriellement en Europe en 2027 ?",
+    "en": "Why are Chinese auto brands establishing manufacturing plants in Europe in 2027?"
+   },
+   "r": {
+    "fr": "Elles veulent contourner les limites imposées par les quotas d'importation sur leurs modèles hybrides.",
+    "en": "They aim to circumvent limits imposed by import quotas on their hybrid models."
+   },
+   "ia": "Gemini"
+  },
+  {
+   "id": "2027-01-01-vulnerabilite-des-obligations-a-longue-m",
+   "src": "Yahoo Finance",
+   "date": "2027-01-01",
+   "url": "https://www.trefis.com/stock/tlt/articles/640928/are-long-term-bonds-really-safe-money/2027-01-01?.tsrc=rss",
+   "t": {
+    "fr": "Vulnérabilité des obligations à longue maturité",
+    "en": "Vulnerability of Long-Term Bonds"
+   },
+   "s": {
+    "fr": "À la fin du mois de décembre, les marchés d'actions et le marché obligataire ont reculé conjointement. Les titres d'État remboursables à 20 ans ou plus ont subi les baisses les plus marquées, tandis que les échéances courtes ont conservé leur valeur.",
+    "en": "At the end of December, stock and bond markets declined simultaneously. Government debt maturing in 20 years or more experienced the steepest drops, whereas short-term maturities remained stable."
+   },
+   "d": {
+    "fr": "En trading, il faut retenir que les obligations à long terme ne protègent pas systématiquement contre la chute des actions. Plus la maturité d'une obligation est grande, plus son cours varie fortement lors de turbulences de marché.",
+    "en": "In trading, remember that long-term bonds do not always hedge against declining equity prices. The longer a bond's maturity, the more volatile its price becomes during market stress."
+   },
+   "v": [
+    [
+     "Obligation d'État",
+     "Government bond"
+    ],
+    [
+     "Maturité",
+     "Maturity"
+    ],
+    [
+     "Diversification",
+     "Diversification"
+    ],
+    [
+     "Marché obligataire",
+     "Bond market"
+    ]
+   ],
+   "q": {
+    "fr": "Comment ont réagi les obligations à court terme par rapport aux obligations à 20 ans lors du récent repli ?",
+    "en": "How did short-term bonds perform compared to 20-year bonds during the recent market drop?"
+   },
+   "r": {
+    "fr": "Les obligations à très courte échéance n'ont presque pas bougé, contrairement aux obligations à long terme qui ont le plus chuté.",
+    "en": "Very short-term bonds barely moved, unlike long-term bonds which experienced the largest drop."
+   },
+   "ia": "Gemini"
+  },
   {
    "id": "2026-12-31-flambee-du-petrole-face-aux-tensions-geo",
    "src": "Le Figaro",
@@ -1268,141 +1403,6 @@
    "r": {
     "fr": "Si la demande ne suit pas, le prix du produit a tendance à baisser pour trouver un nouvel équilibre.",
     "en": "If demand does not follow, the price of the product tends to fall to find a new equilibrium."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-18-stellantis-suspend-une-grande-partie-de-",
-   "src": "Le Monde",
-   "date": "2026-12-18",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
-   "t": {
-    "fr": "Stellantis suspend une grande partie de ses usines en Europe et aux États-Unis",
-    "en": "Stellantis Pauses Operations Across Europe and US Facilities"
-   },
-   "s": {
-    "fr": "Face à une faible demande, Stellantis interrompt l'activité de 40 % de ses usines en Europe et aux États-Unis. En France, les sites de Sochaux et Mulhouse fermeront pour trois semaines, mettant le personnel au chômage technique.",
-    "en": "Facing weak demand, Stellantis is pausing activities across 40% of its European and US plants. In France, the Sochaux and Mulhouse sites will close for three weeks, placing staff on temporary layoff."
-   },
-   "d": {
-    "fr": "En trading, un ralentissement brutal de l'activité industrielle signale un affaiblissement des ventes futures. Les investisseurs anticipent souvent une baisse des bénéfices, ce qui peut peser négativement sur le cours de l'action.",
-    "en": "In trading, a sudden slowdown in manufacturing activity signals weaker future sales. Investors often anticipate lower earnings, which can put downward pressure on the stock price."
-   },
-   "v": [
-    [
-     "Chômage technique",
-     "Temporary layoff"
-    ],
-    [
-     "Demande anémique",
-     "Weak demand"
-    ],
-    [
-     "Constructeur automobile",
-     "Automaker"
-    ],
-    [
-     "Mise en pause",
-     "Production pause"
-    ]
-   ],
-   "q": {
-    "fr": "Quelle proportion de ses usines le groupe Stellantis met-il en pause ?",
-    "en": "What proportion of its plants is Stellantis pausing?"
-   },
-   "r": {
-    "fr": "Stellantis suspend l'activité de 40 % de ses usines situées en Europe et aux États-Unis.",
-    "en": "Stellantis is pausing operations in 40% of its facilities located in Europe and the US."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-18-record-historique-pour-la-dette-publique",
-   "src": "Le Figaro",
-   "date": "2026-12-18",
-   "url": "https://www.lefigaro.fr/conjoncture/a-3631-milliards-d-euros-la-dette-francaise-continue-d-exploser-tandis-que-le-gouvernement-peine-a-reduire-le-deficit-20261218",
-   "t": {
-    "fr": "Record historique pour la dette publique française à 119,6 % du PIB",
-    "en": "French Public Debt Reaches Record High of 119.6% of GDP"
-   },
-   "s": {
-    "fr": "La dette de la France a atteint 3 631 milliards d'euros à la fin du troisième trimestre, soit 119,6 % du PIB. Le gouvernement éprouve de nombreuses difficultés à réduire son déficit public.",
-    "en": "France's public debt reached 3,631 billion euros at the end of the third quarter, representing 119.6% of GDP. The government continues to struggle with reducing its budget deficit."
-   },
-   "d": {
-    "fr": "Pour les intervenants sur le marché financier, une dette publique très élevée augmente le risque perçu sur un pays. Cela peut inciter les investisseurs à exiger des taux d'intérêt plus élevés pour lui prêter de l'argent.",
-    "en": "For financial market participants, high public debt increases a country's perceived risk. This can lead investors to demand higher interest rates to lend funds to the state."
-   },
-   "v": [
-    [
-     "Dette publique",
-     "Public debt"
-    ],
-    [
-     "Produit Intérieur Brut (PIB)",
-     "Gross Domestic Product (GDP)"
-    ],
-    [
-     "Déficit public",
-     "Government deficit"
-    ],
-    [
-     "Marché obligataire",
-     "Bond market"
-    ]
-   ],
-   "q": {
-    "fr": "Quel pourcentage du PIB la dette publique française représente-t-elle à la fin du troisième trimestre ?",
-    "en": "What percentage of GDP does French public debt represent at the end of the third quarter?"
-   },
-   "r": {
-    "fr": "La dette publique s'élève désormais à 119,6 % du PIB français.",
-    "en": "Public debt now stands at 119.6% of French GDP."
-   },
-   "ia": "Gemini"
-  },
-  {
-   "id": "2026-12-18-hesitation-sur-les-actions-technologique",
-   "src": "Financial Times",
-   "date": "2026-12-18",
-   "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-   "t": {
-    "fr": "Hésitation sur les actions technologiques américaines liées à l'IA",
-    "en": "Hesitation Around US Tech Stocks Linked to AI"
-   },
-   "s": {
-    "fr": "Les actions technologiques aux États-Unis s'orientent à la baisse après une journée de forte hausse. Les marchés s'interrogent sur les perspectives d'avenir liées au secteur de l'intelligence artificielle.",
-    "en": "US tech stocks are expected to drop after a one-day surge. Markets are weighing uncertainty regarding the future outlook for the artificial intelligence sector."
-   },
-   "d": {
-    "fr": "Les valeurs de la tech sont très sensibles aux anticipations de croissance des investisseurs. Dès que des doutes apparaissent sur les rentabilités futures de l'IA, des ventes rapides d'actions peuvent être déclenchées.",
-    "en": "Tech shares are highly sensitive to investors' growth expectations. As soon as doubts surface regarding future AI profitability, rapid stock sell-offs can be triggered."
-   },
-   "v": [
-    [
-     "Actions technologiques",
-     "Tech stocks"
-    ],
-    [
-     "Haussier / Rebond",
-     "Surge / Rally"
-    ],
-    [
-     "Perspectives",
-     "Outlook"
-    ],
-    [
-     "Prise de bénéfices",
-     "Profit-taking"
-    ]
-   ],
-   "q": {
-    "fr": "Quel sujet suscite l'incertitude des investisseurs sur les actions technologiques américaines ?",
-    "en": "Which topic is creating investor uncertainty in US tech stocks?"
-   },
-   "r": {
-    "fr": "Les investisseurs s'interrogent sur les perspectives et l'évolution de l'intelligence artificielle.",
-    "en": "Investors are questioning the future outlook and developments in artificial intelligence."
    },
    "ia": "Gemini"
   }
